@@ -1,0 +1,1510 @@
+{
+  "packId": "vocab-pack",
+  "version": "1.0.0",
+  "title": "Academic & Proficiency Vocabulary Pack (CEFR B1-C1 / AWL)",
+  "description": "High-yield Academic Word List (AWL) and workplace proficiency vocabulary with IPA, collocations, exam tips, and per-distractor quiz rationales.",
+  "cefrRange": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "itemCount": 36,
+  "items": [
+    {
+      "id": "voc-b1-01",
+      "word": "allocate",
+      "ipa": "/ˈæl.ə.keɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "To distribute resources, time, or money for a specific purpose.",
+      "collocations": [
+        "allocate resources",
+        "allocate funds",
+        "allocate time to",
+        "allocate budget"
+      ],
+      "synonyms": [
+        "assign",
+        "distribute",
+        "allot",
+        "earmark"
+      ],
+      "antonyms": [
+        "withhold",
+        "hoard"
+      ],
+      "example": "The engineering department decided to allocate additional funds to the robotics laboratory.",
+      "examTip": "Commonly paired with 'to + noun/gerund' (allocate budget to research).",
+      "quizQuestion": "To meet the project deadline, the manager had to ___ two extra developers to the testing phase.",
+      "options": [
+        "allocate",
+        "accumulate",
+        "speculate",
+        "hesitate"
+      ],
+      "answerIndex": 0,
+      "distractorRationales": [
+        "Correct: 'allocate' means to assign people or resources to a specific task.",
+        "'accumulate' means to gradually gather or build up, not assign to a role.",
+        "'speculate' means to guess without firm evidence, which does not take people as an object.",
+        "'hesitate' is an intransitive verb meaning to pause in uncertainty."
+      ]
+    },
+    {
+      "id": "voc-b1-02",
+      "word": "efficient",
+      "ipa": "/ɪˈfɪʃ.ənt/",
+      "partOfSpeech": "adjective",
+      "cefr": "B1",
+      "category": "Workplace",
+      "meaning": "Achieving maximum productivity with minimum wasted effort, time, or resources.",
+      "collocations": [
+        "energy-efficient",
+        "cost-efficient",
+        "highly efficient",
+        "efficient workflow"
+      ],
+      "synonyms": [
+        "productive",
+        "streamlined",
+        "economical",
+        "effective"
+      ],
+      "antonyms": [
+        "inefficient",
+        "wasteful"
+      ],
+      "example": "Caching frequent database queries made the web service far more efficient.",
+      "examTip": "Distinguish 'efficient' (minimal waste) from 'effective' (produces the desired result).",
+      "quizQuestion": "Replacing manual spreadsheets with an automated script created a much more ___ deployment workflow.",
+      "options": [
+        "sufficient",
+        "efficient",
+        "proficient",
+        "deficient"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'sufficient' means enough in quantity, not saving time or effort.",
+        "Correct: 'efficient' describes a workflow that minimizes wasted time and effort.",
+        "'proficient' describes a person skilled at an activity, not an automated workflow.",
+        "'deficient' means lacking something essential, which contradicts the positive context."
+      ]
+    },
+    {
+      "id": "voc-b1-03",
+      "word": "confirm",
+      "ipa": "/kənˈfɜːrm/",
+      "partOfSpeech": "verb",
+      "cefr": "B1",
+      "category": "Workplace",
+      "meaning": "To establish the truth, accuracy, or validity of something previously uncertain.",
+      "collocations": [
+        "confirm an appointment",
+        "confirm receipt",
+        "confirm a hypothesis",
+        "confirm in writing"
+      ],
+      "synonyms": [
+        "verify",
+        "validate",
+        "corroborate",
+        "affirm"
+      ],
+      "antonyms": [
+        "deny",
+        "refute"
+      ],
+      "example": "Please confirm your attendance for the seminar by Friday afternoon.",
+      "examTip": "Frequently confused with 'conform' (to follow rules or standards).",
+      "quizQuestion": "Before shipping the firmware update, the QA team ran regression tests to ___ that the memory leak was fixed.",
+      "options": [
+        "conform",
+        "confirm",
+        "confine",
+        "confer"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'conform' means to comply with rules or standards (followed by 'to'), not verify a fact.",
+        "Correct: 'confirm' means to verify with evidence that a claim is true.",
+        "'confine' means to restrict within limits.",
+        "'confer' means to discuss or grant a title/degree."
+      ]
+    },
+    {
+      "id": "voc-b1-04",
+      "word": "implement",
+      "ipa": "/ˈɪm.plə.ment/",
+      "partOfSpeech": "verb",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "To put a plan, policy, or system into practical effect.",
+      "collocations": [
+        "implement a policy",
+        "implement changes",
+        "fully implement",
+        "implement a solution"
+      ],
+      "synonyms": [
+        "execute",
+        "enact",
+        "deploy",
+        "carry out"
+      ],
+      "antonyms": [
+        "abandon",
+        "cancel"
+      ],
+      "example": "The university plans to implement a new attendance tracking system next semester.",
+      "examTip": "Always takes a direct object (plan, rule, strategy, algorithm).",
+      "quizQuestion": "After receiving feedback from students, the faculty agreed to ___ a more flexible exam schedule.",
+      "options": [
+        "implicate",
+        "implement",
+        "imply",
+        "import"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'implicate' means to show someone is involved in a crime or problem.",
+        "Correct: 'implement' means to put a new schedule or policy into action.",
+        "'imply' means to suggest something indirectly without stating it.",
+        "'import' means to bring goods or data in from outside."
+      ]
+    },
+    {
+      "id": "voc-b1-05",
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪ.ə.bəl/",
+      "partOfSpeech": "adjective",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "Consistently good in quality or performance; able to be trusted.",
+      "collocations": [
+        "reliable source",
+        "reliable data",
+        "highly reliable",
+        "reliable connection"
+      ],
+      "synonyms": [
+        "dependable",
+        "trustworthy",
+        "consistent",
+        "sound"
+      ],
+      "antonyms": [
+        "unreliable",
+        "erratic"
+      ],
+      "example": "Peer-reviewed journals are considered more reliable sources than anonymous blog posts.",
+      "examTip": "Noun form is 'reliability' (very frequent in IELTS Reading & engineering contexts).",
+      "quizQuestion": "Researchers must cite ___ sources rather than unverified social media claims.",
+      "options": [
+        "reliant",
+        "reliable",
+        "reluctant",
+        "relative"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'reliant' means dependent on someone or something (followed by 'on').",
+        "Correct: 'reliable' means trustworthy and consistently accurate.",
+        "'reluctant' means unwilling or hesitant.",
+        "'relative' means considered in comparison with something else."
+      ]
+    },
+    {
+      "id": "voc-b1-06",
+      "word": "maintain",
+      "ipa": "/meɪnˈteɪn/",
+      "partOfSpeech": "verb",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "To keep something in good condition or at the same level; also to state an opinion firmly.",
+      "collocations": [
+        "maintain standards",
+        "maintain balance",
+        "maintain equipment",
+        "maintain that"
+      ],
+      "synonyms": [
+        "preserve",
+        "sustain",
+        "uphold",
+        "assert"
+      ],
+      "antonyms": [
+        "neglect",
+        "abandon"
+      ],
+      "example": "Regular code reviews help the team maintain high software quality over time.",
+      "examTip": "In IELTS Reading, 'maintain that...' often means 'argue/claim that...'.",
+      "quizQuestion": "Despite rapid user growth, the cloud provider managed to ___ 99.9% uptime throughout the year.",
+      "options": [
+        "contain",
+        "detain",
+        "maintain",
+        "obtain"
+      ],
+      "answerIndex": 2,
+      "distractorRationales": [
+        "'contain' means to hold inside or keep a threat from spreading.",
+        "'detain' means to keep someone in official custody or delay them.",
+        "Correct: 'maintain' means to keep a level or standard steady over time.",
+        "'obtain' means to acquire something once, rather than keep it consistently."
+      ]
+    },
+    {
+      "id": "voc-b1-07",
+      "word": "sufficient",
+      "ipa": "/səˈfɪʃ.ənt/",
+      "partOfSpeech": "adjective",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "Adequate or enough to meet a specific requirement or purpose.",
+      "collocations": [
+        "sufficient evidence",
+        "sufficient time",
+        "sufficient funds",
+        "more than sufficient"
+      ],
+      "synonyms": [
+        "adequate",
+        "enough",
+        "ample",
+        "satisfactory"
+      ],
+      "antonyms": [
+        "insufficient",
+        "scarce"
+      ],
+      "example": "There was not sufficient evidence to conclude that the drug caused the side effect.",
+      "examTip": "Formal synonym of 'enough' that works well in IELTS Writing Task 2.",
+      "quizQuestion": "The pilot study did not collect ___ data to support a nationwide policy change.",
+      "options": [
+        "sufficient",
+        "frequent",
+        "confident",
+        "patient"
+      ],
+      "answerIndex": 0,
+      "distractorRationales": [
+        "Correct: 'sufficient' means enough in quantity or quality for a purpose.",
+        "'frequent' describes how often something happens, not the adequacy of data.",
+        "'confident' describes a feeling of certainty, typically applied to people.",
+        "'patient' means able to wait calmly without annoyance."
+      ]
+    },
+    {
+      "id": "voc-b1-08",
+      "word": "significant",
+      "ipa": "/sɪɡˈnɪf.ɪ.kənt/",
+      "partOfSpeech": "adjective",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "Sufficiently great or important to be worthy of attention; statistically meaningful.",
+      "collocations": [
+        "significant impact",
+        "statistically significant",
+        "significant increase",
+        "significant difference"
+      ],
+      "synonyms": [
+        "substantial",
+        "notable",
+        "considerable",
+        "major"
+      ],
+      "antonyms": [
+        "insignificant",
+        "trivial",
+        "negligible"
+      ],
+      "example": "Switching to solid-state drives produced a significant reduction in boot times.",
+      "examTip": "Core word for IELTS Writing Task 1 when describing notable chart changes.",
+      "quizQuestion": "Between 2020 and 2025, solar power saw a ___ increase in total grid share.",
+      "options": [
+        "significant",
+        "magnificent",
+        "signified",
+        "silent"
+      ],
+      "answerIndex": 0,
+      "distractorRationales": [
+        "Correct: 'significant increase' is the standard academic collocation for a notable rise.",
+        "'magnificent' means visually impressive or splendid, too subjective for data reports.",
+        "'signified' is a past participle meaning 'indicated', not 'large/important'.",
+        "'silent' means making no sound."
+      ]
+    },
+    {
+      "id": "voc-b1-09",
+      "word": "contribute",
+      "ipa": "/kənˈtrɪb.juːt/",
+      "partOfSpeech": "verb",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "To give money, effort, or ideas toward a shared goal; to be one cause of a result.",
+      "collocations": [
+        "contribute to",
+        "contribute significantly",
+        "make a contribution",
+        "contribute factors"
+      ],
+      "synonyms": [
+        "add to",
+        "donate",
+        "supply",
+        "foster"
+      ],
+      "antonyms": [
+        "hinder",
+        "detract"
+      ],
+      "example": "Poor ventilation can contribute to fatigue during long afternoon lectures.",
+      "examTip": "Always followed by 'to + noun / -ing' (contribute to improving, NOT contribute to improve).",
+      "quizQuestion": "Excessive screen glare and irregular sleep both ___ to reduced concentration in class.",
+      "options": [
+        "distribute",
+        "attribute",
+        "contribute",
+        "substitute"
+      ],
+      "answerIndex": 2,
+      "distractorRationales": [
+        "'distribute' means to hand out or spread items across recipients.",
+        "'attribute' means to credit a result to a cause ('attribute X to Y'), requiring a direct object.",
+        "Correct: 'contribute to' means to act as a partial cause of an outcome.",
+        "'substitute' means to use one thing in place of another."
+      ]
+    },
+    {
+      "id": "voc-b1-10",
+      "word": "evaluate",
+      "ipa": "/ɪˈvæl.ju.eɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "To judge or determine the quality, value, or effectiveness of something systematically.",
+      "collocations": [
+        "evaluate performance",
+        "evaluate options",
+        "critically evaluate",
+        "evaluate the impact"
+      ],
+      "synonyms": [
+        "assess",
+        "appraise",
+        "review",
+        "measure"
+      ],
+      "antonyms": [
+        "ignore",
+        "overlook"
+      ],
+      "example": "The panel will evaluate each prototype based on safety, cost, and usability.",
+      "examTip": "Pair with 'based on' or 'against criteria' in formal writing.",
+      "quizQuestion": "Before adopting a new cloud vendor, the security team must ___ its encryption standards.",
+      "options": [
+        "evacuate",
+        "evaluate",
+        "elevate",
+        "evaporate"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'evacuate' means to leave or empty a dangerous place.",
+        "Correct: 'evaluate' means to systematically assess quality or compliance.",
+        "'elevate' means to raise to a higher level or position.",
+        "'evaporate' means to turn from liquid into vapor or vanish."
+      ]
+    },
+    {
+      "id": "voc-b1-11",
+      "word": "alternative",
+      "ipa": "/ɔːlˈtɜːr.nə.tɪv/",
+      "partOfSpeech": "noun",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "One of two or more available possibilities; another viable option.",
+      "collocations": [
+        "viable alternative",
+        "alternative approach",
+        "have no alternative",
+        "alternative energy"
+      ],
+      "synonyms": [
+        "option",
+        "substitute",
+        "choice",
+        "replacement"
+      ],
+      "antonyms": [
+        "necessity",
+        "only choice"
+      ],
+      "example": "Open-source tools offer a cost-effective alternative to expensive proprietary licenses.",
+      "examTip": "Use 'alternative to + noun' (NOT 'alternative of').",
+      "quizQuestion": "Because the main bridge was closed for repairs, commuters had to seek an ___ route downtown.",
+      "options": [
+        "altering",
+        "alternative",
+        "alternating",
+        "altered"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'altering' is a present participle meaning changing something.",
+        "Correct: 'alternative' as an adjective means available as another choice.",
+        "'alternating' means switching back and forth repeatedly (e.g., alternating current).",
+        "'altered' means modified rather than a separate replacement route."
+      ]
+    },
+    {
+      "id": "voc-b1-12",
+      "word": "adapt",
+      "ipa": "/əˈdæpt/",
+      "partOfSpeech": "verb",
+      "cefr": "B1",
+      "category": "AWL",
+      "meaning": "To adjust to new conditions or modify something for a new use.",
+      "collocations": [
+        "adapt to change",
+        "adapt quickly",
+        "adapt a model",
+        "highly adaptable"
+      ],
+      "synonyms": [
+        "adjust",
+        "modify",
+        "acclimate",
+        "tailor"
+      ],
+      "antonyms": [
+        "resist",
+        "stagnate"
+      ],
+      "example": "Graduates who can adapt quickly to emerging frameworks thrive in software engineering.",
+      "examTip": "Classic exam trap: 'adapt' (adjust) vs. 'adopt' (take up/choose) vs. 'adept' (skilled).",
+      "quizQuestion": "Small businesses had to ___ rapidly to contactless payments during the shift to digital commerce.",
+      "options": [
+        "adopt",
+        "adept",
+        "adapt",
+        "addict"
+      ],
+      "answerIndex": 2,
+      "distractorRationales": [
+        "'adopt' is transitive (adopt a policy) and does not take 'to' here.",
+        "'adept' is an adjective meaning very skilled, not a verb.",
+        "Correct: 'adapt to' means to adjust behavior to fit new conditions.",
+        "'addict' refers to substance or behavioral dependence."
+      ]
+    },
+    {
+      "id": "voc-b2-01",
+      "word": "mitigate",
+      "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "To make something harmful, unpleasant, or severe less intense or serious.",
+      "collocations": [
+        "mitigate risks",
+        "mitigate the impact",
+        "mitigate climate change",
+        "mitigating factors"
+      ],
+      "synonyms": [
+        "alleviate",
+        "reduce",
+        "lessen",
+        "curb"
+      ],
+      "antonyms": [
+        "aggravate",
+        "exacerbate",
+        "intensify"
+      ],
+      "example": "Rate limiting helps mitigate the impact of automated denial-of-service attacks.",
+      "examTip": "Always takes a NEGATIVE object (risk, harm, loss, impact). Never 'mitigate benefits'.",
+      "quizQuestion": "Installing flood barriers along the river is expected to ___ property damage during monsoon season.",
+      "options": [
+        "mitigate",
+        "migrate",
+        "motivate",
+        "meditate"
+      ],
+      "answerIndex": 0,
+      "distractorRationales": [
+        "Correct: 'mitigate' means to make negative outcomes like damage less severe.",
+        "'migrate' means to move from one region or system to another.",
+        "'motivate' means to inspire someone to act.",
+        "'meditate' means to focus the mind calmly in silence."
+      ]
+    },
+    {
+      "id": "voc-b2-02",
+      "word": "discrepancy",
+      "ipa": "/dɪˈskrep.ən.si/",
+      "partOfSpeech": "noun",
+      "cefr": "B2",
+      "category": "Workplace",
+      "meaning": "An unexpected difference or lack of agreement between two facts, figures, or accounts.",
+      "collocations": [
+        "glaring discrepancy",
+        "discrepancy between",
+        "resolve a discrepancy",
+        "accounting discrepancy"
+      ],
+      "synonyms": [
+        "inconsistency",
+        "mismatch",
+        "divergence",
+        "variance"
+      ],
+      "antonyms": [
+        "consistency",
+        "agreement",
+        "harmony"
+      ],
+      "example": "The audit uncovered a major discrepancy between reported inventory and warehouse counts.",
+      "examTip": "Commonly tested in TOEIC Part 5/7 audits and IELTS Reading data passages.",
+      "quizQuestion": "The lab supervisor paused the experiment after spotting a ___ between the sensor logs and manual readings.",
+      "options": [
+        "discretion",
+        "discrepancy",
+        "dependency",
+        "deficiency"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'discretion' means careful judgment or freedom to decide quietly.",
+        "Correct: 'discrepancy' is a mismatch between two records that should agree.",
+        "'dependency' means reliance on another component or system.",
+        "'deficiency' means a shortage or lack of something needed."
+      ]
+    },
+    {
+      "id": "voc-b2-03",
+      "word": "viable",
+      "ipa": "/ˈvaɪ.ə.bəl/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "Academic",
+      "meaning": "Capable of working successfully; practical and feasible in real conditions.",
+      "collocations": [
+        "economically viable",
+        "viable alternative",
+        "commercially viable",
+        "long-term viable"
+      ],
+      "synonyms": [
+        "feasible",
+        "workable",
+        "practical",
+        "sustainable"
+      ],
+      "antonyms": [
+        "unviable",
+        "impractical",
+        "unfeasible"
+      ],
+      "example": "Battery recycling is becoming a commercially viable industry as lithium demand rises.",
+      "examTip": "Strong B2/C1 upgrade for 'possible' or 'workable' in Writing Task 2.",
+      "quizQuestion": "Without lower manufacturing costs, hydrogen passenger cars will struggle to become a ___ option for most commuters.",
+      "options": [
+        "visible",
+        "viable",
+        "volatile",
+        "vulnerable"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'visible' means able to be seen, not practically workable.",
+        "Correct: 'viable' means feasible and capable of succeeding in practice.",
+        "'volatile' means liable to change rapidly and unpredictably.",
+        "'vulnerable' means exposed to harm or attack."
+      ]
+    },
+    {
+      "id": "voc-b2-04",
+      "word": "resilient",
+      "ipa": "/rɪˈzɪl.jənt/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "Academic",
+      "meaning": "Able to recover quickly from difficulties, failures, or shocks.",
+      "collocations": [
+        "resilient infrastructure",
+        "resilient economy",
+        "remarkably resilient",
+        "resilient to failure"
+      ],
+      "synonyms": [
+        "adaptable",
+        "robust",
+        "hardy",
+        "buoyant"
+      ],
+      "antonyms": [
+        "fragile",
+        "brittle",
+        "vulnerable"
+      ],
+      "example": "Distributed microservices are designed to remain resilient even when a single node fails.",
+      "examTip": "Pair with 'to' (resilient to shocks/outages).",
+      "quizQuestion": "By diversifying its suppliers, the hardware manufacturer built a supply chain far more ___ to regional disruptions.",
+      "options": [
+        "reluctant",
+        "redundant",
+        "resilient",
+        "relevant"
+      ],
+      "answerIndex": 2,
+      "distractorRationales": [
+        "'reluctant' means hesitant or unwilling.",
+        "'redundant' means unnecessary or duplicated, though backup components create resilience.",
+        "Correct: 'resilient' means able to withstand and recover quickly from disruptions.",
+        "'relevant' means closely connected to the matter at hand."
+      ]
+    },
+    {
+      "id": "voc-b2-05",
+      "word": "stringent",
+      "ipa": "/ˈstrɪn.dʒənt/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "Academic",
+      "meaning": "Strict, precise, and exacting, especially regarding rules, regulations, or standards.",
+      "collocations": [
+        "stringent regulations",
+        "stringent criteria",
+        "stringent safety standards",
+        "stringent requirements"
+      ],
+      "synonyms": [
+        "strict",
+        "rigorous",
+        "demanding",
+        "tight"
+      ],
+      "antonyms": [
+        "lenient",
+        "lax",
+        "permissive"
+      ],
+      "example": "Medical devices must pass stringent clinical trials before entering hospitals.",
+      "examTip": "Upgrade 'strict rules' to 'stringent regulations' for B2+ lexical resource.",
+      "quizQuestion": "To protect patient privacy, healthcare apps must comply with ___ data-encryption standards.",
+      "options": [
+        "lenient",
+        "stringent",
+        "fragile",
+        "casual"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'lenient' means permissive or soft, the opposite of what privacy protection requires.",
+        "Correct: 'stringent' means strict and rigorous, collocating naturally with 'standards'.",
+        "'fragile' means easily broken.",
+        "'casual' means relaxed or informal."
+      ]
+    },
+    {
+      "id": "voc-b2-06",
+      "word": "ambiguous",
+      "ipa": "/æmˈbɪɡ.ju.əs/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "Open to more than one interpretation; unclear or inexact.",
+      "collocations": [
+        "ambiguous wording",
+        "remain ambiguous",
+        "deliberately ambiguous",
+        "ambiguous results"
+      ],
+      "synonyms": [
+        "unclear",
+        "vague",
+        "equivocal",
+        "cryptic"
+      ],
+      "antonyms": [
+        "unambiguous",
+        "explicit",
+        "clear"
+      ],
+      "example": "Ambiguous API documentation often leads to subtle integration bugs.",
+      "examTip": "Distinct from 'ambivalent' (having mixed feelings about something).",
+      "quizQuestion": "The contract clause was so ___ that both companies interpreted the delivery deadline differently.",
+      "options": [
+        "ambitious",
+        "ambiguous",
+        "anonymous",
+        "unanimous"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'ambitious' means having a strong desire to achieve difficult goals.",
+        "Correct: 'ambiguous' means open to multiple interpretations.",
+        "'anonymous' means having no known name or identity.",
+        "'unanimous' means fully agreed upon by everyone."
+      ]
+    },
+    {
+      "id": "voc-b2-07",
+      "word": "incentive",
+      "ipa": "/ɪnˈsen.tɪv/",
+      "partOfSpeech": "noun",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "Something that motivates or encourages a person or organization to take action.",
+      "collocations": [
+        "financial incentive",
+        "tax incentive",
+        "strong incentive to",
+        "provide an incentive"
+      ],
+      "synonyms": [
+        "motivation",
+        "inducement",
+        "stimulus",
+        "reward"
+      ],
+      "antonyms": [
+        "deterrent",
+        "disincentive"
+      ],
+      "example": "Government rebates gave homeowners a strong financial incentive to install rooftop solar panels.",
+      "examTip": "Commonly followed by 'to + verb' (an incentive to reduce emissions).",
+      "quizQuestion": "Offering tuition reimbursement gives employees a strong ___ to earn advanced technical certifications.",
+      "options": [
+        "initiative",
+        "incentive",
+        "incidence",
+        "inventory"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'initiative' means the ability to act independently or a new program.",
+        "Correct: 'incentive' is a reward or reason motivating someone to take action.",
+        "'incidence' refers to the rate or frequency of an occurrence.",
+        "'inventory' is a complete list of goods or stock."
+      ]
+    },
+    {
+      "id": "voc-b2-08",
+      "word": "comprehensive",
+      "ipa": "/ˌkɒm.prɪˈhen.sɪv/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "Complete and including all or nearly all elements or aspects of something.",
+      "collocations": [
+        "comprehensive guide",
+        "comprehensive review",
+        "comprehensive analysis",
+        "comprehensive coverage"
+      ],
+      "synonyms": [
+        "thorough",
+        "exhaustive",
+        "extensive",
+        "all-encompassing"
+      ],
+      "antonyms": [
+        "partial",
+        "superficial",
+        "incomplete"
+      ],
+      "example": "The security audit delivered a comprehensive analysis of both network and hardware vulnerabilities.",
+      "examTip": "Trap alert: 'comprehensive' (thorough) vs. 'comprehensible' (understandable)!",
+      "quizQuestion": "Before launching the course, the instructors published a ___ syllabus covering every grading rubric and lab deadline.",
+      "options": [
+        "comprehensible",
+        "comprehensive",
+        "comprehending",
+        "compressed"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'comprehensible' means easy to understand, whereas the sentence emphasizes covering every detail.",
+        "Correct: 'comprehensive' means thorough and complete in scope.",
+        "'comprehending' means actively understanding.",
+        "'compressed' means squeezed or shortened."
+      ]
+    },
+    {
+      "id": "voc-b2-09",
+      "word": "precedent",
+      "ipa": "/ˈpres.ɪ.dənt/",
+      "partOfSpeech": "noun",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "An earlier event or action regarded as an example or guide for subsequent similar situations.",
+      "collocations": [
+        "set a precedent",
+        "legal precedent",
+        "without precedent",
+        "follow a precedent"
+      ],
+      "synonyms": [
+        "model",
+        "benchmark",
+        "example",
+        "antecedent"
+      ],
+      "antonyms": [
+        "anomaly",
+        "exception"
+      ],
+      "example": "The court's ruling on open-source licensing could set an important precedent for future AI startups.",
+      "examTip": "Do not confuse 'precedent' (earlier example) with 'president' (leader).",
+      "quizQuestion": "Allowing remote thesis defenses during the storm set a ___ that other faculties later adopted.",
+      "options": [
+        "president",
+        "precedent",
+        "procedure",
+        "presence"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'president' is the elected head of a country or organization.",
+        "Correct: 'set a precedent' is a fixed collocation meaning to establish an example others follow.",
+        "'procedure' is a sequence of steps, and does not collocate with 'set a ___'.",
+        "'presence' means the state of being in a place."
+      ]
+    },
+    {
+      "id": "voc-b2-10",
+      "word": "coherent",
+      "ipa": "/koʊˈhɪr.ənt/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "Logical, consistent, and clearly connected as a unified whole.",
+      "collocations": [
+        "coherent argument",
+        "coherent strategy",
+        "logically coherent",
+        "coherent narrative"
+      ],
+      "synonyms": [
+        "logical",
+        "consistent",
+        "unified",
+        "lucid"
+      ],
+      "antonyms": [
+        "incoherent",
+        "disjointed",
+        "fragmented"
+      ],
+      "example": "Even great ideas lose marks in IELTS Writing if they are not organized into a coherent argument.",
+      "examTip": "Directly tied to the IELTS Writing criterion 'Coherence and Cohesion'.",
+      "quizQuestion": "By reorganizing the paragraphs around a single thesis, the student turned scattered notes into a ___ essay.",
+      "options": [
+        "coherent",
+        "inherent",
+        "adherent",
+        "apparent"
+      ],
+      "answerIndex": 0,
+      "distractorRationales": [
+        "Correct: 'coherent' means logically structured and clearly connected.",
+        "'inherent' means existing as a natural or permanent part of something.",
+        "'adherent' means sticking firmly or a loyal supporter of a belief.",
+        "'apparent' means clearly visible or seeming true on the surface."
+      ]
+    },
+    {
+      "id": "voc-b2-11",
+      "word": "inevitable",
+      "ipa": "/ɪnˈev.ɪ.tə.bəl/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "Certain to happen; unavoidable.",
+      "collocations": [
+        "inevitable consequence",
+        "seem inevitable",
+        "virtually inevitable",
+        "inevitable shift"
+      ],
+      "synonyms": [
+        "unavoidable",
+        "inescapable",
+        "certain",
+        "destined"
+      ],
+      "antonyms": [
+        "avoidable",
+        "preventable",
+        "uncertain"
+      ],
+      "example": "With rising urban density, investment in automated public transit appears virtually inevitable.",
+      "examTip": "Often used with hedging adverbs like 'almost' or 'virtually' in academic prose.",
+      "quizQuestion": "Given the exponential growth in sensor data, some degree of automated filtering became ___.",
+      "options": [
+        "invaluable",
+        "inevitable",
+        "incredible",
+        "inedible"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'invaluable' means extremely useful or priceless, not unavoidable.",
+        "Correct: 'inevitable' means unavoidable given the circumstances.",
+        "'incredible' means hard to believe or astonishing.",
+        "'inedible' means not safe or suitable to eat."
+      ]
+    },
+    {
+      "id": "voc-b2-12",
+      "word": "substantiate",
+      "ipa": "/səbˈstæn.ʃi.eɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "B2",
+      "category": "Academic",
+      "meaning": "To provide solid evidence to prove the truth of a claim or theory.",
+      "collocations": [
+        "substantiate a claim",
+        "substantiate findings",
+        "fail to substantiate",
+        "well-substantiated"
+      ],
+      "synonyms": [
+        "prove",
+        "verify",
+        "corroborate",
+        "back up"
+      ],
+      "antonyms": [
+        "disprove",
+        "refute",
+        "undermine"
+      ],
+      "example": "The startup failed to substantiate its claim that the battery could charge in ninety seconds.",
+      "examTip": "Stronger and more formal than 'prove' or 'back up' in essays.",
+      "quizQuestion": "Reviewers rejected the paper because the authors offered no experimental benchmarks to ___ their claims.",
+      "options": [
+        "substitute",
+        "substantiate",
+        "subsidize",
+        "subordinate"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'substitute' means to replace one thing with another.",
+        "Correct: 'substantiate' means to support a claim with verifiable evidence.",
+        "'subsidize' means to support financially with public or institutional funds.",
+        "'subordinate' means to treat as less important."
+      ]
+    },
+    {
+      "id": "voc-b2-13",
+      "word": "constraint",
+      "ipa": "/kənˈstreɪnt/",
+      "partOfSpeech": "noun",
+      "cefr": "B2",
+      "category": "AWL",
+      "meaning": "A limitation or restriction that controls what can be done.",
+      "collocations": [
+        "budget constraints",
+        "time constraints",
+        "hardware constraints",
+        "impose constraints"
+      ],
+      "synonyms": [
+        "limitation",
+        "restriction",
+        "curb",
+        "restraint"
+      ],
+      "antonyms": [
+        "freedom",
+        "flexibility",
+        "latitude"
+      ],
+      "example": "Embedded engineers constantly optimize models to run under tight memory constraints.",
+      "examTip": "Frequently plural ('budget/time constraints') preceded by 'under' or 'due to'.",
+      "quizQuestion": "Due to severe power ___, the wearable sensor transmits readings every five minutes instead of continuously.",
+      "options": [
+        "constructs",
+        "constraints",
+        "contracts",
+        "contrasts"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'constructs' are conceptual ideas or built structures.",
+        "Correct: 'constraints' refers to limitations such as limited battery power.",
+        "'contracts' are formal legal agreements.",
+        "'contrasts' are striking differences between two things."
+      ]
+    },
+    {
+      "id": "voc-b2-14",
+      "word": "pragmatic",
+      "ipa": "/præɡˈmæt.ɪk/",
+      "partOfSpeech": "adjective",
+      "cefr": "B2",
+      "category": "Academic",
+      "meaning": "Dealing with problems sensibly and realistically based on practical considerations rather than pure theory.",
+      "collocations": [
+        "pragmatic approach",
+        "pragmatic solution",
+        "pragmatic compromise",
+        "take a pragmatic view"
+      ],
+      "synonyms": [
+        "practical",
+        "realistic",
+        "sensible",
+        "down-to-earth"
+      ],
+      "antonyms": [
+        "idealistic",
+        "impractical",
+        "dogmatic"
+      ],
+      "example": "Rather than rewriting the entire legacy codebase, the lead engineer proposed a pragmatic phased migration.",
+      "examTip": "Excellent evaluative adjective in Writing Task 2 when recommending balanced policies.",
+      "quizQuestion": "Facing a strict launch deadline, the team chose a ___ solution that shipped core features first.",
+      "options": [
+        "dramatic",
+        "pragmatic",
+        "erratic",
+        "dogmatic"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'dramatic' means sudden, striking, or theatrical.",
+        "Correct: 'pragmatic' means realistic and focused on practical outcomes.",
+        "'erratic' means unpredictable and inconsistent.",
+        "'dogmatic' means rigidly insisting on unproven principles."
+      ]
+    },
+    {
+      "id": "voc-c1-01",
+      "word": "ubiquitous",
+      "ipa": "/juːˈbɪk.wɪ.təs/",
+      "partOfSpeech": "adjective",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "Present, appearing, or found seemingly everywhere at the same time.",
+      "collocations": [
+        "become ubiquitous",
+        "ubiquitous technology",
+        "ubiquitous presence",
+        "virtually ubiquitous"
+      ],
+      "synonyms": [
+        "omnipresent",
+        "pervasive",
+        "universal",
+        "widespread"
+      ],
+      "antonyms": [
+        "rare",
+        "scarce",
+        "sporadic"
+      ],
+      "example": "Once a niche research topic, transformer architectures have become ubiquitous across modern software.",
+      "examTip": "High-impact C1 replacement for 'everywhere' or 'very common' in IELTS Writing & Speaking.",
+      "quizQuestion": "Smartphones have become so ___ in university classrooms that instructors now design policies around them.",
+      "options": [
+        "ambiguous",
+        "ubiquitous",
+        "unanimous",
+        "precarious"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'ambiguous' means unclear or open to multiple meanings.",
+        "Correct: 'ubiquitous' means present seemingly everywhere.",
+        "'unanimous' means shared in full agreement by all people.",
+        "'precarious' means dangerously unstable or insecure."
+      ]
+    },
+    {
+      "id": "voc-c1-02",
+      "word": "corroborate",
+      "ipa": "/kəˈrɒb.ə.reɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "To confirm or give independent support to a statement, theory, or finding.",
+      "collocations": [
+        "corroborate a theory",
+        "corroborate evidence",
+        "independently corroborate",
+        "corroborating data"
+      ],
+      "synonyms": [
+        "confirm",
+        "validate",
+        "substantiate",
+        "verify"
+      ],
+      "antonyms": [
+        "contradict",
+        "refute",
+        "rebut"
+      ],
+      "example": "Satellite thermal readings corroborated the ground sensors' warning of an urban heat spike.",
+      "examTip": "Commonly contrasted with 'collaborate' (work together) in tricky C1 vocabulary items!",
+      "quizQuestion": "Independent clinical trials were required to ___ the initial laboratory findings before publication.",
+      "options": [
+        "collaborate",
+        "corroborate",
+        "commemorate",
+        "deteriorate"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'collaborate' means to work jointly with others (intransitive: collaborate with), not verify findings.",
+        "Correct: 'corroborate' means to independently confirm or support evidence/findings.",
+        "'commemorate' means to honor the memory of an event or person.",
+        "'deteriorate' means to become progressively worse."
+      ]
+    },
+    {
+      "id": "voc-c1-03",
+      "word": "bolster",
+      "ipa": "/ˈboʊl.stər/",
+      "partOfSpeech": "verb",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "To strengthen, support, or reinforce something that needs additional backing.",
+      "collocations": [
+        "bolster confidence",
+        "bolster an argument",
+        "bolster security",
+        "bolster resilience"
+      ],
+      "synonyms": [
+        "reinforce",
+        "strengthen",
+        "fortify",
+        "buttress"
+      ],
+      "antonyms": [
+        "undermine",
+        "weaken",
+        "erode"
+      ],
+      "example": "Citing longitudinal data helped bolster her argument for preventive healthcare funding.",
+      "examTip": "Collocates naturally with abstract nouns: argument, confidence, economy, security.",
+      "quizQuestion": "Adding multi-factor authentication will significantly ___ the university portal's defense against phishing.",
+      "options": [
+        "bolster",
+        "boisterous",
+        "bluster",
+        "banish"
+      ],
+      "answerIndex": 0,
+      "distractorRationales": [
+        "Correct: 'bolster' means to strengthen or reinforce defenses or arguments.",
+        "'boisterous' is an adjective meaning noisy and energetic.",
+        "'bluster' means to talk loudly and aggressively with little effect.",
+        "'banish' means to expel or send away."
+      ]
+    },
+    {
+      "id": "voc-c1-04",
+      "word": "exacerbate",
+      "ipa": "/ɪɡˈzæs.ə.beɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "To make an existing problem, bad situation, or negative feeling worse.",
+      "collocations": [
+        "exacerbate inequality",
+        "exacerbate tensions",
+        "exacerbate the crisis",
+        "further exacerbate"
+      ],
+      "synonyms": [
+        "worsen",
+        "aggravate",
+        "intensify",
+        "compound"
+      ],
+      "antonyms": [
+        "mitigate",
+        "alleviate",
+        "ameliorate"
+      ],
+      "example": "Unregulated short-term rentals can exacerbate housing shortages in historic city centers.",
+      "examTip": "Direct antonym of 'mitigate'—only use with negative situations, never neutral or positive ones.",
+      "quizQuestion": "Cutting public transit routes during peak hours would only ___ traffic congestion across the district.",
+      "options": [
+        "alleviate",
+        "exacerbate",
+        "exaggerate",
+        "excavate"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'alleviate' means to make less severe, opposite to the sentence logic.",
+        "Correct: 'exacerbate' means to make an existing problem worse.",
+        "'exaggerate' means to overstate or describe something as larger than it really is.",
+        "'excavate' means to dig out earth or archaeological remains."
+      ]
+    },
+    {
+      "id": "voc-c1-05",
+      "word": "extrapolate",
+      "ipa": "/ɪkˈstræp.ə.leɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "To extend known data or trends into an unknown situation to make an estimate or prediction.",
+      "collocations": [
+        "extrapolate from data",
+        "extrapolate trends",
+        "danger of extrapolating",
+        "extrapolate conclusions"
+      ],
+      "synonyms": [
+        "project",
+        "infer",
+        "deduce",
+        "generalize"
+      ],
+      "antonyms": [
+        "observe directly",
+        "measure empirically"
+      ],
+      "example": "Statisticians warn that it is risky to extrapolate long-term climate trajectories from a single warm winter.",
+      "examTip": "Typically takes 'from + source data' (extrapolate future growth from current sales).",
+      "quizQuestion": "Because the sample included only twenty volunteers, it would be reckless to ___ nationwide habits from the survey.",
+      "options": [
+        "extrapolate",
+        "exterminate",
+        "expropriate",
+        "exasperate"
+      ],
+      "answerIndex": 0,
+      "distractorRationales": [
+        "Correct: 'extrapolate' means to project or infer broader conclusions from limited known data.",
+        "'exterminate' means to destroy completely.",
+        "'expropriate' means to take private property for public use.",
+        "'exasperate' means to irritate intensely."
+      ]
+    },
+    {
+      "id": "voc-c1-06",
+      "word": "nuance",
+      "ipa": "/ˈnjuː.ɑːns/",
+      "partOfSpeech": "noun",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "A subtle difference in or shade of meaning, expression, tone, or detail.",
+      "collocations": [
+        "subtle nuance",
+        "cultural nuance",
+        "capture the nuance",
+        "nuanced perspective"
+      ],
+      "synonyms": [
+        "subtlety",
+        "distinction",
+        "shade",
+        "refinement"
+      ],
+      "antonyms": [
+        "oversimplification",
+        "bluntness"
+      ],
+      "example": "Machine translation has improved dramatically, yet it still occasionally misses cultural nuance.",
+      "examTip": "Adjective form 'nuanced' ('a nuanced view') is gold in IELTS Speaking Part 3 and Writing.",
+      "quizQuestion": "Automated sentiment classifiers often struggle to detect sarcasm and other linguistic ___.",
+      "options": [
+        "nuisances",
+        "nuances",
+        "notions",
+        "novelties"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'nuisances' are annoying people or things—a classic sound-alike exam trap!",
+        "Correct: 'nuances' refers to subtle shades of meaning or tone.",
+        "'notions' are general beliefs or concepts.",
+        "'novelties' are new or unusual things."
+      ]
+    },
+    {
+      "id": "voc-c1-07",
+      "word": "precipitate",
+      "ipa": "/prɪˈsɪp.ɪ.teɪt/",
+      "partOfSpeech": "verb",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "To cause an undesirable event or major change to happen suddenly or sooner than expected.",
+      "collocations": [
+        "precipitate a crisis",
+        "precipitate a decline",
+        "precipitate conflict",
+        "precipitate change"
+      ],
+      "synonyms": [
+        "trigger",
+        "spark",
+        "hasten",
+        "provoke"
+      ],
+      "antonyms": [
+        "prevent",
+        "delay",
+        "avert"
+      ],
+      "example": "A single misconfigured routing rule can precipitate a cascading outage across cloud regions.",
+      "examTip": "In academic prose, this is a verb ('trigger suddenly'), distinct from 'precipitation' (rain/snow).",
+      "quizQuestion": "Analysts feared that an abrupt interest-rate hike could ___ a wave of startup defaults.",
+      "options": [
+        "participate",
+        "precipitate",
+        "preclude",
+        "perpetuate"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'participate' means to take part in an activity (requires 'in').",
+        "Correct: 'precipitate' means to suddenly trigger a crisis or downturn.",
+        "'preclude' means to make impossible or prevent from happening.",
+        "'perpetuate' means to cause something to continue indefinitely."
+      ]
+    },
+    {
+      "id": "voc-c1-08",
+      "word": "preclude",
+      "ipa": "/prɪˈkluːd/",
+      "partOfSpeech": "verb",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "To prevent something from happening or make an outcome impossible.",
+      "collocations": [
+        "preclude the possibility",
+        "not necessarily preclude",
+        "preclude someone from",
+        "effectively preclude"
+      ],
+      "synonyms": [
+        "prevent",
+        "rule out",
+        "prohibit",
+        "obviate"
+      ],
+      "antonyms": [
+        "permit",
+        "enable",
+        "allow"
+      ],
+      "example": "Strict latency budgets preclude running unquantized billion-parameter models directly on microcontrollers.",
+      "examTip": "Takes a noun or gerund directly: 'preclude doing X' or 'preclude the possibility of X'.",
+      "quizQuestion": "Having an undergraduate degree in engineering does not ___ students from pursuing research in cognitive science.",
+      "options": [
+        "include",
+        "preclude",
+        "conclude",
+        "seclude"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'include' means to contain as part of a whole.",
+        "Correct: 'preclude ... from' means to prevent or rule out.",
+        "'conclude' means to bring to an end or form a judgment.",
+        "'seclude' means to keep isolated from other people."
+      ]
+    },
+    {
+      "id": "voc-c1-09",
+      "word": "scrutinize",
+      "ipa": "/ˈskruː.tɪ.naɪz/",
+      "partOfSpeech": "verb",
+      "cefr": "C1",
+      "category": "Academic",
+      "meaning": "To examine or inspect something closely, critically, and thoroughly.",
+      "collocations": [
+        "closely scrutinize",
+        "scrutinize data",
+        "under public scrutiny",
+        "scrutinize a proposal"
+      ],
+      "synonyms": [
+        "examine",
+        "inspect",
+        "audit",
+        "probe"
+      ],
+      "antonyms": [
+        "skim",
+        "glance at",
+        "overlook"
+      ],
+      "example": "Regulators increasingly scrutinize how recommendation algorithms rank political content.",
+      "examTip": "Noun form 'scrutiny' pairs with 'under' ('come under close scrutiny').",
+      "quizQuestion": "Before approving the merger, financial regulators will ___ every clause of the acquisition agreement.",
+      "options": [
+        "subsidize",
+        "scrutinize",
+        "synthesize",
+        "synchronize"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'subsidize' means to provide financial support.",
+        "Correct: 'scrutinize' means to inspect closely and critically.",
+        "'synthesize' means to combine separate elements into a coherent whole.",
+        "'synchronize' means to make events occur at the same time or rate."
+      ]
+    },
+    {
+      "id": "voc-c1-10",
+      "word": "paradigm",
+      "ipa": "/ˈpær.ə.daɪm/",
+      "partOfSpeech": "noun",
+      "cefr": "C1",
+      "category": "AWL",
+      "meaning": "A typical pattern, model, or foundational framework of thinking within a discipline.",
+      "collocations": [
+        "paradigm shift",
+        "dominant paradigm",
+        "new paradigm",
+        "challenge the paradigm"
+      ],
+      "synonyms": [
+        "framework",
+        "model",
+        "archetype",
+        "standard"
+      ],
+      "antonyms": [
+        "exception",
+        "aberration"
+      ],
+      "example": "The transition from rule-based software to learned neural networks represents a major paradigm shift.",
+      "examTip": "Note silent 'g' in pronunciation: /ˈpær.ə.daɪm/.",
+      "quizQuestion": "Federated learning introduced a new ___ in which models train across devices without centralizing raw user data.",
+      "options": [
+        "paradox",
+        "paradigm",
+        "parable",
+        "parameter"
+      ],
+      "answerIndex": 1,
+      "distractorRationales": [
+        "'paradox' is a seemingly contradictory statement that may be true.",
+        "Correct: 'paradigm' means a foundational model or pattern of how a field operates.",
+        "'parable' is a short moral story.",
+        "'parameter' is a numerical limit or measurable variable inside a model."
+      ]
+    }
+  ]
+}

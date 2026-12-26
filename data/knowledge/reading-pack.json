@@ -1,0 +1,835 @@
+{
+  "packId": "reading-pack",
+  "version": "1.0.0",
+  "title": "Timed Academic & Technical Reading Pack (CEFR B1-C1)",
+  "description": "6 timed exam-style reading passages (2 B1, 2 B2, 2 C1) with vocabulary-in-context highlights and 30 comprehension questions with per-distractor rationales.",
+  "cefrRange": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "passageCount": 6,
+  "questionCount": 30,
+  "passages": [
+    {
+      "id": "rdg-b1-01",
+      "title": "The Rise of Asynchronous Remote Internships",
+      "cefr": "B1",
+      "topic": "Workplace & Technology",
+      "recommendedTimeSec": 360,
+      "paragraphs": [
+        "Over the past five years, remote engineering internships have evolved far beyond simply replacing office desks with all-day video calls. Early remote programs often exhausted interns with back-to-back virtual meetings, leaving very little uninterrupted time to write code or learn new tools. In response, many global technology firms have shifted toward asynchronous collaboration, where teammates communicate primarily through written updates, recorded screen demos, and structured issue trackers.",
+        "For university students working across different time zones, this asynchronous model offers clear practical advantages. Rather than waiting for a supervisor in another country to come online, interns can consult documented design notes, post a concise summary of a blocker, and continue working on an independent task. Because every technical decision is written down, newcomers can also search past project threads to understand why a feature was built a certain way.",
+        "However, asynchronous work is not automatically easier. Without casual hallway conversations, hesitant interns sometimes spend hours stuck on a minor configuration error instead of asking for help early. To counter this isolation, successful hosts pair asynchronous documentation with brief, predictable mentoring check-ins twice a week and encourage interns to share unfinished drafts openly rather than waiting for perfection."
+      ],
+      "vocabHighlights": [
+        {
+          "word": "asynchronous",
+          "ipa": "/ˌeɪˈsɪŋ.krə.nəs/",
+          "contextMeaning": "Not occurring at the same time; allowing replies on separate schedules.",
+          "paragraphIndex": 0
+        },
+        {
+          "word": "blocker",
+          "ipa": "/ˈblɒk.ər/",
+          "contextMeaning": "A technical obstacle preventing progress on a task.",
+          "paragraphIndex": 1
+        },
+        {
+          "word": "hesitant",
+          "ipa": "/ˈhez.ɪ.tənt/",
+          "contextMeaning": "Unsure or slow to act because of doubt or nervousness.",
+          "paragraphIndex": 2
+        },
+        {
+          "word": "counter",
+          "ipa": "/ˈkaʊn.tər/",
+          "contextMeaning": "To act against something in order to reduce its negative effect.",
+          "paragraphIndex": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-b1-01-q1",
+          "type": "main-idea",
+          "prompt": "What is the passage mainly about?",
+          "options": [
+            "Why technology firms are canceling remote internships worldwide",
+            "How asynchronous workflows are reshaping remote internships and their challenges",
+            "Why video conferencing software fails across international time zones",
+            "How university students can negotiate higher internship salaries"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: The passage says firms are evolving remote internships, not canceling them.",
+            "Correct: Paragraphs 1-3 trace the shift to asynchronous internships, their benefits, and how hosts handle drawbacks.",
+            "Incorrect: Video fatigue is mentioned, not technical software failure.",
+            "Incorrect: Salaries are never mentioned in the passage."
+          ],
+          "evidenceParagraph": 0
+        },
+        {
+          "id": "rdg-b1-01-q2",
+          "type": "detail",
+          "prompt": "Why did early remote internship programs exhaust students?",
+          "options": [
+            "They required interns to work overnight shifts.",
+            "They packed schedules with continuous video meetings.",
+            "They forbade interns from using issue trackers.",
+            "They provided no access to laptops or cloud accounts."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Overnight shifts are not mentioned.",
+            "Correct: Paragraph 1 notes 'back-to-back virtual meetings' left little time for focused coding.",
+            "Incorrect: Issue trackers are part of the newer asynchronous model.",
+            "Incorrect: Equipment shortages are not mentioned."
+          ],
+          "evidenceParagraph": 0
+        },
+        {
+          "id": "rdg-b1-01-q3",
+          "type": "detail",
+          "prompt": "How does written decision history benefit new interns?",
+          "options": [
+            "It eliminates the need for code reviews entirely.",
+            "It lets them search past discussions to learn the reasoning behind features.",
+            "It guarantees immediate live replies from overseas managers.",
+            "It automatically fixes minor configuration errors."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Code reviews are not described as eliminated.",
+            "Correct: Paragraph 2 states newcomers can search past threads to understand why features were built a certain way.",
+            "Incorrect: Asynchronous work explicitly does NOT rely on immediate live replies.",
+            "Incorrect: Documentation does not automatically repair configuration bugs."
+          ],
+          "evidenceParagraph": 1
+        },
+        {
+          "id": "rdg-b1-01-q4",
+          "type": "vocab-in-context",
+          "prompt": "In paragraph 3, the verb 'counter' is closest in meaning to:",
+          "options": [
+            "measure",
+            "offset",
+            "delay",
+            "ignore"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: 'measure' means to quantify, not neutralize a drawback.",
+            "Correct: 'counter this isolation' means to offset or act against isolation.",
+            "Incorrect: 'delay' means to postpone, not address a problem.",
+            "Incorrect: 'ignore' is the opposite of taking proactive steps."
+          ],
+          "evidenceParagraph": 2
+        },
+        {
+          "id": "rdg-b1-01-q5",
+          "type": "inference",
+          "prompt": "What can be inferred about the most effective remote internship programs?",
+          "options": [
+            "They eliminate all live human conversation.",
+            "They combine written independence with structured mentoring touchpoints.",
+            "They accept only students living in the same time zone.",
+            "They require interns to submit polished work before asking questions."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Paragraph 3 highlights twice-weekly mentoring check-ins.",
+            "Correct: Successful hosts pair asynchronous documentation with predictable live check-ins.",
+            "Incorrect: Paragraph 2 specifically praises cross-time-zone flexibility.",
+            "Incorrect: Hosts encourage sharing unfinished drafts openly rather than waiting for perfection."
+          ],
+          "evidenceParagraph": 2
+        }
+      ],
+      "wordCount": 196
+    },
+    {
+      "id": "rdg-b1-02",
+      "title": "Why Sleep Architecture Matters More Than Late-Night Cramming",
+      "cefr": "B1",
+      "topic": "Campus & Cognitive Health",
+      "recommendedTimeSec": 360,
+      "paragraphs": [
+        "During final exam week, university libraries stay brightly lit past midnight as students trade sleep for extra hours of review. Yet neuroscientists studying memory consolidation argue that sacrificing a full night's rest often undermines the very performance students hope to protect. Learning does not finish when you close a textbook; rather, the brain actively sorts and stabilizes newly acquired information during specific stages of sleep.",
+        "Two phases play distinct roles. Deep slow-wave sleep, which dominates the first half of the night, helps transfer fragile factual memories—such as vocabulary definitions or mathematical formulas—from temporary storage in the hippocampus into more durable cortical networks. Rapid eye movement (REM) sleep, concentrated toward early morning hours, integrates new concepts with existing knowledge and supports creative problem-solving.",
+        "This timeline explains why staying awake until 3:00 a.m. and waking at 7:00 a.m. is especially costly. Cutting total sleep short disproportionately trims late-morning REM cycles, leaving students groggy and less able to connect unfamiliar exam questions to concepts they studied. Reviewing difficult material briefly in the evening and protecting seven to eight hours of sleep consistently outperforms last-minute all-nighters."
+      ],
+      "vocabHighlights": [
+        {
+          "word": "consolidation",
+          "ipa": "/kənˌsɒl.ɪˈdeɪ.ʃən/",
+          "contextMeaning": "The biological process of stabilizing newly learned memories.",
+          "paragraphIndex": 0
+        },
+        {
+          "word": "undermines",
+          "ipa": "/ˌʌn.dərˈmaɪnz/",
+          "contextMeaning": "Gradually weakens or damages effectiveness.",
+          "paragraphIndex": 0
+        },
+        {
+          "word": "fragile",
+          "ipa": "/ˈfrædʒ.aɪl/",
+          "contextMeaning": "Easily disrupted or forgotten.",
+          "paragraphIndex": 1
+        },
+        {
+          "word": "disproportionately",
+          "ipa": "/ˌdɪs.prəˈpɔːr.ʃən.ət.li/",
+          "contextMeaning": "To an extent that is much larger than expected in proportion.",
+          "paragraphIndex": 2
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-b1-02-q1",
+          "type": "main-idea",
+          "prompt": "What is the central message of the passage?",
+          "options": [
+            "University libraries should close earlier during finals week.",
+            "Protecting full sleep cycles strengthens exam memory better than late-night cramming.",
+            "Vocabulary memorization requires more REM sleep than math problem-solving.",
+            "Drinking caffeine reverses the effects of missing REM sleep."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Library opening hours are only used as a vivid opening scene.",
+            "Correct: The entire passage explains how sleep stages consolidate memory and why all-nighters backfire.",
+            "Incorrect: Paragraph 2 links factual memory (vocab/formulas) to slow-wave sleep, not REM.",
+            "Incorrect: Caffeine is never mentioned."
+          ],
+          "evidenceParagraph": 0
+        },
+        {
+          "id": "rdg-b1-02-q2",
+          "type": "detail",
+          "prompt": "Which sleep stage primarily stabilizes factual memories like formulas and definitions?",
+          "options": [
+            "Early-morning REM sleep",
+            "Deep slow-wave sleep",
+            "Short afternoon naps",
+            "Light drowsy transitions"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: REM sleep integrates concepts and aids creative problem-solving.",
+            "Correct: Paragraph 2 explicitly links deep slow-wave sleep to stabilizing factual memories.",
+            "Incorrect: Afternoon naps are not discussed.",
+            "Incorrect: Light drowsy transitions are not named as the memory-transfer phase."
+          ],
+          "evidenceParagraph": 1
+        },
+        {
+          "id": "rdg-b1-02-q3",
+          "type": "detail",
+          "prompt": "Why is sleeping only from 3:00 a.m. to 7:00 a.m. particularly damaging to problem-solving?",
+          "options": [
+            "It eliminates the hippocampus entirely.",
+            "It heavily cuts into late-morning REM sleep cycles.",
+            "It prevents students from entering deep slow-wave sleep.",
+            "It causes students to forget their native language."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Biologically absurd and unstated.",
+            "Correct: REM sleep is concentrated toward early morning, so short sleep disproportionately trims REM.",
+            "Incorrect: Slow-wave sleep dominates the first half of sleep, not the end.",
+            "Incorrect: Not mentioned."
+          ],
+          "evidenceParagraph": 2
+        },
+        {
+          "id": "rdg-b1-02-q4",
+          "type": "vocab-in-context",
+          "prompt": "In paragraph 1, 'undermines' most nearly means:",
+          "options": [
+            "supports",
+            "weakens",
+            "accelerates",
+            "measures"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: 'supports' is an antonym.",
+            "Correct: Sacrificing sleep weakens the exam performance students want to protect.",
+            "Incorrect: 'accelerates' means speeds up.",
+            "Incorrect: 'measures' means evaluates."
+          ],
+          "evidenceParagraph": 0
+        },
+        {
+          "id": "rdg-b1-02-q5",
+          "type": "inference",
+          "prompt": "Based on the passage, which exam-eve strategy would the author recommend?",
+          "options": [
+            "Pulling an all-nighter to reread every slide twice",
+            "Doing a focused evening review followed by 7–8 hours of sleep",
+            "Avoiding all study after noon the day before an exam",
+            "Sleeping only four hours so slow-wave sleep stays intense"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Directly criticized in paragraphs 1 and 3.",
+            "Correct: Paragraph 3 recommends brief evening review plus 7–8 hours of sleep.",
+            "Incorrect: Evening review is actually endorsed, not banned.",
+            "Incorrect: Four hours cuts crucial REM cycles."
+          ],
+          "evidenceParagraph": 2
+        }
+      ],
+      "wordCount": 182
+    },
+    {
+      "id": "rdg-b2-01",
+      "title": "Edge AI and the Quiet Shift Away from Cloud-Only Computing",
+      "cefr": "B2",
+      "topic": "Computer Engineering & Systems",
+      "recommendedTimeSec": 420,
+      "paragraphs": [
+        "For nearly a decade, deploying artificial intelligence followed a predictable script: capture raw audio, video, or sensor streams on a lightweight client device, transmit that data to a centralized cloud cluster, and wait for an inference response. While cloud architectures excel at training massive foundation models, relying on remote servers for every real-time decision exposes three stubborn bottlenecks—network latency, recurring bandwidth costs, and data-privacy liability.",
+        "In response, hardware and software teams are accelerating the move toward Edge AI, where compact models execute directly on smartphones, factory cameras, or low-power microcontrollers. This shift has not relied on silicon speedups alone. Equally decisive have been algorithmic compression techniques—most notably quantization, which lowers numerical precision from 32-bit floating point to 8-bit or 4-bit integers, and knowledge distillation, where a compact 'student' model learns to mimic a much larger 'teacher' network.",
+        "Consider a smart agricultural drone inspecting orchard leaves for early fungal blight. Streaming high-resolution video over patchy rural cellular links would drain the drone's battery and fail whenever reception drops. By running a quantized vision model onboard, the drone flags infected trees within milliseconds and uploads only lightweight GPS coordinates once back in range.",
+        "Still, Edge AI rarely replaces the cloud outright. Instead, engineers increasingly favor hybrid topologies: edge nodes handle low-latency filtering and private personal inference locally, while cloud infrastructure aggregates anonymized telemetry, retrains next-generation models, and pushes periodic updates downstream."
+      ],
+      "vocabHighlights": [
+        {
+          "word": "bottlenecks",
+          "ipa": "/ˈbɒt.əl.neks/",
+          "contextMeaning": "Points of congestion that restrict overall system performance.",
+          "paragraphIndex": 0
+        },
+        {
+          "word": "liability",
+          "ipa": "/ˌlaɪ.əˈbɪl.ə.ti/",
+          "contextMeaning": "Legal or operational risk and responsibility.",
+          "paragraphIndex": 0
+        },
+        {
+          "word": "quantization",
+          "ipa": "/ˌkwɒn.tɪˈzeɪ.ʃən/",
+          "contextMeaning": "Reducing numerical precision of model weights to shrink size and speed up inference.",
+          "paragraphIndex": 1
+        },
+        {
+          "word": "topologies",
+          "ipa": "/təˈpɒl.ə.dʒiz/",
+          "contextMeaning": "The structural arrangements of interconnected nodes in a network or system.",
+          "paragraphIndex": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-b2-01-q1",
+          "type": "main-idea",
+          "prompt": "What is the primary purpose of the passage?",
+          "options": [
+            "To argue that cloud data centers will soon become obsolete",
+            "To explain why Edge AI is rising, what enables it, and how it complements the cloud",
+            "To compare drone battery manufacturers in rural agriculture",
+            "To warn consumers against purchasing 32-bit microcontrollers"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Paragraph 4 explicitly states Edge AI rarely replaces the cloud outright.",
+            "Correct: The passage covers cloud bottlenecks, edge compression methods, a concrete drone use case, and hybrid cloud-edge collaboration.",
+            "Incorrect: The agricultural drone is a single illustrative example in paragraph 3.",
+            "Incorrect: 32-bit refers to floating-point weight precision, not a consumer warning."
+          ],
+          "evidenceParagraph": 3
+        },
+        {
+          "id": "rdg-b2-01-q2",
+          "type": "detail",
+          "prompt": "According to paragraph 2, what made Edge AI feasible alongside faster chips?",
+          "options": [
+            "Unlimited free rural 5G coverage",
+            "Model compression methods like quantization and knowledge distillation",
+            "Eliminating cameras from factory automation",
+            "Increasing numerical precision from 8-bit to 64-bit"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Paragraph 3 mentions patchy rural links as a problem, not a solution.",
+            "Correct: Paragraph 2 credits quantization and knowledge distillation as equally decisive.",
+            "Incorrect: Factory cameras are listed as Edge AI hosts.",
+            "Incorrect: Quantization lowers precision, not raises it."
+          ],
+          "evidenceParagraph": 1
+        },
+        {
+          "id": "rdg-b2-01-q3",
+          "type": "author-purpose",
+          "prompt": "Why does the author introduce the agricultural drone example in paragraph 3?",
+          "options": [
+            "To prove that farming is the only profitable market for Edge AI",
+            "To show concretely how onboard inference overcomes connectivity and battery limits",
+            "To criticize cellular carriers for ignoring orchard owners",
+            "To explain how fungal blight spreads between fruit trees"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: It is one illustrative example, not the only market.",
+            "Correct: The drone concretely demonstrates real-time detection without streaming heavy video over weak rural links.",
+            "Incorrect: Patchy rural coverage is context, not a policy critique of carriers.",
+            "Incorrect: Plant pathology is incidental to the computing point."
+          ],
+          "evidenceParagraph": 2
+        },
+        {
+          "id": "rdg-b2-01-q4",
+          "type": "vocab-in-context",
+          "prompt": "In paragraph 2, the word 'decisive' is closest in meaning to:",
+          "options": [
+            "controversial",
+            "crucial",
+            "temporary",
+            "expensive"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: No controversy is implied.",
+            "Correct: 'Equally decisive' means equally crucial or critical in making Edge AI happen.",
+            "Incorrect: Compression techniques are ongoing foundations, not temporary.",
+            "Incorrect: Cost is not what 'decisive' refers to here."
+          ],
+          "evidenceParagraph": 1
+        },
+        {
+          "id": "rdg-b2-01-q5",
+          "type": "inference",
+          "prompt": "In a hybrid cloud-edge topology, which task would remain primarily in the cloud?",
+          "options": [
+            "Instant obstacle detection on an autonomous drone",
+            "Retraining large next-generation models from aggregated anonymized data",
+            "Filtering raw private audio frames on a user's smartphone",
+            "Flagging infected leaves when cellular signal is absent"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Low-latency real-time detection belongs on the edge.",
+            "Correct: Paragraph 4 assigns aggregating anonymized telemetry and retraining next-generation models to the cloud.",
+            "Incorrect: Private personal inference stays local on the edge.",
+            "Incorrect: Offline detection requires onboard edge execution."
+          ],
+          "evidenceParagraph": 3
+        }
+      ],
+      "wordCount": 229
+    },
+    {
+      "id": "rdg-b2-02",
+      "title": "Urban Micro-Forests: Re-Engineering City Heat Islands",
+      "cefr": "B2",
+      "topic": "Urban Science & Sustainability",
+      "recommendedTimeSec": 420,
+      "paragraphs": [
+        "Dense metropolitan districts routinely record ambient temperatures four to seven degrees Celsius warmer than surrounding rural landscapes—a phenomenon known as the urban heat island effect. Dark asphalt roads, concrete facades, and waste heat from air-conditioning units absorb solar radiation throughout the day and release it slowly after sunset, intensifying nighttime heat stress and driving up peak electricity demand.",
+        "While sprawling central parks can cool neighboring blocks, land scarcity makes carving out multi-hectare green spaces nearly impossible in already built-up cities. Urban ecologists have therefore turned to Miyawaki micro-forests: tightly planted plots of native trees and shrubs no larger than a tennis court. By preparing nutrient-rich soil and clustering diverse indigenous species densely together, seedlings compete upward for sunlight and mature up to ten times faster than in conventional sparse plantings.",
+        "Field measurements across cities in Japan, India, and the Netherlands indicate that mature micro-forests can lower local surface temperatures by two to four degrees, absorb sudden stormwater runoff, and restore pockets of urban biodiversity within three years. Because they rely on native vegetation adapted to regional rainfall, they also require virtually no irrigation or chemical maintenance once established.",
+        "Critics rightly caution that micro-forests are not a silver bullet for climate change; their total carbon sequestration remains modest compared with preserving intact natural forests. Yet as rapid, space-efficient thermal buffers embedded beside schools, transit corridors, and parking lots, they offer cities a remarkably pragmatic layer of heat resilience."
+      ],
+      "vocabHighlights": [
+        {
+          "word": "ambient",
+          "ipa": "/ˈæm.bi.ənt/",
+          "contextMeaning": "Relating to the immediate surrounding environment or air.",
+          "paragraphIndex": 0
+        },
+        {
+          "word": "indigenous",
+          "ipa": "/ɪnˈdɪdʒ.ə.nəs/",
+          "contextMeaning": "Originating or occurring naturally in a particular region; native.",
+          "paragraphIndex": 1
+        },
+        {
+          "word": "sequestration",
+          "ipa": "/ˌsiː.kwesˈtreɪ.ʃən/",
+          "contextMeaning": "The long-term capture and storage of atmospheric carbon.",
+          "paragraphIndex": 3
+        },
+        {
+          "word": "silver bullet",
+          "ipa": "/ˌsɪl.vər ˈbʊl.ɪt/",
+          "contextMeaning": "A single simple solution to a complex problem.",
+          "paragraphIndex": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-b2-02-q1",
+          "type": "detail",
+          "prompt": "Why are traditional large parks difficult to build in dense modern cities?",
+          "options": [
+            "Native trees cannot survive next to concrete buildings.",
+            "Available urban land is extremely scarce in built-up districts.",
+            "Large parks increase nighttime electricity demand.",
+            "City residents prefer tennis courts over green spaces."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Micro-forests prove native trees can thrive in urban plots.",
+            "Correct: Paragraph 2 states 'land scarcity makes carving out multi-hectare green spaces nearly impossible'.",
+            "Incorrect: Asphalt and concrete—not parks—drive up heat and power demand.",
+            "Incorrect: 'Tennis court' is used only as a size comparison."
+          ],
+          "evidenceParagraph": 1
+        },
+        {
+          "id": "rdg-b2-02-q2",
+          "type": "detail",
+          "prompt": "What accelerates tree growth inside a Miyawaki micro-forest?",
+          "options": [
+            "Continuous automated drip irrigation year-round",
+            "Dense planting in rich soil that triggers upward competition for light",
+            "Importing fast-growing non-native ornamental trees",
+            "Applying synthetic chemical fertilizers every month"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Paragraph 3 notes virtually no irrigation is needed once established.",
+            "Correct: Paragraph 2 explains dense native clustering makes seedlings compete upward for sunlight.",
+            "Incorrect: The method strictly relies on native/indigenous species.",
+            "Incorrect: Chemical maintenance is unnecessary once established."
+          ],
+          "evidenceParagraph": 1
+        },
+        {
+          "id": "rdg-b2-02-q3",
+          "type": "detail",
+          "prompt": "Which limitation of urban micro-forests does the passage acknowledge?",
+          "options": [
+            "They take more than thirty years to cool surrounding air.",
+            "They store relatively limited total carbon compared to intact natural forests.",
+            "They worsen urban flooding during heavy rainstorms.",
+            "They require constant watering during dry seasons."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Benefits appear within about three years.",
+            "Correct: Paragraph 4 notes their total carbon sequestration is modest compared with intact natural forests.",
+            "Incorrect: Paragraph 3 says they absorb sudden stormwater runoff.",
+            "Incorrect: Established native plots require virtually no irrigation."
+          ],
+          "evidenceParagraph": 3
+        },
+        {
+          "id": "rdg-b2-02-q4",
+          "type": "vocab-in-context",
+          "prompt": "In paragraph 4, saying micro-forests are 'not a silver bullet' means they:",
+          "options": [
+            "are too expensive for developing cities to afford",
+            "cannot single-handedly solve the entire climate crisis",
+            "fail to lower temperatures near asphalt roads",
+            "should replace existing national forest conservation"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Cost is not the meaning of 'silver bullet'.",
+            "Correct: 'not a silver bullet' means not a complete standalone cure for climate change.",
+            "Incorrect: Field data confirms 2–4°C local cooling.",
+            "Incorrect: The sentence actually underscores preserving intact natural forests."
+          ],
+          "evidenceParagraph": 3
+        },
+        {
+          "id": "rdg-b2-02-q5",
+          "type": "author-purpose",
+          "prompt": "What is the author's overall attitude toward urban micro-forests?",
+          "options": [
+            "Skeptical and dismissive",
+            "Balanced yet clearly supportive of their practical cooling value",
+            "Overly enthusiastic, claiming they solve global warming alone",
+            "Indifferent, presenting no clear conclusion"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: The author endorses them as 'a remarkably pragmatic layer of heat resilience'.",
+            "Correct: The author acknowledges carbon-capture limits while affirming their strong practical value for urban heat.",
+            "Incorrect: Paragraph 4 explicitly tempers claims by saying they are not a silver bullet.",
+            "Incorrect: The final sentence states a clear evaluative judgment."
+          ],
+          "evidenceParagraph": 3
+        }
+      ],
+      "wordCount": 237
+    },
+    {
+      "id": "rdg-c1-01",
+      "title": "Algorithmic Over-Reliance and the Deskilling Paradox",
+      "cefr": "C1",
+      "topic": "Cognitive Science & AI Ethics",
+      "recommendedTimeSec": 480,
+      "paragraphs": [
+        "Automation has long promised to liberate human professionals from tedious routine work so they can focus on higher-order judgment. Yet cognitive ergonomists studying aviation, radiology, and software engineering have documented a recurring irony known as the deskilling paradox: the more reliably an automated assistant handles everyday cases, the less prepared human operators become to intervene during the rare, ambiguous edge cases where automation fails.",
+        "This erosion stems from two intertwined psychological mechanisms. First, automation bias inclines people to accept confident machine recommendations at face value, especially under time pressure—even when contradictory evidence sits directly in front of them. Second, mastery of complex domains is rarely maintained through passive supervision alone. Just as pilots who rely exclusively on autopilot gradually lose intuitive manual flying feel, junior developers who routinely accept AI-generated code without mentally tracing control flow risk missing the subtle architectural intuitions required to diagnose novel production failures.",
+        "Crucially, empirical studies reveal an asymmetric impact across experience levels. Senior practitioners often experience genuine productivity boosts from algorithmic copilots because their existing mental models allow them to spot hallucinated assumptions instantaneously. Novices, however, face a steeper developmental hazard: delegating foundational struggle can produce the outward appearance of rapid output while hollowing out the diagnostic fluency they will need five years later.",
+        "Addressing this paradox does not call for rejecting intelligent tooling altogether. Instead, forward-looking organizations are experimenting with 'cognitive forcing functions'—workflows that require practitioners to formulate an initial hypothesis before viewing an AI suggestion, schedule periodic unassisted drills, and evaluate code or clinical decisions through adversarial review. Preserving human agency in an automated era, it turns out, requires deliberately designing friction back into the learning loop."
+      ],
+      "vocabHighlights": [
+        {
+          "word": "deskilling",
+          "ipa": "/diːˈskɪl.ɪŋ/",
+          "contextMeaning": "The gradual loss of human proficiency when tasks are delegated to automation.",
+          "paragraphIndex": 0
+        },
+        {
+          "word": "at face value",
+          "ipa": "/æt feɪs ˈvæl.juː/",
+          "contextMeaning": "Accepting something as true without critical verification.",
+          "paragraphIndex": 1
+        },
+        {
+          "word": "asymmetric",
+          "ipa": "/ˌeɪ.sɪˈmet.rɪk/",
+          "contextMeaning": "Unequal or differing sharply between two groups.",
+          "paragraphIndex": 2
+        },
+        {
+          "word": "friction",
+          "ipa": "/ˈfrɪk.ʃən/",
+          "contextMeaning": "Intentional effort or resistance added to prompt deeper thinking.",
+          "paragraphIndex": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-c1-01-q1",
+          "type": "main-idea",
+          "prompt": "Which statement best summarizes the deskilling paradox described in the passage?",
+          "options": [
+            "Automated tools fail more often than human operators on routine tasks.",
+            "Highly reliable automation can erode the human expertise needed when automation breaks down.",
+            "Senior engineers benefit less from AI copilots than junior students do.",
+            "Cognitive ergonomists recommend banning autopilot in commercial aviation."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: The paradox arises precisely BECAUSE automation handles routine tasks reliably.",
+            "Correct: Paragraph 1 defines the paradox as reliable routine automation degrading readiness for rare edge-case failures.",
+            "Incorrect: Paragraph 3 states the exact opposite—seniors benefit more safely while novices face developmental risk.",
+            "Incorrect: Paragraph 4 explicitly rejects abandoning intelligent tools."
+          ],
+          "evidenceParagraph": 0
+        },
+        {
+          "id": "rdg-c1-01-q2",
+          "type": "detail",
+          "prompt": "Why do experienced practitioners generally benefit more safely from AI copilots than novices?",
+          "options": [
+            "Seniors are exempt from time pressure in the workplace.",
+            "Their established mental models help them detect flawed AI assumptions quickly.",
+            "They use completely different software tools with zero error rates.",
+            "Novices refuse to follow automated recommendations."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Time pressure is not said to spare senior workers.",
+            "Correct: Paragraph 3 explains seniors' existing mental models let them spot hallucinated assumptions instantaneously.",
+            "Incorrect: No zero-error tool is claimed.",
+            "Incorrect: Novices tend to over-rely on, not refuse, suggestions."
+          ],
+          "evidenceParagraph": 2
+        },
+        {
+          "id": "rdg-c1-01-q3",
+          "type": "vocab-in-context",
+          "prompt": "In paragraph 3, 'hollowing out' is used metaphorically to mean:",
+          "options": [
+            "making something physically lighter",
+            "quietly eroding underlying substance or capability",
+            "exposing hidden security bugs in software",
+            "speeding up early career promotions"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Literal physical meaning does not fit 'diagnostic fluency'.",
+            "Correct: Output looks rapid on the surface while underlying diagnostic skill is silently emptied/eroded.",
+            "Incorrect: Not about discovering security bugs.",
+            "Incorrect: Not about promotions."
+          ],
+          "evidenceParagraph": 2
+        },
+        {
+          "id": "rdg-c1-01-q4",
+          "type": "detail",
+          "prompt": "Which workplace practice exemplifies a 'cognitive forcing function' mentioned in paragraph 4?",
+          "options": [
+            "Auto-accepting every AI code patch that passes syntax checks",
+            "Requiring an engineer to form their own diagnosis before revealing the AI's output",
+            "Removing all documentation from onboarding programs",
+            "Measuring productivity solely by lines of code generated per hour"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Auto-accepting worsens automation bias.",
+            "Correct: Paragraph 4 specifically cites formulating an initial hypothesis before viewing an AI suggestion.",
+            "Incorrect: Not mentioned.",
+            "Incorrect: Measuring raw output volume hides deskilling."
+          ],
+          "evidenceParagraph": 3
+        },
+        {
+          "id": "rdg-c1-01-q5",
+          "type": "inference",
+          "prompt": "What assumption underlies the author's concluding sentence?",
+          "options": [
+            "All user-interface friction is harmful and should be removed.",
+            "Some deliberate mental effort is essential for sustaining genuine expertise.",
+            "Human judgment will become completely unnecessary within five years.",
+            "AI assistants should intentionally output wrong answers to train users."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: The conclusion explicitly argues FOR designing deliberate friction back into learning.",
+            "Correct: Productive friction keeps human agency and mental models sharp.",
+            "Incorrect: The author argues human agency remains vital for ambiguous edge cases.",
+            "Incorrect: Adversarial review and hypothesis-first workflows are proposed—not sabotaging AI outputs."
+          ],
+          "evidenceParagraph": 3
+        }
+      ],
+      "wordCount": 275
+    },
+    {
+      "id": "rdg-c1-02",
+      "title": "Reproducibility in Empirical Computing: Beyond Open Code",
+      "cefr": "C1",
+      "topic": "Research Methodology & Academic Publishing",
+      "recommendedTimeSec": 480,
+      "paragraphs": [
+        "Over the last decade, top computer science conferences have made admirable strides toward transparency by encouraging—and often rewarding—authors who publish their source code alongside accepted papers. Intuition suggests that uploading a public repository should settle reproducibility concerns once and for all. In practice, however, independent replication audits repeatedly discover that a striking fraction of open-code studies fail to reproduce their reported headline numbers.",
+        "The culprit is rarely deliberate misconduct. More often, fragility hides inside unrecorded environmental details: subtle discrepancies in compiler optimizations, unpinned library dependencies, undocumented random seeds, or hardware-specific floating-point behaviors across GPU generations. Worse still, when researchers evaluate dozens of hyperparameter configurations but publish only the single luckiest run without disclosing total search compute, readers cannot distinguish genuine algorithmic advances from statistical noise.",
+        "To close this gap, methodology reformers advocate shifting from 'code-available' toward 'execution-verifiable' artifacts. Containerized environments, deterministic build scripts, and pre-registered evaluation protocols reduce setup drift dramatically. Equally important is reporting performance distributions across multiple random seeds—complete with variance intervals—rather than cherry-picked peak scores.",
+        "Admittedly, rigorous artifact curation demands extra engineering hours that academic incentive structures still undervalue relative to rapid paper counts. Yet as empirical computing increasingly informs safety-critical systems in healthcare, finance, and transportation, treating reproducibility as an optional afterthought is no longer tenable. Credible science requires results that survive outside the author's own workstation."
+      ],
+      "vocabHighlights": [
+        {
+          "word": "culprit",
+          "ipa": "/ˈkʌl.prɪt/",
+          "contextMeaning": "The underlying cause of a problem or failure.",
+          "paragraphIndex": 1
+        },
+        {
+          "word": "unpinned",
+          "ipa": "/ʌnˈpɪnd/",
+          "contextMeaning": "Not locked to an exact software version number.",
+          "paragraphIndex": 1
+        },
+        {
+          "word": "cherry-picked",
+          "ipa": "/ˈtʃer.i.pɪkt/",
+          "contextMeaning": "Selectively chosen to present the most favorable result.",
+          "paragraphIndex": 2
+        },
+        {
+          "word": "tenable",
+          "ipa": "/ˈten.ə.bəl/",
+          "contextMeaning": "Able to be defended or justified rationally.",
+          "paragraphIndex": 3
+        }
+      ],
+      "questions": [
+        {
+          "id": "rdg-c1-02-q1",
+          "type": "main-idea",
+          "prompt": "What central argument does the author advance in the passage?",
+          "options": [
+            "Most irreproducible computing papers result from intentional academic fraud.",
+            "Releasing source code alone is insufficient; credible computing research requires verifiable environments and honest variance reporting.",
+            "Top conferences should ban GPU-accelerated experiments until hardware is standardized.",
+            "Containerized software eliminates the need for peer review in computer science."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Paragraph 2 explicitly states the culprit is 'rarely deliberate misconduct'.",
+            "Correct: The passage explains why open code fails to reproduce and advocates execution-verifiable artifacts plus multi-seed reporting.",
+            "Incorrect: Banning GPUs is never proposed.",
+            "Incorrect: Peer review is not dismissed."
+          ],
+          "evidenceParagraph": 2
+        },
+        {
+          "id": "rdg-c1-02-q2",
+          "type": "detail",
+          "prompt": "Why does reporting only the single best hyperparameter run mislead readers?",
+          "options": [
+            "It reveals proprietary company secrets.",
+            "It hides whether gains reflect true algorithmic improvement or lucky statistical noise.",
+            "It makes container images too large to download.",
+            "It violates open-source software licensing terms."
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Trade secrets are not mentioned.",
+            "Correct: Paragraph 2 explains readers cannot separate genuine advances from statistical noise without search compute and variance.",
+            "Incorrect: Container size is unrelated.",
+            "Incorrect: Licensing is not discussed."
+          ],
+          "evidenceParagraph": 1
+        },
+        {
+          "id": "rdg-c1-02-q3",
+          "type": "detail",
+          "prompt": "According to paragraph 4, what institutional factor slows broader adoption of rigorous artifact curation?",
+          "options": [
+            "Lack of available container software on campus servers",
+            "Academic reward systems that favor publishing more papers quickly over careful artifact engineering",
+            "Resistance from healthcare and financial regulators",
+            "Prohibitions against sharing random seeds in journals"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Software availability is not cited as the barrier.",
+            "Correct: Paragraph 4 notes academic incentives undervalue extra engineering hours relative to rapid paper counts.",
+            "Incorrect: Safety-critical sectors motivate MORE rigor, not resistance.",
+            "Incorrect: No such prohibition exists in the text."
+          ],
+          "evidenceParagraph": 3
+        },
+        {
+          "id": "rdg-c1-02-q4",
+          "type": "vocab-in-context",
+          "prompt": "In paragraph 4, 'no longer tenable' most nearly means:",
+          "options": [
+            "no longer affordable",
+            "no longer justifiable",
+            "no longer measurable",
+            "no longer legal"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: 'tenable' refers to intellectual/rational defensibility, not financial price.",
+            "Correct: 'no longer tenable' means no longer defensible or justifiable.",
+            "Incorrect: Does not mean 'measurable'.",
+            "Incorrect: Refers to scientific defensibility rather than strict legality."
+          ],
+          "evidenceParagraph": 3
+        },
+        {
+          "id": "rdg-c1-02-q5",
+          "type": "inference",
+          "prompt": "Which submission would best satisfy the methodology reformers described in paragraph 3?",
+          "options": [
+            "A GitHub link containing undocumented scripts and the single highest accuracy score",
+            "A Dockerized repo with locked versions, deterministic scripts, and mean/variance metrics across five seeds",
+            "A PDF paper describing the algorithm verbally without releasing code",
+            "A blog post summarizing benchmark improvements on proprietary internal hardware"
+          ],
+          "answerIndex": 1,
+          "distractorRationales": [
+            "Incorrect: Fails both environment reproducibility and variance reporting.",
+            "Correct: Matches containerized environments, pinned dependencies, deterministic scripts, and multi-seed variance reporting.",
+            "Incorrect: Even less verifiable than open code.",
+            "Incorrect: Unverifiable outside the author's internal hardware."
+          ],
+          "evidenceParagraph": 2
+        }
+      ],
+      "wordCount": 221
+    }
+  ]
+}

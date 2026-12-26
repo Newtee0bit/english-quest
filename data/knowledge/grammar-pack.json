@@ -1,0 +1,945 @@
+{
+  "packId": "grammar-pack",
+  "version": "1.0.0",
+  "title": "Exam Grammar Mastery Pack (CEFR B1-C1)",
+  "description": "12 high-frequency proficiency exam grammar modules with formulas, error traps, examples, and 36 exam-grade practice items with per-option explanations.",
+  "cefrRange": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "topicCount": 12,
+  "questionCount": 36,
+  "topics": [
+    {
+      "id": "grm-01",
+      "title": "Present Perfect vs. Past Simple & Time Markers",
+      "cefr": "B1",
+      "category": "Tenses",
+      "coreRule": "Use Past Simple for actions tied to a finished past time (yesterday, in 2022, ago, last week). Use Present Perfect (have/has + V3) for unfinished periods (since, for, so far, recently) or past actions with present relevance.",
+      "formula": "Past Simple: S + V2 (finished time) | Present Perfect: S + have/has + V3 (since/for/yet/so far)",
+      "commonTraps": [
+        {
+          "trap": "Using Present Perfect with a specific past timestamp",
+          "wrong": "The lab has purchased three oscilloscopes in 2023.",
+          "right": "The lab purchased three oscilloscopes in 2023.",
+          "why": "'In 2023' anchors the event to a completed past time, requiring Past Simple."
+        },
+        {
+          "trap": "Using Past Simple with 'since + past point'",
+          "wrong": "User sign-ups doubled since the app launched last month.",
+          "right": "User sign-ups have doubled since the app launched last month.",
+          "why": "A main clause paired with 'since + past event' connects past to present, requiring Present Perfect."
+        }
+      ],
+      "examples": [
+        "Since the update rolled out in March, server latency has dropped by 40 percent.",
+        "She completed her internship in Tokyo two years ago."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-01-q1",
+          "cefr": "B1",
+          "prompt": "Since the university upgraded its campus fiber network, average download speeds ___ dramatically.",
+          "options": [
+            "increased",
+            "have increased",
+            "are increasing",
+            "had increased"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Past Simple breaks the bridge from the past event ('since...') to the present.",
+            "Correct: 'Since + past clause' requires Present Perfect ('have increased') in the main clause.",
+            "Incorrect: Present Continuous describes an action happening right now, not a cumulative change since a past point.",
+            "Incorrect: Past Perfect requires a second later past reference point, which is absent here."
+          ]
+        },
+        {
+          "id": "grm-01-q2",
+          "cefr": "B1",
+          "prompt": "The research consortium ___ its first open-hardware benchmark back in 2021.",
+          "options": [
+            "has released",
+            "released",
+            "releases",
+            "has been releasing"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'back in 2021' is a finished past time marker that cannot pair with Present Perfect.",
+            "Correct: Finished past time markers ('in 2021') require Past Simple ('released').",
+            "Incorrect: Present Simple expresses general truths or habits, not a 2021 milestone.",
+            "Incorrect: Present Perfect Continuous implies an ongoing action continuing to now."
+          ]
+        },
+        {
+          "id": "grm-01-q3",
+          "cefr": "B2",
+          "prompt": "By the time the external auditors arrived, the finance team ___ all quarterly invoices.",
+          "options": [
+            "reconciled",
+            "has reconciled",
+            "had reconciled",
+            "would reconcile"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: While occasionally heard informally, 'By the time + Past Simple' strictly tests Past Perfect on exams.",
+            "Incorrect: Present Perfect cannot anchor before a past event ('arrived').",
+            "Correct: Past Perfect ('had reconciled') shows an action completed prior to another past moment ('arrived').",
+            "Incorrect: 'would reconcile' expresses future-in-the-past or habit, not prior completion."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-02",
+      "title": "Future Forms & Time/Condition Clauses",
+      "cefr": "B1",
+      "category": "Tenses",
+      "coreRule": "Never use 'will' inside future time clauses introduced by when, once, as soon as, until, before, or after. Use Present Simple (or Present Perfect to stress completion) inside the time clause, and 'will' in the main clause.",
+      "formula": "Main clause (will + V1) + when/once/as soon as/until + Present Simple (or Present Perfect)",
+      "commonTraps": [
+        {
+          "trap": "Putting 'will' after 'when', 'once', or 'as soon as'",
+          "wrong": "We will deploy the patch as soon as QA will approve it.",
+          "right": "We will deploy the patch as soon as QA approves it.",
+          "why": "Subordinate future time clauses drop 'will' and use Present Simple."
+        }
+      ],
+      "examples": [
+        "Once the compiler finishes building, the test suite will run automatically.",
+        "By next June, the students will have completed their capstone project."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-02-q1",
+          "cefr": "B1",
+          "prompt": "The registration portal will automatically send your seat number as soon as your payment ___.",
+          "options": [
+            "will clear",
+            "clears",
+            "cleared",
+            "would clear"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Never use 'will' inside a time clause starting with 'as soon as'.",
+            "Correct: Present Simple ('clears') is required inside future time clauses.",
+            "Incorrect: Past Simple mismatches the future main clause ('will send').",
+            "Incorrect: 'would clear' is conditional/past-future, not valid after 'as soon as' with 'will'."
+          ]
+        },
+        {
+          "id": "grm-02-q2",
+          "cefr": "B2",
+          "prompt": "By the end of this decade, autonomous delivery fleets ___ across most major logistics hubs.",
+          "options": [
+            "will operate",
+            "will have been deployed",
+            "are deployed",
+            "have deployed"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Simple future does not capture completion prior to the deadline ('By the end of...').",
+            "Correct: 'By + future time' pairs with Future Perfect ('will have been deployed') to mark completion before that point.",
+            "Incorrect: Present Simple passive lacks the future-completion aspect.",
+            "Incorrect: Present Perfect is active and refers to up-to-present time."
+          ]
+        },
+        {
+          "id": "grm-02-q3",
+          "cefr": "B1",
+          "prompt": "Please do not unplug the microcontroller until the status LED ___ flashing.",
+          "options": [
+            "will stop",
+            "stops",
+            "stopped",
+            "is stopping"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Avoid 'will' after the time conjunction 'until'.",
+            "Correct: Imperative main clause + 'until' + Present Simple ('stops').",
+            "Incorrect: Past Simple clashes with a present/future instruction.",
+            "Incorrect: 'stop' as a single transition point is normally simple, not continuous here."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-03",
+      "title": "Subject-Verb Agreement with Complex Noun Phrases",
+      "cefr": "B1",
+      "category": "Agreement",
+      "coreRule": "Match the verb to the TRUE head noun of the subject, ignoring prepositional phrases ('of...', 'along with...', 'as well as...'). Watch out for 'the number of' (singular) vs. 'a number of' (plural), and 'neither...nor / either...or' (match the nearer subject).",
+      "formula": "Head Noun + [prepositional phrase] + Verb matching Head Noun | The number of + plural N + singular V",
+      "commonTraps": [
+        {
+          "trap": "Matching the verb to the noun right before it inside a prepositional phrase",
+          "wrong": "The accuracy of the new optical sensors have improved.",
+          "right": "The accuracy of the new optical sensors has improved.",
+          "why": "The head subject is 'accuracy' (singular), not 'sensors'."
+        },
+        {
+          "trap": "Confusing 'the number of' with 'a number of'",
+          "wrong": "The number of applicants have risen sharply.",
+          "right": "The number of applicants has risen sharply.",
+          "why": "'The number of' refers to one statistical figure (singular); 'a number of' means 'several' (plural)."
+        }
+      ],
+      "examples": [
+        "The lead researcher, along with two graduate assistants, is presenting the paper.",
+        "Neither the router nor the backup switches were damaged by the surge."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-03-q1",
+          "cefr": "B1",
+          "prompt": "The number of students enrolling in cybersecurity electives ___ doubled over the past three years.",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "were"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'have' is plural, but 'The number of...' takes a singular verb.",
+            "Correct: 'The number of + plural noun' is singular ('has doubled').",
+            "Incorrect: 'are doubled' is plural and awkwardly passive here.",
+            "Incorrect: 'were' is plural and mismatches 'over the past three years'."
+          ]
+        },
+        {
+          "id": "grm-03-q2",
+          "cefr": "B2",
+          "prompt": "The firmware specification, together with all safety diagrams, ___ stored in the shared repository.",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "have been"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: Phrases like 'together with' or 'as well as' do NOT make a singular subject plural.",
+            "Incorrect: Plural past verb does not agree with singular 'specification'.",
+            "Correct: The true subject is singular 'The firmware specification', taking 'is'.",
+            "Incorrect: 'have been' is plural."
+          ]
+        },
+        {
+          "id": "grm-03-q3",
+          "cefr": "B2",
+          "prompt": "Neither the dataset labels nor the preprocessing pipeline ___ responsible for the drop in precision.",
+          "options": [
+            "were",
+            "was",
+            "are",
+            "have been"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: With 'neither...nor', the verb agrees with the CLOSER subject ('pipeline', singular).",
+            "Correct: 'the preprocessing pipeline' is singular and nearest to the verb, so 'was' is correct.",
+            "Incorrect: Plural verb 'are' disagrees with singular 'pipeline'.",
+            "Incorrect: Plural verb 'have been' disagrees with singular 'pipeline'."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-04",
+      "title": "Passive Voice & Causative Structures",
+      "cefr": "B1",
+      "category": "Voice",
+      "coreRule": "Use Passive Voice (be + V3) when the receiver of the action matters more than the doer—especially in academic processes and reports. Use Causatives ('have/get something done') when someone arranges for another party to perform a service.",
+      "formula": "Passive: S + be (tense) + V3 | Causative: S + have/get + Object + V3",
+      "commonTraps": [
+        {
+          "trap": "Using active V1/V-ing when the subject receives the action",
+          "wrong": "The circuit board must inspect before shipping.",
+          "right": "The circuit board must be inspected before shipping.",
+          "why": "A circuit board cannot inspect itself; modal passive requires 'must be + V3'."
+        }
+      ],
+      "examples": [
+        "All submissions are anonymized before being reviewed by the committee.",
+        "The lab had its thermal cameras recalibrated last Tuesday."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-04-q1",
+          "cefr": "B1",
+          "prompt": "All scholarship applications must ___ through the official portal before midnight.",
+          "options": [
+            "submit",
+            "be submitted",
+            "submitting",
+            "have submitted"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Applications cannot submit themselves; passive voice is needed.",
+            "Correct: Modal passive ('must be submitted') fits a receiver subject.",
+            "Incorrect: Bare gerund cannot follow the modal 'must'.",
+            "Incorrect: Active perfect infinitive implies the applications performed the action."
+          ]
+        },
+        {
+          "id": "grm-04-q2",
+          "cefr": "B2",
+          "prompt": "Before the product demo, the startup had its mobile interface ___ by an accessibility specialist.",
+          "options": [
+            "audit",
+            "auditing",
+            "audited",
+            "to audit"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: Base verb 'audit' is used when the object is the agent ('had a specialist audit it').",
+            "Incorrect: Present participle 'auditing' would mean the interface was performing the audit.",
+            "Correct: Passive causative 'have + object + V3' ('had its interface audited').",
+            "Incorrect: 'have' as a causative does not take 'to + V1'."
+          ]
+        },
+        {
+          "id": "grm-04-q3",
+          "cefr": "B2",
+          "prompt": "The new battery chemistry is widely believed ___ charging degradation by nearly half.",
+          "options": [
+            "to reduce",
+            "reducing",
+            "that it reduces",
+            "reduce"
+          ],
+          "answerIndex": 0,
+          "optionExplanations": [
+            "Correct: Personal passive reporting structure uses 'be believed/expected + to-infinitive'.",
+            "Incorrect: 'be believed' takes a to-infinitive, not a gerund.",
+            "Incorrect: 'It is believed that...' uses a dummy 'It', not a personal subject.",
+            "Incorrect: Bare infinitive is ungrammatical after passive 'be believed'."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-05",
+      "title": "Relative Clauses (Defining, Non-Defining & Reduced)",
+      "cefr": "B2",
+      "category": "Clauses",
+      "coreRule": "Never use 'that' after a comma in a non-defining relative clause—use 'which' or 'who'. You can reduce a relative clause by dropping 'who/which/that + be': keep V-ing for active meaning and V3 for passive meaning.",
+      "formula": "Non-defining: ..., which/who ..., | Reduced active: N + V-ing | Reduced passive: N + V3",
+      "commonTraps": [
+        {
+          "trap": "Using 'that' after a comma",
+          "wrong": "The report, that was published in May, sparked debate.",
+          "right": "The report, which was published in May, sparked debate.",
+          "why": "Non-defining clauses set off by commas prohibit 'that'."
+        },
+        {
+          "trap": "Confusing 'where' with 'which' when there is no preposition",
+          "wrong": "This is the laboratory where we built.",
+          "right": "This is the laboratory which we built. / where we worked.",
+          "why": "'where' replaces 'in/at which'; if the verb needs a direct object ('built'), use 'which/that'."
+        }
+      ],
+      "examples": [
+        "The algorithm proposed by the Kyoto team outperforms baseline models.",
+        "The conference moved to Singapore, which pleased delegates from Southeast Asia."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-05-q1",
+          "cefr": "B2",
+          "prompt": "The committee approved the revised budget, ___ will allow the lab to purchase two new GPU servers.",
+          "options": [
+            "that",
+            "what",
+            "which",
+            "where"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: 'that' cannot introduce a non-defining clause after a comma.",
+            "Incorrect: 'what' means 'the thing that' and cannot take a preceding clause as antecedent.",
+            "Correct: ', which' properly refers back to the preceding clause/noun in a non-defining clause.",
+            "Incorrect: 'where' refers to a location, not a subject for 'will allow'."
+          ]
+        },
+        {
+          "id": "grm-05-q2",
+          "cefr": "B2",
+          "prompt": "Candidates ___ for the graduate fellowship must submit two academic references.",
+          "options": [
+            "apply",
+            "applying",
+            "applied",
+            "are applying"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Two finite main verbs ('apply' and 'must submit') cannot appear without a conjunction/pronoun.",
+            "Correct: Reduced active relative clause ('who are applying' -> 'applying').",
+            "Incorrect: Past participle 'applied' implies passive meaning, but candidates actively apply.",
+            "Incorrect: Missing relative pronoun 'who' before finite verb 'are applying'."
+          ]
+        },
+        {
+          "id": "grm-05-q3",
+          "cefr": "B2",
+          "prompt": "Any telemetry packets ___ during the network blackout will be retransmitted once connectivity resumes.",
+          "options": [
+            "losing",
+            "lost",
+            "which lost",
+            "to lose"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'losing' is active; packets do not lose something—they are lost.",
+            "Correct: Reduced passive relative clause ('that are lost' -> 'lost').",
+            "Incorrect: 'which lost' is active and missing 'were'.",
+            "Incorrect: 'to lose' implies future purpose, not past/passive loss."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-06",
+      "title": "Conditionals (Types 0–3 & Mixed Conditionals)",
+      "cefr": "B2",
+      "category": "Conditionals",
+      "coreRule": "Match the time frame of cause and result: Type 2 (unreal present: If + V2, would + V1), Type 3 (unreal past: If + had V3, would have V3), and Mixed Conditionals (unreal past cause -> present result: If + had V3, would + V1 now).",
+      "formula": "Type 3: If S + had V3, S + would have V3 | Mixed: If S + had V3, S + would + V1 (now)",
+      "commonTraps": [
+        {
+          "trap": "Putting 'would have' inside the 'if'-clause",
+          "wrong": "If they would have backed up the database, nothing would have been lost.",
+          "right": "If they had backed up the database, nothing would have been lost.",
+          "why": "Standard English prohibits 'would/would have' in conditional 'if'-clauses."
+        }
+      ],
+      "examples": [
+        "If we had standardized the API earlier, we wouldn't be refactoring it today.",
+        "Unless the temperature drops below 70°C, the fan continues running."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-06-q1",
+          "cefr": "B2",
+          "prompt": "If the team had automated the test pipeline last semester, they ___ manually verifying builds right now.",
+          "options": [
+            "would not have been",
+            "will not be",
+            "would not be",
+            "were not"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: 'would not have been' refers to a finished past result, contradicting 'right now'.",
+            "Incorrect: 'will not be' mixes Type 1 real future with an unreal past 'had automated'.",
+            "Correct: Mixed conditional links an unreal past condition ('had automated') to an unreal present result ('would not be ... right now').",
+            "Incorrect: 'were not' lacks the conditional modal 'would'."
+          ]
+        },
+        {
+          "id": "grm-06-q2",
+          "cefr": "B2",
+          "prompt": "The prototype would have passed thermal certification if the engineers ___ a copper heat sink.",
+          "options": [
+            "would install",
+            "installed",
+            "had installed",
+            "have installed"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: Never place 'would' inside the if-clause.",
+            "Incorrect: Past Simple forms Type 2 (present unreal), mismatching 'would have passed'.",
+            "Correct: Type 3 conditional pairs 'would have + V3' with 'if + Past Perfect (had installed)'.",
+            "Incorrect: Present Perfect cannot form an unreal past condition."
+          ]
+        },
+        {
+          "id": "grm-06-q3",
+          "cefr": "B2",
+          "prompt": "___ the backup generator fail during the storm, emergency lighting activates within two seconds.",
+          "options": [
+            "Should",
+            "Had",
+            "Were",
+            "Unless"
+          ],
+          "answerIndex": 0,
+          "optionExplanations": [
+            "Correct: 'Should + S + V1' is formal inverted Type 1 conditional ('If the generator should fail').",
+            "Incorrect: 'Had' requires V3 ('Had failed') for past unreal Type 3.",
+            "Incorrect: 'Were' requires 'to + V1' ('Were the generator to fail').",
+            "Incorrect: 'Unless' requires finite 'fails' and would invert the sentence logic."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-07",
+      "title": "Modal Verbs of Deduction & Past Speculation",
+      "cefr": "B2",
+      "category": "Modals",
+      "coreRule": "Use modal + have + V3 to speculate about past events: 'must have V3' (near certainty), 'might/could have V3' (possibility), 'can't/couldn't have V3' (impossibility), and 'should have V3' (unfulfilled past expectation or regret).",
+      "formula": "Past deduction: must / might / can't + have + V3 | Past regret/criticism: should (not) + have + V3",
+      "commonTraps": [
+        {
+          "trap": "Using 'mustn't have' for logical impossibility",
+          "wrong": "He mustn't have forgotten the exam—he studied all night.",
+          "right": "He can't have forgotten the exam—he studied all night.",
+          "why": "The negative of logical 'must have' is 'can't/couldn't have', never 'mustn't have'."
+        }
+      ],
+      "examples": [
+        "The build log is empty; the server must have crashed before writing to disk.",
+        "We should have pinned the dependency versions before deploying."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-07-q1",
+          "cefr": "B2",
+          "prompt": "The conference hall lights are off and the doors are locked; the keynote session ___ already.",
+          "options": [
+            "must finish",
+            "must have finished",
+            "should finish",
+            "can't have finished"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'must finish' expresses present obligation or future necessity, not past deduction.",
+            "Correct: 'must have finished' expresses strong logical certainty about a past event.",
+            "Incorrect: 'should finish' expresses expectation or advice for the future.",
+            "Incorrect: 'can't have finished' contradicts the locked doors and darkened hall."
+          ]
+        },
+        {
+          "id": "grm-07-q2",
+          "cefr": "B2",
+          "prompt": "Nadia ___ the confidential file—her badge logs show she was at a client site all afternoon.",
+          "options": [
+            "mustn't have accessed",
+            "can't have accessed",
+            "shouldn't have accessed",
+            "needn't have accessed"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'mustn't have' is not standard English for past logical impossibility.",
+            "Correct: 'can't have + V3' expresses logical impossibility in the past based on evidence.",
+            "Incorrect: 'shouldn't have' implies she DID access it and it was wrong.",
+            "Incorrect: 'needn't have' implies she DID access it unnecessarily."
+          ]
+        },
+        {
+          "id": "grm-07-q3",
+          "cefr": "B2",
+          "prompt": "We ___ the hotel room in advance; it turned out the conference provided free accommodation.",
+          "options": [
+            "mustn't have booked",
+            "needn't have booked",
+            "can't have booked",
+            "might not book"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'mustn't have' is ungrammatical here.",
+            "Correct: 'needn't have + V3' means an action was performed in the past that turned out to be unnecessary.",
+            "Incorrect: 'can't have booked' claims the booking was impossible.",
+            "Incorrect: 'might not book' refers to the future, contradicting 'turned out'."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-08",
+      "title": "Participle Clauses & Dangling Modifiers",
+      "cefr": "B2",
+      "category": "Modifiers",
+      "coreRule": "When a sentence begins with a participle phrase (V-ing, V3, or Having + V3), the subject immediately following the comma MUST be the person or thing performing (V-ing) or receiving (V3) that participle action.",
+      "formula": "[Participle Clause], + [Matching Subject] + Main Verb",
+      "commonTraps": [
+        {
+          "trap": "Dangling modifier (subject mismatch after the comma)",
+          "wrong": "Walking into the lecture hall, the projector was already flickering.",
+          "right": "Walking into the lecture hall, the professor noticed the projector was flickering.",
+          "why": "The projector cannot 'walk into the hall'—the person walking must be the subject after the comma."
+        }
+      ],
+      "examples": [
+        "Having analyzed three years of logs, the engineers pinpointed the bottleneck.",
+        "Designed for low-power edge devices, the chip consumes under two watts."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-08-q1",
+          "cefr": "B2",
+          "prompt": "___ under extreme thermal stress, the ceramic casing showed zero micro-fractures.",
+          "options": [
+            "Testing",
+            "Having tested",
+            "Tested",
+            "To test"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: 'Testing' is active, implying the ceramic casing tested something else.",
+            "Incorrect: 'Having tested' is active and creates a dangling modifier.",
+            "Correct: Past participle 'Tested' expresses passive meaning matching 'the ceramic casing'.",
+            "Incorrect: 'To test' expresses purpose and does not fit passive observation."
+          ]
+        },
+        {
+          "id": "grm-08-q2",
+          "cefr": "C1",
+          "prompt": "Having reviewed the conflicting survey metrics, ___.",
+          "options": [
+            "the questionnaire was revised for clarity",
+            "several ambiguous items were removed",
+            "the research team redesigned the questionnaire",
+            "a second pilot test became necessary"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: Dangling modifier—'the questionnaire' did not review the metrics.",
+            "Incorrect: Dangling modifier—'ambiguous items' cannot review metrics.",
+            "Correct: 'the research team' is the logical agent who reviewed the metrics.",
+            "Incorrect: Dangling modifier—'a second pilot test' cannot review metrics."
+          ]
+        },
+        {
+          "id": "grm-08-q3",
+          "cefr": "C1",
+          "prompt": "___ the rapid expansion of open-weight models, smaller labs can now fine-tune domain assistants locally.",
+          "options": [
+            "Giving",
+            "Given",
+            "Having given",
+            "To give"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'Giving' means actively donating/handing over.",
+            "Correct: 'Given' functions as a preposition/participle meaning 'considering / taking into account'.",
+            "Incorrect: 'Having given' implies smaller labs gave the expansion.",
+            "Incorrect: 'To give' expresses purpose rather than background condition."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-09",
+      "title": "Gerunds vs. Infinitives & 'To + V-ing' Traps",
+      "cefr": "B1",
+      "category": "Verb Patterns",
+      "coreRule": "Some verbs take gerunds (avoid, consider, suggest, recommend, admit), while others take to-infinitives (afford, decide, manage, refuse). Critically, when 'to' is a PREPOSITION (look forward to, be used to, object to, contribute to, be committed to), it MUST be followed by V-ing!",
+      "formula": "Prepositional 'to' (committed to / accustomed to / object to) + V-ing (Gerund)",
+      "commonTraps": [
+        {
+          "trap": "Using V1 after prepositional 'to'",
+          "wrong": "The university is committed to reduce campus carbon emissions.",
+          "right": "The university is committed to reducing campus carbon emissions.",
+          "why": "In 'committed to', 'to' is a preposition, so the verb must take the gerund form (-ing)."
+        }
+      ],
+      "examples": [
+        "The advisor recommended revising the methodology section before submission.",
+        "Graduates quickly become accustomed to debugging unfamiliar codebases."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-09-q1",
+          "cefr": "B1",
+          "prompt": "The faculty is deeply committed to ___ equitable access to high-performance computing labs.",
+          "options": [
+            "provide",
+            "providing",
+            "provided",
+            "be provided"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'to' in 'committed to' is a preposition, not an infinitive marker.",
+            "Correct: Prepositional phrase 'be committed to' requires a gerund ('providing').",
+            "Incorrect: Past participle cannot follow the preposition 'to' directly.",
+            "Incorrect: Passive infinitive is grammatically wrong after 'committed to'."
+          ]
+        },
+        {
+          "id": "grm-09-q2",
+          "cefr": "B2",
+          "prompt": "Several privacy advocates objected to the city ___ facial-recognition cameras at transit gates.",
+          "options": [
+            "install",
+            "to install",
+            "installing",
+            "installed"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: Bare infinitive is ungrammatical after 'object to'.",
+            "Incorrect: 'object to' already contains the preposition 'to'; adding another 'to' is wrong.",
+            "Correct: 'object to + [subject] + V-ing' ('objected to the city installing...').",
+            "Incorrect: 'installed' would turn 'installing' into a mismatched past participle."
+          ]
+        },
+        {
+          "id": "grm-09-q3",
+          "cefr": "B2",
+          "prompt": "I clearly remember ___ the server credentials before leaving the lab, yet the login keeps failing.",
+          "options": [
+            "to update",
+            "updating",
+            "update",
+            "having been updated"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'remember to V1' means not forgetting a future duty, not recalling a past memory.",
+            "Correct: 'remember + V-ing' means recalling an action you already performed in the past.",
+            "Incorrect: Bare infinitive is ungrammatical after 'remember'.",
+            "Incorrect: Passive form implies 'I' was updated rather than the credentials."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-10",
+      "title": "Parallelism, Correlative Conjunctions & Comparisons",
+      "cefr": "B2",
+      "category": "Sentence Structure",
+      "coreRule": "Items joined by coordinating (and, or, but) or correlative conjunctions (not only...but also, both...and, either...or) must share the exact same grammatical form. In comparisons, compare like with like—use 'that of' (singular) or 'those of' (plural) to avoid faulty comparisons.",
+      "formula": "not only + [Form A] + but also + [Form A] | Comparison: X of A > that/those of B",
+      "commonTraps": [
+        {
+          "trap": "Faulty comparison comparing a metric to an organization",
+          "wrong": "The inference speed of Model A is faster than Model B.",
+          "right": "The inference speed of Model A is faster than that of Model B.",
+          "why": "Compare 'speed' with 'speed' ('that of Model B'), not 'speed' with 'Model B'."
+        }
+      ],
+      "examples": [
+        "The workshop aims not only to explain neural architectures but also to benchmark them on edge hardware.",
+        "The dropout rates in online bootcamps are typically higher than those of campus degrees."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-10-q1",
+          "cefr": "B2",
+          "prompt": "The annual electricity consumption of large data centers now rivals ___ of several small nations.",
+          "options": [
+            "those",
+            "that",
+            "it",
+            "what"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'those' replaces a plural noun, whereas 'consumption' is singular/uncountable.",
+            "Correct: 'that of' cleanly refers back to singular 'annual electricity consumption'.",
+            "Incorrect: 'it' cannot be modified by 'of several small nations'.",
+            "Incorrect: 'what' is not used as a comparative pronoun here."
+          ]
+        },
+        {
+          "id": "grm-10-q2",
+          "cefr": "B2",
+          "prompt": "Effective technical writing requires organizing ideas logically, citing evidence accurately, and ___.",
+          "options": [
+            "to avoid unnecessary jargon",
+            "avoiding unnecessary jargon",
+            "avoid unnecessary jargon",
+            "unnecessary jargon should be avoided"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Breaks parallelism with 'organizing...' and 'citing...'.",
+            "Correct: Gerund phrase 'avoiding unnecessary jargon' matches the first two gerund phrases.",
+            "Incorrect: Bare infinitive breaks parallel gerund structure.",
+            "Incorrect: Full passive clause breaks the list structure."
+          ]
+        },
+        {
+          "id": "grm-10-q3",
+          "cefr": "B2",
+          "prompt": "The more frequently students retrieve vocabulary from memory, ___ they retain it over the semester.",
+          "options": [
+            "the more effectively",
+            "more effectively",
+            "the most effectively",
+            "as effectively"
+          ],
+          "answerIndex": 0,
+          "optionExplanations": [
+            "Correct: Double comparative structure requires 'The + comparative..., the + comparative...'.",
+            "Incorrect: Missing 'the' breaks the double comparative correlative structure.",
+            "Incorrect: Superlative 'the most' cannot pair with 'The more...'.",
+            "Incorrect: 'as effectively' is used for equality, not proportional increase."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-11",
+      "title": "Mandative Subjunctive & Formal Noun Clauses",
+      "cefr": "C1",
+      "category": "Academic Style",
+      "coreRule": "After verbs/adjectives of recommendation, demand, or urgency (recommend, insist, propose, vital, essential, imperative) + 'that', use the bare base verb (subjunctive) regardless of subject or tense—no '-s', and 'be' instead of 'is/are'. Negative form uses 'not + base verb'.",
+      "formula": "recommend / insist / essential / imperative + that + S + (not) + Base Verb (V1)",
+      "commonTraps": [
+        {
+          "trap": "Adding '-s' or 'doesn't' inside a mandative subjunctive clause",
+          "wrong": "The ethics board insisted that the dataset does not contain personal IDs.",
+          "right": "The ethics board insisted that the dataset not contain personal IDs.",
+          "why": "Mandative subjunctive drops 'do/does' and uses 'not + base verb'."
+        }
+      ],
+      "examples": [
+        "It is imperative that every lab member complete safety orientation before operating the laser cutter.",
+        "The reviewer suggested that the table be moved to the appendix."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-11-q1",
+          "cefr": "C1",
+          "prompt": "The security committee recommended that every administrator ___ hardware security keys immediately.",
+          "options": [
+            "adopts",
+            "adopted",
+            "adopt",
+            "adopting"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: Third-person '-s' violates the formal mandative subjunctive.",
+            "Incorrect: Past tense changes 'recommend' into reporting a past fact rather than a mandate.",
+            "Correct: Mandative subjunctive after 'recommended that' uses bare base verb ('adopt').",
+            "Incorrect: Present participle cannot act as the verb of a 'that'-clause."
+          ]
+        },
+        {
+          "id": "grm-11-q2",
+          "cefr": "C1",
+          "prompt": "It is essential that the calibration sensor ___ exposed to direct sunlight during the benchmark.",
+          "options": [
+            "is not",
+            "not be",
+            "will not be",
+            "does not be"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Indicative 'is not' fails standard exam mandative subjunctive rules after 'It is essential that'.",
+            "Correct: Negative passive subjunctive uses 'not be + V3' ('not be exposed').",
+            "Incorrect: Future 'will' is not used in mandative subjunctive clauses.",
+            "Incorrect: 'does not be' is always ungrammatical in English."
+          ]
+        },
+        {
+          "id": "grm-11-q3",
+          "cefr": "C1",
+          "prompt": "___ the model achieved high accuracy on clean benchmarks surprised none of the senior engineers.",
+          "options": [
+            "What",
+            "That",
+            "Which",
+            "Whether"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'What' leaves no missing object inside the already-complete clause 'the model achieved high accuracy'.",
+            "Correct: 'That + complete clause' acts as a noun-clause subject meaning 'The fact that...'.",
+            "Incorrect: 'Which' cannot begin a standalone noun-clause subject.",
+            "Incorrect: 'Whether' expresses uncertainty, contradicting 'surprised none' (which presupposes the fact)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grm-12",
+      "title": "Negative & Conditional Inversion (C1 Band Booster)",
+      "cefr": "C1",
+      "category": "Inversion",
+      "coreRule": "When a negative or restrictive adverbial moves to the front of a sentence (Not only, Rarely, Seldom, Never, Little, Only after, Under no circumstances, No sooner...than), invert the auxiliary verb and subject just like a question.",
+      "formula": "Negative Adverbial + Auxiliary (do/did/has/can/had) + Subject + Main Verb",
+      "commonTraps": [
+        {
+          "trap": "Forgetting to invert after 'Only after' or inverting the wrong clause",
+          "wrong": "Only after did the patch deploy, traffic recovered.",
+          "right": "Only after the patch was deployed did the traffic recover.",
+          "why": "With 'Only after / Only when / Only by', inversion happens in the MAIN clause, not the subordinate clause!"
+        }
+      ],
+      "examples": [
+        "Not only did the new architecture lower latency, but it also cut memory usage in half.",
+        "Under no circumstances should unencrypted API keys be committed to a public repository."
+      ],
+      "practiceItems": [
+        {
+          "id": "grm-12-q1",
+          "cefr": "C1",
+          "prompt": "Not only ___ the algorithm's training time, but the optimization also improved generalization.",
+          "options": [
+            "the team reduced",
+            "did the team reduce",
+            "reduced the team",
+            "had reduced the team"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: Missing subject-auxiliary inversion after fronted 'Not only'.",
+            "Correct: Fronted 'Not only' triggers auxiliary inversion ('did + S + V1').",
+            "Incorrect: Lexical verbs cannot invert directly without 'do/did'.",
+            "Incorrect: Word order puts 'reduced' before the subject."
+          ]
+        },
+        {
+          "id": "grm-12-q2",
+          "cefr": "C1",
+          "prompt": "Only after running a full packet capture ___ the root cause of the intermittent timeout.",
+          "options": [
+            "the engineers discovered",
+            "discovered the engineers",
+            "did the engineers discover",
+            "the engineers did discover"
+          ],
+          "answerIndex": 2,
+          "optionExplanations": [
+            "Incorrect: Fronted 'Only after...' requires inversion in the main clause.",
+            "Incorrect: Main verb 'discovered' cannot precede the subject without an auxiliary.",
+            "Correct: Auxiliary 'did' precedes subject 'the engineers' in the main clause.",
+            "Incorrect: 'the engineers did discover' is emphatic normal order, not inverted."
+          ]
+        },
+        {
+          "id": "grm-12-q3",
+          "cefr": "C1",
+          "prompt": "No sooner had the keynote speaker stepped onto the stage ___ the livestream audio dropped out.",
+          "options": [
+            "when",
+            "than",
+            "then",
+            "that"
+          ],
+          "answerIndex": 1,
+          "optionExplanations": [
+            "Incorrect: 'when' pairs with 'Hardly/Scarcely had...', NOT 'No sooner had...'.",
+            "Correct: 'No sooner' is a comparative and ALWAYS pairs with 'than'.",
+            "Incorrect: 'then' is a time adverb, frequently confused with 'than'.",
+            "Incorrect: 'that' does not pair with 'No sooner'."
+          ]
+        }
+      ]
+    }
+  ]
+}

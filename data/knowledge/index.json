@@ -1,0 +1,496 @@
+{
+  "manifestVersion": "1.0.0",
+  "platform": "English Quest",
+  "description": "Local-first 4-skill English proficiency knowledge packs (CEFR A2-C1) and RPG progression configuration.",
+  "cefrBands": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "packs": [
+    {
+      "packId": "vocab-pack",
+      "file": "vocab-pack.json",
+      "skill": "vocab",
+      "title": "Academic & Proficiency Vocabulary Pack (CEFR B1-C1 / AWL)",
+      "cefrRange": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "entryCount": 36,
+      "questionCount": 36,
+      "cefrBreakdown": {
+        "B1": 12,
+        "B2": 14,
+        "C1": 10
+      }
+    },
+    {
+      "packId": "grammar-pack",
+      "file": "grammar-pack.json",
+      "skill": "grammar",
+      "title": "Exam Grammar Mastery Pack (CEFR B1-C1)",
+      "cefrRange": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "topicCount": 12,
+      "questionCount": 36,
+      "cefrBreakdown": {
+        "B1": 5,
+        "B2": 5,
+        "C1": 2
+      }
+    },
+    {
+      "packId": "listening-pack",
+      "file": "listening-pack.json",
+      "skill": "listening",
+      "title": "Multi-Level Listening Comprehension Pack (CEFR A2-C1)",
+      "cefrRange": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "moduleCount": 8,
+      "questionCount": 28,
+      "cefrBreakdown": {
+        "A2": 1,
+        "B1": 2,
+        "B2": 3,
+        "C1": 2
+      }
+    },
+    {
+      "packId": "speaking-pack",
+      "file": "speaking-pack.json",
+      "skill": "speaking",
+      "title": "Speaking & Pronunciation Mastery Pack (CEFR A2-C1)",
+      "cefrRange": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "shadowingCount": 10,
+      "promptCount": 12,
+      "cefrBreakdown": {
+        "A2": 2,
+        "B1": 6,
+        "B2": 9,
+        "C1": 5
+      }
+    },
+    {
+      "packId": "reading-pack",
+      "file": "reading-pack.json",
+      "skill": "reading",
+      "title": "Timed Academic & Technical Reading Pack (CEFR B1-C1)",
+      "cefrRange": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "passageCount": 6,
+      "questionCount": 30,
+      "cefrBreakdown": {
+        "B1": 2,
+        "B2": 2,
+        "C1": 2
+      }
+    },
+    {
+      "packId": "writing-pack",
+      "file": "writing-pack.json",
+      "skill": "writing",
+      "title": "Exam Writing Studio Pack (CEFR B1-C1)",
+      "cefrRange": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "taskCount": 6,
+      "cefrBreakdown": {
+        "B1": 1,
+        "B2": 3,
+        "C1": 2
+      }
+    },
+    {
+      "packId": "placement-exam",
+      "file": "placement-exam.json",
+      "skill": "diagnostic",
+      "title": "4-Skill Diagnostic Placement Exam (CEFR A2-C1)",
+      "cefrRange": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "questionCount": 20,
+      "cefrBreakdown": {
+        "A2": 5,
+        "B1": 5,
+        "B2": 5,
+        "C1": 5
+      }
+    }
+  ],
+  "totals": {
+    "packs": 7,
+    "vocabEntries": 36,
+    "grammarTopics": 12,
+    "listeningModules": 8,
+    "speakingShadowingDrills": 10,
+    "speakingExamPrompts": 12,
+    "readingPassages": 6,
+    "writingTasks": 6,
+    "placementItems": 20,
+    "totalGradedQuestions": 150
+  },
+  "rpgConfig": {
+    "expFormula": {
+      "base": 100,
+      "exponent": 1.35,
+      "maxLevel": 50,
+      "description": "expRequiredForNextLevel(level) = Math.round(100 * Math.pow(level, 1.35))"
+    },
+    "statKeys": [
+      "listening",
+      "speaking",
+      "reading",
+      "writing",
+      "grammar",
+      "vocab"
+    ],
+    "cefrStatBands": [
+      {
+        "cefr": "A2",
+        "minStat": 0,
+        "maxStat": 34,
+        "realm": "Realm I: Foundations Outpost"
+      },
+      {
+        "cefr": "B1",
+        "minStat": 35,
+        "maxStat": 59,
+        "realm": "Realm II: Fluency Bridge"
+      },
+      {
+        "cefr": "B2",
+        "minStat": 60,
+        "maxStat": 82,
+        "realm": "Realm III: Academic Citadel"
+      },
+      {
+        "cefr": "C1",
+        "minStat": 83,
+        "maxStat": 100,
+        "realm": "Realm IV: Mastery Spire"
+      }
+    ],
+    "rankTiers": [
+      {
+        "minLevel": 1,
+        "title": "Novice Scout"
+      },
+      {
+        "minLevel": 5,
+        "title": "Campus Apprentice"
+      },
+      {
+        "minLevel": 10,
+        "title": "Fluency Journeyman"
+      },
+      {
+        "minLevel": 15,
+        "title": "Academic Envoy"
+      },
+      {
+        "minLevel": 20,
+        "title": "Proficiency Knight"
+      },
+      {
+        "minLevel": 30,
+        "title": "Discourse Warden"
+      },
+      {
+        "minLevel": 40,
+        "title": "Exam Strategist"
+      },
+      {
+        "minLevel": 50,
+        "title": "Grand Linguist"
+      }
+    ],
+    "classes": [
+      {
+        "id": "lexicon-architect",
+        "name": "Lexicon Architect",
+        "tagline": "Decodes dense prose, academic word roots, and subtle collocations.",
+        "affinityStats": [
+          "vocab",
+          "reading"
+        ],
+        "expBonusRate": 0.1,
+        "passiveName": "Root Sight"
+      },
+      {
+        "id": "syntax-sentinel",
+        "name": "Syntax Sentinel",
+        "tagline": "Builds airtight grammar structures and high-band academic essays.",
+        "affinityStats": [
+          "grammar",
+          "writing"
+        ],
+        "expBonusRate": 0.1,
+        "passiveName": "Structural Shield"
+      },
+      {
+        "id": "echo-ranger",
+        "name": "Echo Ranger",
+        "tagline": "Masters rapid speech decoding, natural cadence, and vocal clarity.",
+        "affinityStats": [
+          "listening",
+          "speaking"
+        ],
+        "expBonusRate": 0.1,
+        "passiveName": "Resonance Bonus"
+      },
+      {
+        "id": "polyglot-vanguard",
+        "name": "Polyglot Vanguard",
+        "tagline": "Balanced 4-skill strategist engineered for full proficiency exams.",
+        "affinityStats": [
+          "listening",
+          "speaking",
+          "reading",
+          "writing",
+          "grammar",
+          "vocab"
+        ],
+        "expBonusRate": 0.05,
+        "passiveName": "Synergy Surge"
+      }
+    ],
+    "dailyQuestPool": [
+      {
+        "id": "dq-vocab-6",
+        "slot": "input",
+        "title": "Lexicon Forge",
+        "goal": "Answer 6 vocabulary questions at >= 80% accuracy.",
+        "targetCount": 6,
+        "expReward": 75
+      },
+      {
+        "id": "dq-grammar-6",
+        "slot": "input",
+        "title": "Trap Disarmer",
+        "goal": "Complete 6 grammar practice items across 2 topics.",
+        "targetCount": 6,
+        "expReward": 80
+      },
+      {
+        "id": "dq-reading-1",
+        "slot": "input",
+        "title": "Timed Scholar",
+        "goal": "Complete 1 timed reading passage.",
+        "targetCount": 1,
+        "expReward": 90
+      },
+      {
+        "id": "dq-listening-1",
+        "slot": "output",
+        "title": "Blind Signal Check",
+        "goal": "Finish 1 listening module before unlocking the transcript.",
+        "targetCount": 1,
+        "expReward": 85
+      },
+      {
+        "id": "dq-speaking-2",
+        "slot": "output",
+        "title": "Voice Activation",
+        "goal": "Complete 1 shadowing drill and 1 timed speaking prompt.",
+        "targetCount": 2,
+        "expReward": 100
+      },
+      {
+        "id": "dq-writing-1",
+        "slot": "output",
+        "title": "Structured Draft",
+        "goal": "Submit 1 writing task meeting the word-count range.",
+        "targetCount": 1,
+        "expReward": 120
+      },
+      {
+        "id": "dq-vault-5",
+        "slot": "retention",
+        "title": "Mistake Alchemist",
+        "goal": "Review 5 due items in the Mistake Vault.",
+        "targetCount": 5,
+        "expReward": 80
+      },
+      {
+        "id": "dq-combo-3",
+        "slot": "retention",
+        "title": "Triple-Skill Combo",
+        "goal": "Earn EXP in 3 distinct skills in a single day.",
+        "targetCount": 3,
+        "expReward": 95
+      }
+    ],
+    "achievements": [
+      {
+        "id": "first-diagnostic",
+        "title": "Charted Territory",
+        "category": "Milestone",
+        "condition": "Complete the 20-item Placement Exam",
+        "expReward": 100
+      },
+      {
+        "id": "streak-7",
+        "title": "Week of Momentum",
+        "category": "Consistency",
+        "condition": "Reach a 7-day study streak",
+        "expReward": 150
+      },
+      {
+        "id": "streak-30",
+        "title": "Iron Discipline",
+        "category": "Consistency",
+        "condition": "Reach a 30-day study streak",
+        "expReward": 500
+      },
+      {
+        "id": "quad-skill-day",
+        "title": "Full-Spectrum Tactician",
+        "category": "4-Skill",
+        "condition": "Train Listening, Speaking, Reading, and Writing in one day",
+        "expReward": 150
+      },
+      {
+        "id": "awl-initiate",
+        "title": "Lexicon Collector",
+        "category": "Vocabulary",
+        "condition": "Master 15 B2/C1 vocabulary entries",
+        "expReward": 120
+      },
+      {
+        "id": "trap-dodger",
+        "title": "Syntax Sniper",
+        "category": "Grammar",
+        "condition": "Score 100% on 3 consecutive Grammar topics",
+        "expReward": 150
+      },
+      {
+        "id": "sharp-ears",
+        "title": "Signal Decoder",
+        "category": "Listening",
+        "condition": "Score 100% on a B2 or C1 Listening module with <= 2 replays",
+        "expReward": 150
+      },
+      {
+        "id": "voice-unmuted",
+        "title": "Mic Check Master",
+        "category": "Speaking",
+        "condition": "Complete 5 shadowing drills and 3 timed speaking prompts",
+        "expReward": 150
+      },
+      {
+        "id": "speed-scholar",
+        "title": "Analytical Reader",
+        "category": "Reading",
+        "condition": "Finish 4 reading passages on time with >= 80% accuracy",
+        "expReward": 180
+      },
+      {
+        "id": "essay-smith",
+        "title": "Cohesive Architect",
+        "category": "Writing",
+        "condition": "Submit 3 writing tasks checking all rubric criteria",
+        "expReward": 200
+      },
+      {
+        "id": "vault-redeemer",
+        "title": "Error Alchemist",
+        "category": "FSRS",
+        "condition": "Graduate 15 Mistake Vault items with Good/Easy ratings",
+        "expReward": 150
+      },
+      {
+        "id": "knowledge-seeker",
+        "title": "Living Grimoire",
+        "category": "Expansion",
+        "condition": "Save 10 new terms via the web knowledge lookup tool",
+        "expReward": 100
+      },
+      {
+        "id": "boss-b1",
+        "title": "Bridge Conqueror",
+        "category": "Boss",
+        "condition": "Defeat the Gatekeeper of Foundations Boss",
+        "expReward": 250
+      },
+      {
+        "id": "boss-b2",
+        "title": "Citadel Champion",
+        "category": "Boss",
+        "condition": "Defeat the Warden of Fluency Boss",
+        "expReward": 350
+      },
+      {
+        "id": "boss-c1",
+        "title": "Sovereign of Fluency",
+        "category": "Boss",
+        "condition": "Defeat the Archon of Academic Discourse Boss",
+        "expReward": 500
+      }
+    ],
+    "bossBattles": [
+      {
+        "id": "boss-a2-b1",
+        "name": "Gatekeeper of Foundations",
+        "targetGate": "A2 -> B1",
+        "timeLimitMin": 15,
+        "minAccuracyPercent": 70,
+        "minSectionPercent": 50,
+        "expReward": 250,
+        "unlockReward": "Bridge Key & Realm II Access"
+      },
+      {
+        "id": "boss-b1-b2",
+        "name": "Warden of Fluency",
+        "targetGate": "B1 -> B2",
+        "timeLimitMin": 22,
+        "minAccuracyPercent": 72,
+        "minSectionPercent": 55,
+        "expReward": 350,
+        "unlockReward": "Citadel Crest & Realm III Access"
+      },
+      {
+        "id": "boss-b2-c1",
+        "name": "Archon of Academic Discourse",
+        "targetGate": "B2 -> C1",
+        "timeLimitMin": 30,
+        "minAccuracyPercent": 75,
+        "minSectionPercent": 60,
+        "expReward": 450,
+        "unlockReward": "Spire Sigil & Realm IV Access"
+      },
+      {
+        "id": "boss-sovereign",
+        "name": "Grand Proficiency Sovereign",
+        "targetGate": "Full 4-Skill Mock",
+        "timeLimitMin": 40,
+        "minAccuracyPercent": 78,
+        "minSectionPercent": 65,
+        "expReward": 500,
+        "unlockReward": "Grand Linguist Title"
+      }
+    ]
+  }
+}

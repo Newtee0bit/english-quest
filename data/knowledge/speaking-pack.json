@@ -1,0 +1,561 @@
+{
+  "packId": "speaking-pack",
+  "version": "1.0.0",
+  "title": "Speaking & Pronunciation Mastery Pack (CEFR A2-C1)",
+  "description": "10 targeted pronunciation shadowing drills plus 12 timed Part 1, Part 2, and Part 3 proficiency prompts with B2/C1 sample answers and self-check rubrics.",
+  "cefrRange": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "shadowingCount": 10,
+  "promptCount": 12,
+  "shadowingDrills": [
+    {
+      "id": "shd-01",
+      "title": "Past Tense -ed Endings (/t/, /d/, /ɪd/)",
+      "cefr": "A2",
+      "focusSkill": "Final consonant clarity",
+      "targetSpeed": 0.9,
+      "ipaFocus": "/t/ worked, /d/ logged, /ɪd/ updated",
+      "script": "Yesterday I checked the network cables, logged into the server, and updated the security certificate before the lab opened.",
+      "coachingTip": "Avoid adding an extra syllable to 'checked' (/tʃekt/) or 'logged' (/lɒɡd/); add /ɪd/ ONLY after /t/ or /d/ sounds like 'updated'.",
+      "targetKeywords": [
+        "checked",
+        "logged",
+        "updated",
+        "opened"
+      ]
+    },
+    {
+      "id": "shd-02",
+      "title": "Plural & Third-Person -s Clusters",
+      "cefr": "A2",
+      "focusSkill": "Consonant cluster endings",
+      "targetSpeed": 0.92,
+      "ipaFocus": "/ks/ tasks, /sts/ tests, /pts/ scripts",
+      "script": "The system runs automated tests, tracks six critical metrics, and sends weekly alerts when scripts detect errors.",
+      "coachingTip": "Release the final /s/ or /z/ cleanly on 'runs', 'tests', 'tracks', 'metrics', and 'scripts'—dropping final -s lowers pronunciation clarity scores.",
+      "targetKeywords": [
+        "runs",
+        "tests",
+        "metrics",
+        "alerts",
+        "scripts"
+      ]
+    },
+    {
+      "id": "shd-03",
+      "title": "Voiceless & Voiced TH (/θ/ vs. /ð/)",
+      "cefr": "B1",
+      "focusSkill": "Dental fricatives vs. /t/ and /d/",
+      "targetSpeed": 0.95,
+      "ipaFocus": "/θ/ thorough, method, synthesis | /ð/ therefore, smooth, gather",
+      "script": "Through this thorough method, the team gathered three thousand readings and therefore confirmed that the thermal sensor worked smoothly.",
+      "coachingTip": "Place the tip of your tongue gently between your front teeth for 'through', 'thorough', 'method', and 'thermal'—avoid turning them into /t/.",
+      "targetKeywords": [
+        "through",
+        "thorough",
+        "method",
+        "therefore",
+        "thermal"
+      ]
+    },
+    {
+      "id": "shd-04",
+      "title": "Minimal Pairs: /l/ vs. /r/ in Tech & Academic Speech",
+      "cefr": "B1",
+      "focusSkill": "Liquid consonant distinction",
+      "targetSpeed": 0.95,
+      "ipaFocus": "/l/ load, collect, glass | /r/ road, correct, grass",
+      "script": "Please collect the correct library files before you reload the bright display screen on the right side of the laboratory.",
+      "coachingTip": "For /l/, touch the ridge behind your upper teeth; for /r/, curl the tongue slightly back WITHOUT touching the roof of your mouth.",
+      "targetKeywords": [
+        "collect",
+        "correct",
+        "library",
+        "reload",
+        "right"
+      ]
+    },
+    {
+      "id": "shd-05",
+      "title": "Labiodental /v/ vs. Bilabial /w/",
+      "cefr": "B1",
+      "focusSkill": "Consonant precision",
+      "targetSpeed": 0.96,
+      "ipaFocus": "/v/ verify, version, valid | /w/ workflow, wireless, wide",
+      "script": "We will verify every valid version of the wireless driver before we review the wide workflow improvements next week.",
+      "coachingTip": "For /v/, let your upper teeth lightly touch your lower lip with vibration; for /w/, round both lips without teeth contact.",
+      "targetKeywords": [
+        "verify",
+        "valid",
+        "version",
+        "wireless",
+        "workflow"
+      ]
+    },
+    {
+      "id": "shd-06",
+      "title": "Word Stress Shifts (Noun vs. Verb)",
+      "cefr": "B2",
+      "focusSkill": "Lexical stress accuracy",
+      "targetSpeed": 1.0,
+      "ipaFocus": "PROgress (n) vs. proGRESS (v) | REcord (n) vs. reCORD (v)",
+      "script": "We must reCORD a clear REcord of our PROgress so the project can proGRESS smoothly and preSENT a strong PREsent to the sponsors.",
+      "coachingTip": "Two-syllable noun/verb pairs typically stress the FIRST syllable as a noun (REcord, PROgress, PREsent) and the SECOND as a verb (reCORD, proGRESS, preSENT).",
+      "targetKeywords": [
+        "record",
+        "progress",
+        "present"
+      ]
+    },
+    {
+      "id": "shd-07",
+      "title": "Academic Word Family Stress Shifts",
+      "cefr": "B2",
+      "focusSkill": "Multi-syllable word stress",
+      "targetSpeed": 1.0,
+      "ipaFocus": "aNALysis -> anaLYtical | eCONomy -> ecoNOMic | PHOtograph -> phoTOGraphy",
+      "script": "A careful aNALysis of the ecoNOMic data requires an anaLYtical mindset and a solid grasp of techNOlogy and techNOLOgy-driven eCONomy.",
+      "coachingTip": "Suffixes like '-ic' and '-ical' pull primary stress directly onto the syllable immediately BEFORE the suffix (ecoNOMic, anaLYtical).",
+      "targetKeywords": [
+        "analysis",
+        "analytical",
+        "economic",
+        "technology"
+      ]
+    },
+    {
+      "id": "shd-08",
+      "title": "Connected Speech: Consonant-to-Vowel Linking",
+      "cefr": "B2",
+      "focusSkill": "Natural fluency & linking",
+      "targetSpeed": 1.02,
+      "ipaFocus": "check_it_out, turn_on_a, look_at_an_example",
+      "script": "Let's look at an example of an architecture that scales up automatically whenever a sudden burst of traffic hits an endpoint.",
+      "coachingTip": "Glide final consonants smoothly into following vowels ('look-at-an-example', 'scales-up-automatically') instead of pausing before every word.",
+      "targetKeywords": [
+        "example",
+        "architecture",
+        "scales up",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "shd-09",
+      "title": "Signposting & Contrastive Intonation (IELTS Part 2/3)",
+      "cefr": "C1",
+      "focusSkill": "Pitch contour & chunking",
+      "targetSpeed": 1.04,
+      "ipaFocus": "Rising-fall contrast on 'WHILE' clauses and discourse markers",
+      "script": "While automation undeniably streamlines routine diagnostics, it cannot wholly replace human judgment when ethical trade-offs are at stake.",
+      "coachingTip": "Lift your pitch slightly at the comma after 'diagnostics' to signal continuation, then stress 'cannot', 'human judgment', and 'ethical trade-offs'.",
+      "targetKeywords": [
+        "undeniably",
+        "streamlines",
+        "wholly replace",
+        "trade-offs"
+      ]
+    },
+    {
+      "id": "shd-10",
+      "title": "Hedging & Nuanced Academic Delivery",
+      "cefr": "C1",
+      "focusSkill": "Pace control & strategic pausing",
+      "targetSpeed": 1.05,
+      "ipaFocus": "Thought-group pausing ( / ) for authoritative clarity",
+      "script": "To a large extent, / the long-term viability of smart cities / hinges not merely on sensor density, / but on whether residents trust / how their data is governed.",
+      "coachingTip": "Pause briefly at each slash (/) so complex C1 clauses sound poised and deliberate rather than rushed.",
+      "targetKeywords": [
+        "viability",
+        "hinges",
+        "not merely",
+        "governed"
+      ]
+    }
+  ],
+  "examPrompts": [
+    {
+      "id": "spk-p1-01",
+      "part": "part1",
+      "cefr": "B1",
+      "topic": "Study & Major",
+      "prompt": "What are you studying at university, and what part of your field do you enjoy most?",
+      "bulletPoints": [
+        "Name your major clearly.",
+        "Give one specific area you enjoy (e.g., AI, systems, hardware).",
+        "Explain briefly why it motivates you."
+      ],
+      "prepTimeSec": 10,
+      "speakTimeSec": 40,
+      "targetKeywords": [
+        "specialize in",
+        "hands-on",
+        "problem-solving",
+        "fascinating",
+        "real-world impact"
+      ],
+      "sampleResponses": {
+        "b2": "I'm majoring in Computer Engineering, and the area I enjoy most is building intelligent software systems. What draws me to it is the blend of theory and hands-on problem-solving—you can design an algorithm in the morning and test it on real hardware by the afternoon.",
+        "c1": "I'm currently pursuing a degree in Computer Engineering, with a growing focus on applied machine learning and systems architecture. What genuinely captivates me is bridging mathematical theory with tangible engineering constraints, turning abstract models into responsive tools people can rely on every day."
+      },
+      "rubricCriteria": [
+        "Answered both parts of the question directly without long pauses.",
+        "Used at least 2 natural collocations or topic-specific phrases.",
+        "Kept verb tenses accurate (present simple/continuous).",
+        "Pronounced final consonants and word stress clearly."
+      ]
+    },
+    {
+      "id": "spk-p1-02",
+      "part": "part1",
+      "cefr": "B1",
+      "topic": "Daily Technology Habits",
+      "prompt": "Which piece of technology do you rely on most during a typical weekday, and could you manage without it?",
+      "bulletPoints": [
+        "Identify the device or tool.",
+        "Describe two ways it supports your daily routine.",
+        "State realistically what would happen without it."
+      ],
+      "prepTimeSec": 10,
+      "speakTimeSec": 40,
+      "targetKeywords": [
+        "indispensable",
+        "rely heavily on",
+        "streamline",
+        "adapt",
+        "disruptive"
+      ],
+      "sampleResponses": {
+        "b2": "Without a doubt, my laptop is the device I rely on most. I use it for coding labs, taking structured lecture notes, and collaborating with teammates. I could probably manage without it for a day using my phone, though any serious programming work would grind to a halt.",
+        "c1": "My laptop is virtually indispensable on weekdays—it serves as my development environment, research library, and primary communication hub. While I could get by briefly with a smartphone for messaging and light reading, losing laptop access during a project sprint would be severely disruptive."
+      },
+      "rubricCriteria": [
+        "Extended the answer beyond one sentence with concrete examples.",
+        "Used conditional phrasing ('could manage', 'would be') accurately.",
+        "Used linking words ('though', 'while', 'without a doubt').",
+        "Maintained steady, conversational rhythm."
+      ]
+    },
+    {
+      "id": "spk-p1-03",
+      "part": "part1",
+      "cefr": "B1",
+      "topic": "Learning Languages",
+      "prompt": "What do you find most challenging about learning English, and how do you practice it outside class?",
+      "bulletPoints": [
+        "Name one concrete challenge (e.g., spontaneous speaking or fast listening).",
+        "Mention one active habit you use outside class.",
+        "Note whether the habit has helped."
+      ],
+      "prepTimeSec": 10,
+      "speakTimeSec": 45,
+      "targetKeywords": [
+        "spontaneous",
+        "immerse myself",
+        "shadowing",
+        "consistent",
+        "pay off"
+      ],
+      "sampleResponses": {
+        "b2": "For me, the toughest part is speaking fluently under time pressure without translating from Thai in my head. Outside class, I listen to technical podcasts at normal speed and shadow short clips for ten minutes a day, which has noticeably improved my rhythm.",
+        "c1": "My primary hurdle is maintaining lexical precision during spontaneous conversation, especially when discussing abstract topics. To bridge that gap, I immerse myself in engineering lectures and practice timed shadowing drills, and that consistency is gradually paying off in both speed and confidence."
+      },
+      "rubricCriteria": [
+        "Explained both the difficulty and the practice strategy clearly.",
+        "Avoided repetitive basic words like 'very hard' or 'very good'.",
+        "Used accurate tense contrast (general habit vs. recent improvement).",
+        "Delivered natural phrasing without robotic word-by-word stops."
+      ]
+    },
+    {
+      "id": "spk-p1-04",
+      "part": "part1",
+      "cefr": "B2",
+      "topic": "Teamwork vs. Solo Work",
+      "prompt": "Do you prefer working independently or in a team when tackling a complex assignment?",
+      "bulletPoints": [
+        "State a clear or balanced preference.",
+        "Explain one strength of your preferred mode.",
+        "Acknowledge when the other mode works better."
+      ],
+      "prepTimeSec": 10,
+      "speakTimeSec": 45,
+      "targetKeywords": [
+        "it depends on",
+        "deep focus",
+        "diverse perspectives",
+        "collaborative",
+        "trade-off"
+      ],
+      "sampleResponses": {
+        "b2": "Honestly, it depends on the stage of the project. I prefer working solo when I need deep focus to debug tricky code, because interruptions break my train of thought. However, during brainstorming and system design, collaborating with teammates brings diverse perspectives I would miss alone.",
+        "c1": "I tend to favor a hybrid rhythm rather than strictly one or the other. Complex architectural design thrives on collaborative critique because peers expose blind spots early; yet once responsibilities are defined, uninterrupted solo blocks are far more conducive to high-quality implementation."
+      },
+      "rubricCriteria": [
+        "Presented a nuanced preference instead of a flat yes/no.",
+        "Used contrast markers ('however', 'yet', 'whereas') cleanly.",
+        "Included strong collocations ('deep focus', 'blind spots', 'diverse perspectives').",
+        "Maintained confident vocal projection and pacing."
+      ]
+    },
+    {
+      "id": "spk-p2-01",
+      "part": "part2",
+      "cefr": "B2",
+      "topic": "A Difficult Technical or Academic Problem You Solved",
+      "prompt": "Describe a challenging problem you solved during a project or course.",
+      "bulletPoints": [
+        "What the problem was and when it happened",
+        "Why it was difficult to diagnose or fix",
+        "What steps you took to resolve it",
+        "Explain what you learned from the experience"
+      ],
+      "prepTimeSec": 60,
+      "speakTimeSec": 120,
+      "targetKeywords": [
+        "root cause",
+        "bottleneck",
+        "systematic",
+        "breakthrough",
+        "resilience",
+        "takeaway"
+      ],
+      "sampleResponses": {
+        "b2": "Last semester, my team built an automated plant-monitoring device for an embedded systems class, and two days before the demo, the sensor readings started freezing randomly every few hours. At first it was frustrating because the code worked perfectly during short five-minute tests. Instead of guessing, I took a systematic approach: I logged memory usage over time and isolated each module one by one. Eventually, I discovered a subtle memory leak in the Wi-Fi reconnection routine that slowly exhausted the board's RAM. Once I replaced the dynamic string buffers with fixed-size arrays, the device ran steadily for seventy-two hours straight. The biggest takeaway for me was never to trust short smoke tests—measuring long-term behavior saves enormous stress right before a deadline.",
+        "c1": "A particularly memorable hurdle occurred during my sophomore embedded systems project, when our team's wireless telemetry prototype began locking up intermittently—just forty-eight hours before grading. What made the fault unusually elusive was its non-deterministic nature: brief bench tests passed without a hitch, masking the underlying instability. Rather than patching symptoms blindly, I instrumented the firmware to stream heap diagnostics over serial output. Within a few hours, the logs exposed a gradual memory fragmentation issue triggered whenever the Wi-Fi module dropped and reconnected. Refactoring the buffer handling into statically allocated memory eliminated the crashes entirely, allowing the node to operate uninterrupted for three full days. Beyond sharpening my debugging discipline, the ordeal taught me a lasting engineering lesson: observability is not a luxury—building diagnostic visibility early turns panic into methodical problem-solving."
+      },
+      "rubricCriteria": [
+        "Covered all 4 cue-card bullet points in a logical story arc (setup -> struggle -> action -> reflection).",
+        "Spoke continuously for 90–120 seconds without losing coherence.",
+        "Used past narrative tenses accurately (Past Simple, Past Continuous, Past Perfect).",
+        "Incorporated at least 3 high-value B2/C1 vocabulary items naturally."
+      ]
+    },
+    {
+      "id": "spk-p2-02",
+      "part": "part2",
+      "cefr": "B2",
+      "topic": "A Useful App or Website That Changed How You Study",
+      "prompt": "Describe a digital tool, app, or website that significantly improved the way you learn.",
+      "bulletPoints": [
+        "What the tool is and how you discovered it",
+        "How you use it in your weekly routine",
+        "What makes it more effective than traditional methods",
+        "Explain how it has impacted your academic results or confidence"
+      ],
+      "prepTimeSec": 60,
+      "speakTimeSec": 120,
+      "targetKeywords": [
+        "spaced repetition",
+        "retention",
+        "intuitive",
+        "tailored",
+        "game-changer",
+        "consistent"
+      ],
+      "sampleResponses": {
+        "b2": "One tool that completely transformed my exam preparation is a spaced-repetition flashcard app I discovered through an online student forum last year. Previously, I used to cram vocabulary lists the night before quizzes and forget most of them a week later. Now, whenever I encounter an unfamiliar academic word or tricky grammar rule, I add a concise card with an example sentence and review my queue for fifteen minutes every morning. What sets it apart from paper notes is the scheduling algorithm—it surfaces difficult items more frequently while spacing out words I already know well. As a result, my reading speed on technical papers has noticeably improved, and I feel far calmer walking into timed assessments.",
+        "c1": "A digital platform that genuinely reshaped my study workflow is an open-source spaced-repetition tool I stumbled upon while preparing for university midterms. Before adopting it, my revision relied heavily on passive rereading, which felt reassuring yet yielded dismal long-term recall. I now spend roughly fifteen minutes each morning clearing my scheduled review queue, pairing academic collocations and audio prompts with concise contextual examples. What makes this approach markedly superior to conventional notebooks is its adaptive memory curve: it intervenes right before a concept fades, eliminating wasted effort on already-mastered material. Over two semesters, this small daily habit has compounded dramatically—not only has my reading comprehension accelerated, but my active vocabulary in essays and presentations feels far more effortless."
+      },
+      "rubricCriteria": [
+        "Organized the talk with clear signposts ('Previously...', 'Now...', 'What sets it apart...', 'As a result...').",
+        "Contrasted past habits against current workflow clearly.",
+        "Sustained fluency for 90–120 seconds with varied sentence structures.",
+        "Pronounced key multi-syllable words ('algorithm', 'repetition', 'significantly') accurately."
+      ]
+    },
+    {
+      "id": "spk-p2-03",
+      "part": "part2",
+      "cefr": "B2",
+      "topic": "A Mentor or Teacher Who Influenced Your Thinking",
+      "prompt": "Describe a teacher, professor, or mentor who positively influenced the way you approach learning.",
+      "bulletPoints": [
+        "Who this person is and how you met them",
+        "What made their teaching or mentoring style memorable",
+        "A specific moment or advice that stayed with you",
+        "Explain how their influence still shapes your habits today"
+      ],
+      "prepTimeSec": 60,
+      "speakTimeSec": 120,
+      "targetKeywords": [
+        "approachable",
+        "critical thinking",
+        "constructive feedback",
+        "first principles",
+        "instilled",
+        "perspective"
+      ],
+      "sampleResponses": {
+        "b2": "A professor who deeply influenced me is my algorithms instructor from sophomore year. Unlike lecturers who simply read slides from start to finish, he always began class with an everyday puzzle and asked us to reason through it before revealing any formula. One moment I clearly remember was when I struggled to optimize a graph search assignment and expected him to just show me the solution. Instead, he asked three targeted questions that guided me to spot the flaw myself. That style of constructive guidance gave me far more confidence than being handed an answer. Today, whenever I face an unfamiliar framework or exam topic, I still pause to break it down from first principles rather than memorizing steps blindly.",
+        "c1": "One educator who left an indelible mark on my intellectual habits was my second-year algorithms lecturer. What distinguished his classroom was an unwavering commitment to Socratic inquiry: rather than treating formulas as sacred facts to memorize, he routinely challenged us to derive trade-offs from first principles. I vividly recall visiting his office hours stumped by a sluggish dynamic-programming solution. Instead of rewriting my code, he sketched a tiny two-node counterexample and prompted me to trace the redundant computations myself. That brief exchange dismantled my fear of making visible mistakes in front of experts. Even now, whenever I tackle dense academic texts or complex systems design, I actively interrogate the underlying assumptions—a habit he quietly instilled in me."
+      },
+      "rubricCriteria": [
+        "Included a vivid, specific anecdote rather than vague praise.",
+        "Used descriptive character and learning vocabulary naturally.",
+        "Maintained smooth transitions across past, present, and reflection.",
+        "Controlled pacing with deliberate pauses on key points."
+      ]
+    },
+    {
+      "id": "spk-p2-04",
+      "part": "part2",
+      "cefr": "C1",
+      "topic": "An Innovation You Would Like to See in Your City",
+      "prompt": "Describe a technological or urban innovation that you believe would greatly improve life in your city.",
+      "bulletPoints": [
+        "What the innovation is and how it works",
+        "Which urban problem it would address",
+        "What practical obstacles might slow its adoption",
+        "Explain why you believe the long-term benefits outweigh the costs"
+      ],
+      "prepTimeSec": 60,
+      "speakTimeSec": 120,
+      "targetKeywords": [
+        "congestion",
+        "real-time telemetry",
+        "pragmatic",
+        "infrastructure",
+        "outweigh",
+        "viable"
+      ],
+      "sampleResponses": {
+        "b2": "An innovation I would love to see implemented in my city is an adaptive, AI-assisted traffic signal network integrated with public bus priority. Right now, many major intersections run on fixed timers, which creates frustrating bottlenecks during rush hour and makes buses painfully unpredictable. By using anonymized intersection cameras and bus GPS telemetry, traffic lights could dynamically extend green phases for approaching buses and clear jammed lanes before gridlock spreads. Of course, upfront hardware costs and coordination across municipal agencies would be significant hurdles. Nevertheless, faster and more reliable public transit would encourage thousands of commuters to leave private cars at home, cutting both daily commute stress and urban air pollution.",
+        "c1": "If I could champion one urban upgrade in my city, it would be a city-wide adaptive traffic signal network paired with automated transit priority. At present, rigid signal cycles exacerbate peak-hour congestion and undermine the reliability of surface buses, trapping commuters in a vicious cycle of car dependency. Leveraging edge-based intersection sensors and live transit telemetry, the system would adjust green windows in real time—prioritizing high-occupancy buses while preventing localized queues from cascading across adjacent districts. Admittedly, retrofitting legacy intersections and aligning multiple municipal jurisdictions pose formidable logistical and budgetary constraints. Yet over a five-year horizon, the payoff in reclaimed commuter hours, lower particulate emissions, and revived confidence in public transit would comfortably outweigh the initial capital outlay."
+      },
+      "rubricCriteria": [
+        "Explained mechanism, problem, obstacle (concession), and net benefit cleanly.",
+        "Used complex sentences (conditionals, concession clauses like 'Admittedly... yet...').",
+        "Spoke clearly for ~2 minutes without losing structure.",
+        "Used precise B2/C1 urban & engineering vocabulary."
+      ]
+    },
+    {
+      "id": "spk-p3-01",
+      "part": "part3",
+      "cefr": "B2",
+      "topic": "AI Tools in Higher Education",
+      "prompt": "Should universities restrict the use of generative AI tools in student coursework, or integrate them into the curriculum?",
+      "bulletPoints": [
+        "Acknowledge the core risk of unrestricted AI use.",
+        "Explain why outright bans often fail in practice.",
+        "Propose a balanced academic policy."
+      ],
+      "prepTimeSec": 20,
+      "speakTimeSec": 75,
+      "targetKeywords": [
+        "cognitive offloading",
+        "outright ban",
+        "assessment design",
+        "transparent",
+        "foundational skills"
+      ],
+      "sampleResponses": {
+        "b2": "I believe universities should integrate AI tools thoughtfully rather than imposing blanket bans. On one hand, there is a genuine risk that students will outsource critical thinking and fail to build foundational coding or writing skills. On the other hand, outright bans are nearly impossible to enforce reliably and leave graduates unprepared for modern workplaces. A smarter approach is redesigning assessments—combining closed-book exams or oral defenses for core fundamentals with AI-assisted projects where students must verify outputs and document how they used the tool.",
+        "c1": "Rather than defaulting to prohibition, higher education ought to treat generative AI much like calculators or compilers—powerful instruments that demand redesigned pedagogy. The legitimate concern, of course, is cognitive offloading: if novices bypass the struggle of drafting prose or debugging code, their mental models remain shallow. Yet enforcement-heavy bans routinely backfire, penalizing honest learners while leaving assessment flaws untouched. A far more resilient strategy is a two-tier curriculum: preserve closed-environment checkpoints and oral walkthroughs to verify core mastery, while explicitly teaching students how to audit, critique, and stress-test AI-generated work in upper-division projects."
+      },
+      "rubricCriteria": [
+        "Presented a balanced two-sided argument before stating a clear synthesis.",
+        "Used academic discourse markers ('On one hand...', 'Yet...', 'Rather than...').",
+        "Used hedging language ('often', 'tend to', 'legitimate concern') instead of extreme absolutes.",
+        "Spoke fluently for 60–75 seconds with clear contrastive stress."
+      ]
+    },
+    {
+      "id": "spk-p3-02",
+      "part": "part3",
+      "cefr": "B2",
+      "topic": "Remote Work & Workplace Culture",
+      "prompt": "In the long run, does permanent remote work benefit or harm young professionals starting their careers?",
+      "bulletPoints": [
+        "Identify a clear benefit for early-career workers.",
+        "Highlight an overlooked cost (mentorship, informal learning).",
+        "Conclude with what model works best."
+      ],
+      "prepTimeSec": 20,
+      "speakTimeSec": 75,
+      "targetKeywords": [
+        "mentorship",
+        "autonomy",
+        "informal learning",
+        "isolation",
+        "hybrid model"
+      ],
+      "sampleResponses": {
+        "b2": "Permanent remote work is a double-edged sword for junior employees. It certainly expands job access across regions and eliminates exhausting daily commutes, giving young workers greater flexibility. However, early in a career, much of your growth happens through quick over-the-shoulder feedback and casual conversations with senior colleagues—things that rarely translate well to scheduled video calls. For that reason, I think a structured hybrid model offers the best balance, combining in-person mentorship with focused remote days.",
+        "c1": "For early-career professionals, fully remote arrangements present a subtle trade-off between immediate convenience and long-term career velocity. Undeniably, geographic flexibility broadens access to top employers and saves hours of unproductive commuting each week. Nevertheless, novices disproportionately rely on osmotic learning—observing how senior engineers navigate ambiguity, negotiate trade-offs, and handle live incidents in shared spaces. When every interaction requires booking a formal call, mentorship friction rises sharply. Consequently, a deliberate hybrid cadence—anchoring collaborative rituals in person while preserving remote autonomy—tends to serve junior talent far more equitably."
+      },
+      "rubricCriteria": [
+        "Directly weighed benefits against hidden costs for junior workers specifically.",
+        "Used cohesive cause-and-effect links ('For that reason', 'Consequently').",
+        "Avoided repeating the prompt wording verbatim; paraphrased effectively.",
+        "Maintained calm, articulate delivery throughout."
+      ]
+    },
+    {
+      "id": "spk-p3-03",
+      "part": "part3",
+      "cefr": "C1",
+      "topic": "Data Privacy vs. Convenience",
+      "prompt": "Why do many consumers claim to value digital privacy while continuing to share personal data freely with free apps?",
+      "bulletPoints": [
+        "Explain the psychological gap between immediate convenience and abstract risk.",
+        "Mention design factors (complex policies, default opt-ins).",
+        "Suggest how regulation or design could close the gap."
+      ],
+      "prepTimeSec": 20,
+      "speakTimeSec": 80,
+      "targetKeywords": [
+        "privacy paradox",
+        "tangible convenience",
+        "asymmetry",
+        "default settings",
+        "meaningful consent"
+      ],
+      "sampleResponses": {
+        "b2": "This contradiction—often called the privacy paradox—happens largely because the benefits of free apps are immediate and visible, whereas privacy risks feel distant and abstract. When someone wants instant navigation or free cloud storage, reading a twenty-page terms-of-service document feels completely impractical. Moreover, apps deliberately design default settings to favor data collection. Until regulators enforce privacy-by-default rules and plain-language summaries, it is unfair to blame individual users alone.",
+        "c1": "That disconnect stems from a classic behavioral asymmetry: convenience is instant and tangible, whereas data misuse is opaque and delayed. Faced with impenetrable legal agreements and friction-heavy opt-out menus, even privacy-conscious individuals rationally conserve their attention and click accept. Furthermore, network effects mean opting out of dominant platforms can carry real social or professional penalties. Closing this gap therefore requires structural remedies—such as strict data-minimization standards and privacy-preserving defaults—rather than treating consent as purely an individual burden."
+      },
+      "rubricCriteria": [
+        "Analyzed root causes abstractly rather than telling a personal story.",
+        "Demonstrated C1 lexical range ('asymmetry', 'impenetrable', 'network effects', 'structural remedies').",
+        "Used complex clause structures accurately (participle clauses, 'whereas', 'rather than').",
+        "Maintained authoritative academic intonation and clear chunking."
+      ]
+    },
+    {
+      "id": "spk-p3-04",
+      "part": "part3",
+      "cefr": "C1",
+      "topic": "Public Funding: Pure Research vs. Applied Innovation",
+      "prompt": "Should governments prioritize funding applied technology with immediate economic returns, or long-term basic scientific research?",
+      "bulletPoints": [
+        "Explain why policymakers feel pressure to fund short-term applied projects.",
+        "Argue why basic research is uniquely dependent on public funding.",
+        "State how a balanced national portfolio should work."
+      ],
+      "prepTimeSec": 20,
+      "speakTimeSec": 85,
+      "targetKeywords": [
+        "commercialization",
+        "spillover effects",
+        "time horizon",
+        "short-sighted",
+        "public good"
+      ],
+      "sampleResponses": {
+        "b2": "While it is understandable that taxpayers want visible short-term results, neglecting basic scientific research would be remarkably short-sighted. Private companies already have strong financial incentives to invest in applied products that generate profits within two or three years. By contrast, foundational breakthroughs—like the early physics behind semiconductors or the internet—often take decades before anyone can commercialize them. Therefore, governments play an irreplaceable role by funding patient, high-risk basic research alongside targeted applied grants.",
+        "c1": "Prioritizing purely short-term applied work at the expense of foundational science mistakes the harvest for the soil. Venture capital and corporate labs already excel at near-term commercialization whenever revenue horizons are predictable. Basic research, however, exhibits classic public-good characteristics: its payoffs are uncertain, slow to materialize, and diffuse across entire industries—think of early quantum mechanics laying the groundwork for modern microprocessors. Because private markets systematically underinvest in such long-horizon inquiry, sustained public backing for curiosity-driven science is not a luxury; it is the indispensable engine behind future applied innovation."
+      },
+      "rubricCriteria": [
+        "Addressed economic/societal trade-offs at an abstract level.",
+        "Used precise evaluative vocabulary and an effective concrete example.",
+        "Demonstrated grammatical variety (concession, nominalization, contrast).",
+        "Delivered with steady pace and natural emphasis on key contrasts."
+      ]
+    }
+  ]
+}

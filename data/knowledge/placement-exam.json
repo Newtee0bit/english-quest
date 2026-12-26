@@ -1,0 +1,389 @@
+{
+  "packId": "placement-exam",
+  "version": "1.0.0",
+  "title": "4-Skill Diagnostic Placement Exam (CEFR A2-C1)",
+  "description": "20 calibrated diagnostic items evenly spanning A2, B1, B2, and C1 across Grammar, Vocabulary, Reading, and Listening to estimate starting CEFR band and initial 6-stat profile.",
+  "cefrRange": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "recommendedTimeMin": 18,
+  "itemCount": 20,
+  "maxWeightedScore": 50,
+  "scoringGuide": {
+    "method": "Weighted score sums difficultyScore (A2=1, B1=2, B2=3, C1=4; max=50) alongside raw accuracy (0-20).",
+    "bands": [
+      {
+        "cefr": "A2",
+        "minWeightedScore": 0,
+        "maxWeightedScore": 15,
+        "startingRealm": "Realm I: Foundations Outpost",
+        "initialStatBaseline": 28,
+        "recommendation": "Focus on A2/B1 core tenses, high-frequency workplace vocab, and 0.88x–0.95x listening scripts."
+      },
+      {
+        "cefr": "B1",
+        "minWeightedScore": 16,
+        "maxWeightedScore": 28,
+        "startingRealm": "Realm II: Fluency Bridge",
+        "initialStatBaseline": 48,
+        "recommendation": "Target B1–B2 grammar traps (SVA, passive, conditionals), AWL collocations, and timed B1/B2 reading."
+      },
+      {
+        "cefr": "B2",
+        "minWeightedScore": 29,
+        "maxWeightedScore": 40,
+        "startingRealm": "Realm III: Academic Citadel",
+        "initialStatBaseline": 70,
+        "recommendation": "Push into B2–C1 academic lectures, Part 2/3 speaking structure, 250-word essays, and modifier/clause precision."
+      },
+      {
+        "cefr": "C1",
+        "minWeightedScore": 41,
+        "maxWeightedScore": 50,
+        "startingRealm": "Realm IV: Mastery Spire",
+        "initialStatBaseline": 86,
+        "recommendation": "Refine C1 inversion, nuance/near-synonym lexis, concession-rebuttal essays, and full timed Boss Battles."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "plc-01",
+      "skill": "grammar",
+      "cefr": "A2",
+      "difficultyScore": 1,
+      "irtB": -1.3,
+      "prompt": "Our study group usually ___ in the second-floor library after lectures.",
+      "options": [
+        "meet",
+        "meets",
+        "meeting",
+        "are meet"
+      ],
+      "answerIndex": 1,
+      "explanation": "Singular collective subject 'Our study group' with routine adverb 'usually' takes Present Simple third-person singular ('meets')."
+    },
+    {
+      "id": "plc-02",
+      "skill": "vocab",
+      "cefr": "A2",
+      "difficultyScore": 1,
+      "irtB": -1.1,
+      "prompt": "Please check the ___ before booking your flight so you do not miss the morning exam.",
+      "options": [
+        "schedule",
+        "furniture",
+        "weather",
+        "receipt"
+      ],
+      "answerIndex": 0,
+      "explanation": "'schedule' refers to a timetable of planned events and dates."
+    },
+    {
+      "id": "plc-03",
+      "skill": "grammar",
+      "cefr": "A2",
+      "difficultyScore": 1,
+      "irtB": -1.0,
+      "prompt": "Maya didn't attend the lab yesterday because she ___ a bad fever.",
+      "options": [
+        "has",
+        "have",
+        "had",
+        "having"
+      ],
+      "answerIndex": 2,
+      "explanation": "Past time marker 'yesterday' requires Past Simple ('had')."
+    },
+    {
+      "id": "plc-04",
+      "skill": "reading",
+      "cefr": "A2",
+      "difficultyScore": 1,
+      "irtB": -0.9,
+      "contextText": "Notice: The Campus Maker Space will close at 4:00 p.m. on Friday for 3D-printer calibration. Regular hours (9:00 a.m.–8:00 p.m.) resume on Saturday morning. Students with urgent print jobs should email makerspace@uni.edu before Thursday noon.",
+      "prompt": "When will the Campus Maker Space return to its normal operating hours?",
+      "options": [
+        "Thursday noon",
+        "Friday at 4:00 p.m.",
+        "Saturday morning",
+        "Monday morning"
+      ],
+      "answerIndex": 2,
+      "explanation": "The notice states directly that regular hours resume on Saturday morning."
+    },
+    {
+      "id": "plc-05",
+      "skill": "listening",
+      "cefr": "A2",
+      "difficultyScore": 1,
+      "irtB": -0.85,
+      "audioScript": "Attention passengers on the Campus Shuttle Blue Line. Due to roadwork near the Science Gate, the next two shuttles will pick up students at the Main Library entrance instead. Service at Science Gate will restart at three thirty.",
+      "targetSpeed": 0.88,
+      "prompt": "Where should students wait for the next Blue Line shuttle?",
+      "options": [
+        "At the Science Gate",
+        "At the Main Library entrance",
+        "Behind the Sports Hall",
+        "At the Engineering Parking Lot"
+      ],
+      "answerIndex": 1,
+      "explanation": "Due to roadwork, the next two shuttles pick up students at the Main Library entrance."
+    },
+    {
+      "id": "plc-06",
+      "skill": "grammar",
+      "cefr": "B1",
+      "difficultyScore": 2,
+      "irtB": -0.35,
+      "prompt": "We will push the release to production as soon as the QA engineer ___ the final checklist.",
+      "options": [
+        "will approve",
+        "approves",
+        "approved",
+        "is approving"
+      ],
+      "answerIndex": 1,
+      "explanation": "Future time clauses starting with 'as soon as' use Present Simple ('approves'), never 'will'."
+    },
+    {
+      "id": "plc-07",
+      "skill": "vocab",
+      "cefr": "B1",
+      "difficultyScore": 2,
+      "irtB": -0.25,
+      "prompt": "The committee plans to ___ thirty percent of the annual grant to student hardware prototypes.",
+      "options": [
+        "allocate",
+        "hesitate",
+        "illustrate",
+        "decorate"
+      ],
+      "answerIndex": 0,
+      "explanation": "'allocate ... to' means to assign funds or resources for a specific purpose."
+    },
+    {
+      "id": "plc-08",
+      "skill": "vocab",
+      "cefr": "B1",
+      "difficultyScore": 2,
+      "irtB": -0.15,
+      "prompt": "Before switching cloud vendors, the IT team must carefully ___ the migration costs and security risks.",
+      "options": [
+        "evacuate",
+        "evaluate",
+        "elevate",
+        "evaporate"
+      ],
+      "answerIndex": 1,
+      "explanation": "'evaluate' means to systematically assess quality, cost, or risk."
+    },
+    {
+      "id": "plc-09",
+      "skill": "reading",
+      "cefr": "B1",
+      "difficultyScore": 2,
+      "irtB": -0.05,
+      "contextText": "Although open-plan offices were originally designed to spark spontaneous collaboration, several workplace surveys show that constant background noise interrupts complex analytical work. Many engineering firms now add small soundproof 'focus pods' so staff can alternate between team discussions and quiet concentration.",
+      "prompt": "Why have many engineering firms introduced 'focus pods'?",
+      "options": [
+        "To replace team discussions completely",
+        "To offset noise disruptions during demanding analytical tasks",
+        "To reduce the cost of heating large office floors",
+        "To monitor how many hours employees spend online"
+      ],
+      "answerIndex": 1,
+      "explanation": "Focus pods allow staff to switch to quiet concentration away from open-plan background noise."
+    },
+    {
+      "id": "plc-10",
+      "skill": "listening",
+      "cefr": "B1",
+      "difficultyScore": 2,
+      "irtB": 0.05,
+      "audioScript": "Hi Prof. Kim, this is Arun from Tuesday's Database Lab. I noticed my team's midterm project upload still shows 'draft' instead of 'submitted' because the ZIP file exceeded twenty megabytes. I have compressed the video demo down to twelve megabytes—could you reopen the portal for ten minutes so I can submit the final version?",
+      "targetSpeed": 0.95,
+      "prompt": "Why did Arun's project remain in 'draft' status?",
+      "options": [
+        "He forgot the midterm deadline entirely.",
+        "The uploaded archive was larger than the file-size limit.",
+        "His teammate deleted the video demo by mistake.",
+        "The university portal crashed on Tuesday evening."
+      ],
+      "answerIndex": 1,
+      "explanation": "The ZIP file exceeded the 20-megabyte limit until Arun compressed the video demo."
+    },
+    {
+      "id": "plc-11",
+      "skill": "grammar",
+      "cefr": "B2",
+      "difficultyScore": 3,
+      "irtB": 0.45,
+      "prompt": "If the engineers had added input validation earlier, the support desk ___ flooded with bug reports right now.",
+      "options": [
+        "would not have been",
+        "will not be",
+        "would not be",
+        "is not"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mixed conditional: unreal past condition ('had added') paired with unreal present consequence ('would not be ... right now')."
+    },
+    {
+      "id": "plc-12",
+      "skill": "vocab",
+      "cefr": "B2",
+      "difficultyScore": 3,
+      "irtB": 0.55,
+      "prompt": "During the inventory audit, analysts flagged a glaring ___ between warehouse barcode logs and invoiced shipments.",
+      "options": [
+        "discretion",
+        "discrepancy",
+        "dependency",
+        "diplomacy"
+      ],
+      "answerIndex": 1,
+      "explanation": "'discrepancy' is an unexpected mismatch between two sets of figures or records."
+    },
+    {
+      "id": "plc-13",
+      "skill": "reading",
+      "cefr": "B2",
+      "difficultyScore": 3,
+      "irtB": 0.65,
+      "contextText": "While solid-state batteries promise higher energy density and lower fire risk than conventional lithium-ion cells, scaling them from laboratory prototypes to affordable mass production remains formidable. Tiny ceramic cracks can still form after repeated fast-charging cycles, forcing automakers to temper early commercialization timelines.",
+      "prompt": "What does the author imply about solid-state batteries?",
+      "options": [
+        "They are already cheaper to manufacture than lithium-ion cells.",
+        "Their laboratory advantages have not yet eliminated real-world manufacturing hurdles.",
+        "Automakers have permanently abandoned solid-state battery research.",
+        "They carry a higher fire risk during fast charging than lithium-ion batteries."
+      ],
+      "answerIndex": 1,
+      "explanation": "The passage contrasts strong theoretical advantages with unresolved scaling and ceramic-cracking challenges."
+    },
+    {
+      "id": "plc-14",
+      "skill": "reading",
+      "cefr": "B2",
+      "difficultyScore": 3,
+      "irtB": 0.75,
+      "contextText": "Universities increasingly embed capstone industry projects into final-year engineering curricula. While students gain authentic exposure to ambiguous client requirements, faculty advisors warn that overly narrow company briefs can crowd out foundational theoretical reflection unless carefully scoped.",
+      "prompt": "What concern do faculty advisors raise about industry capstone projects?",
+      "options": [
+        "Clients rarely pay students for prototype development.",
+        "Excessively narrow business tasks may leave too little room for deeper theoretical learning.",
+        "Students dislike working on ambiguous real-world requirements.",
+        "Capstone courses fail to teach teamwork skills."
+      ],
+      "answerIndex": 1,
+      "explanation": "Advisors caution that overly narrow company briefs can crowd out foundational theoretical reflection."
+    },
+    {
+      "id": "plc-15",
+      "skill": "listening",
+      "cefr": "B2",
+      "difficultyScore": 3,
+      "irtB": 0.85,
+      "audioScript": "Speaker A: Did the new onboarding tutorial raise seven-day retention? Speaker B: Only marginally—from forty-one to forty-three percent. What actually moved the needle was trimming the initial sign-up form from eight fields down to two; completions jumped twenty-two percent overnight.",
+      "targetSpeed": 1.0,
+      "prompt": "According to Speaker B, what produced the biggest improvement?",
+      "options": [
+        "Adding an interactive onboarding tutorial",
+        "Shortening the initial registration form",
+        "Sending daily email reminders for seven days",
+        "Offering a discount code after sign-up"
+      ],
+      "answerIndex": 1,
+      "explanation": "The tutorial gave only marginal gains (+2%), whereas cutting the sign-up form from 8 fields to 2 boosted completions by 22%."
+    },
+    {
+      "id": "plc-16",
+      "skill": "grammar",
+      "cefr": "C1",
+      "difficultyScore": 4,
+      "irtB": 1.15,
+      "prompt": "Only after inspecting the kernel crash dump ___ that the driver was corrupting adjacent memory pages.",
+      "options": [
+        "the systems team realized",
+        "realized the systems team",
+        "did the systems team realize",
+        "the systems team did realize"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fronted restrictive adverbial 'Only after...' triggers subject-auxiliary inversion in the main clause ('did the systems team realize')."
+    },
+    {
+      "id": "plc-17",
+      "skill": "vocab",
+      "cefr": "C1",
+      "difficultyScore": 4,
+      "irtB": 1.25,
+      "prompt": "Independent clinical trials failed to ___ the startup's claim that its wearable patch predicted migraines twenty-four hours in advance.",
+      "options": [
+        "collaborate",
+        "corroborate",
+        "commemorate",
+        "consolidate"
+      ],
+      "answerIndex": 1,
+      "explanation": "'corroborate' means to independently verify or support a claim or finding with evidence."
+    },
+    {
+      "id": "plc-18",
+      "skill": "reading",
+      "cefr": "C1",
+      "difficultyScore": 4,
+      "irtB": 1.35,
+      "contextText": "Critics of algorithmic hiring tools frequently focus on obvious demographic bias in historical training data. Yet organizational scholars point to a subtler distortion: even an ostensibly 'fair' model optimized strictly for past employee retention tends to penalize unconventional career trajectories, quietly homogenizing a company's problem-solving culture over time.",
+      "prompt": "What subtler consequence of retention-optimized hiring models do organizational scholars highlight?",
+      "options": [
+        "They deliberately filter applicants by age and nationality.",
+        "They gradually reduce cognitive diversity by favoring conventional career paths.",
+        "They increase short-term employee turnover across engineering teams.",
+        "They eliminate the need for human recruiters during final interviews."
+      ],
+      "answerIndex": 1,
+      "explanation": "Penalizing unconventional trajectories 'quietly homogenizes a company's problem-solving culture'—reducing diversity of thought."
+    },
+    {
+      "id": "plc-19",
+      "skill": "listening",
+      "cefr": "C1",
+      "difficultyScore": 4,
+      "irtB": 1.45,
+      "audioScript": "When policymakers evaluate open-weight AI models, framing the debate purely as 'innovation versus safety' misses a crucial nuance. Open weights do lower the barrier for misuse by poorly resourced actors, yet they simultaneously empower independent university labs to audit vulnerabilities and build defensive guardrails—capacity that closed proprietary ecosystems rarely provide at scale.",
+      "targetSpeed": 1.06,
+      "prompt": "Why does the speaker criticize framing open-weight AI as simply 'innovation versus safety'?",
+      "options": [
+        "Because open-weight models pose zero security risks.",
+        "Because open access also strengthens safety by enabling wide independent auditing.",
+        "Because university labs lack the funding to evaluate proprietary models.",
+        "Because policymakers have already banned open-weight releases."
+      ],
+      "answerIndex": 1,
+      "explanation": "The speaker points out that open weights contribute TO safety via independent vulnerability auditing and defensive guardrails."
+    },
+    {
+      "id": "plc-20",
+      "skill": "listening",
+      "cefr": "C1",
+      "difficultyScore": 4,
+      "irtB": 1.55,
+      "audioScript": "Remarkably, the fastest-growing urban cycling networks did not begin by persuading drivers to care about climate metrics. Instead, city planners built physically separated bike lanes connecting train stations to universities and workplaces; once cycling felt unmistakably safe and predictable, modal share tripled within four years—proving that infrastructure design often precedes attitude change rather than waiting for it.",
+      "targetSpeed": 1.08,
+      "prompt": "What broader principle does the speaker draw from the cycling network example?",
+      "options": [
+        "Public climate campaigns are the fastest way to double bicycle commuting.",
+        "Designing safe physical infrastructure often drives behavioral shifts before public attitudes change.",
+        "University students cycle primarily to save money on train fares.",
+        "Painted road markings are just as effective as physically separated lanes."
+      ],
+      "answerIndex": 1,
+      "explanation": "The speaker concludes that 'infrastructure design often precedes attitude change rather than waiting for it'."
+    }
+  ]
+}

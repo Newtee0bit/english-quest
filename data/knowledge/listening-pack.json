@@ -1,0 +1,838 @@
+{
+  "packId": "listening-pack",
+  "version": "1.0.0",
+  "title": "Multi-Level Listening Comprehension Pack (CEFR A2-C1)",
+  "description": "8 TTS-ready listening modules across campus, workplace, and academic contexts with speaker roles, speed recommendations, replay limits, and post-answer transcripts.",
+  "cefrRange": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "moduleCount": 8,
+  "questionCount": 28,
+  "modules": [
+    {
+      "id": "lis-01",
+      "title": "Campus Library Locker & Study Room Policy",
+      "cefr": "A2",
+      "context": "campus",
+      "targetSpeed": 0.88,
+      "recommendedAccent": "en-US",
+      "replayLimitExam": 2,
+      "speakers": [
+        {
+          "name": "Librarian",
+          "role": "Campus Library Desk Staff",
+          "voiceHint": "female-clear"
+        },
+        {
+          "name": "Min",
+          "role": "Undergraduate Student",
+          "voiceHint": "male-clear"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Librarian",
+          "text": "Good morning, Engineering Library desk. How can I help you today?",
+          "pauseMs": 450
+        },
+        {
+          "speaker": "Min",
+          "text": "Hi! My project group wants to book Study Room 4B for this Thursday afternoon from two to four.",
+          "pauseMs": 450
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Let me check the schedule. Room 4B is closed for projector maintenance on Thursday afternoon, but Room 3A is free from two thirty to four thirty.",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "Min",
+          "text": "Two thirty works for us. Do we need to leave our student ID cards at the desk?",
+          "pauseMs": 450
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Only one group member needs to scan their ID at the kiosk by the stairs. Also, remember that covered water bottles are allowed, but snacks must stay outside.",
+          "pauseMs": 450
+        },
+        {
+          "speaker": "Min",
+          "text": "Got it. Thanks so much!",
+          "pauseMs": 300
+        }
+      ],
+      "keyVocabulary": [
+        "maintenance",
+        "kiosk",
+        "projector",
+        "covered"
+      ],
+      "questions": [
+        {
+          "id": "lis-01-q1",
+          "type": "detail",
+          "prompt": "Why can Min's group NOT use Study Room 4B on Thursday afternoon?",
+          "options": [
+            "Another engineering group already reserved it.",
+            "The projector in that room is being serviced.",
+            "The library closes at two o'clock on Thursdays.",
+            "Room 4B is reserved exclusively for graduate students."
+          ],
+          "answerIndex": 1,
+          "explanation": "The librarian explicitly explains that Room 4B is closed for projector maintenance.",
+          "evidenceQuote": "Room 4B is closed for projector maintenance on Thursday afternoon."
+        },
+        {
+          "id": "lis-01-q2",
+          "type": "detail",
+          "prompt": "When is the alternative room available?",
+          "options": [
+            "From 2:00 to 4:00 p.m.",
+            "From 2:30 to 4:30 p.m.",
+            "From 3:00 to 5:00 p.m.",
+            "From 1:30 to 3:30 p.m."
+          ],
+          "answerIndex": 1,
+          "explanation": "Room 3A is offered as an alternative from 2:30 to 4:30 p.m.",
+          "evidenceQuote": "Room 3A is free from two thirty to four thirty."
+        },
+        {
+          "id": "lis-01-q3",
+          "type": "detail",
+          "prompt": "What are students allowed to bring inside the study room?",
+          "options": [
+            "Light snacks in sealed bags",
+            "Hot coffee without a lid",
+            "Water bottles with covers",
+            "No food or drinks of any kind"
+          ],
+          "answerIndex": 2,
+          "explanation": "Covered water bottles are permitted, while snacks must stay outside.",
+          "evidenceQuote": "covered water bottles are allowed, but snacks must stay outside."
+        }
+      ],
+      "fullTranscript": "Librarian: Good morning, Engineering Library desk. How can I help you today? Min: Hi! My project group wants to book Study Room 4B for this Thursday afternoon from two to four. Librarian: Let me check the schedule. Room 4B is closed for projector maintenance on Thursday afternoon, but Room 3A is free from two thirty to four thirty. Min: Two thirty works for us. Do we need to leave our student ID cards at the desk? Librarian: Only one group member needs to scan their ID at the kiosk by the stairs. Also, remember that covered water bottles are allowed, but snacks must stay outside. Min: Got it. Thanks so much!"
+    },
+    {
+      "id": "lis-02",
+      "title": "Senior Project Lab Orientation Announcement",
+      "cefr": "B1",
+      "context": "campus",
+      "targetSpeed": 0.94,
+      "recommendedAccent": "en-GB",
+      "replayLimitExam": 2,
+      "speakers": [
+        {
+          "name": "Dr. Patel",
+          "role": "Embedded Systems Lab Coordinator",
+          "voiceHint": "male-academic"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Welcome, everyone, to the Embedded Systems Lab orientation. Before you check out any microcontroller kits, please note two updates for this semester.",
+          "pauseMs": 550
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "First, the checkout period has been extended from seven days to fourteen days, provided you log your team's serial number on the online portal. Late returns will still freeze your lab printing quota until the kit is checked back in.",
+          "pauseMs": 600
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Second, soldering station B is currently undergoing ventilation upgrades and will reopen next Monday. Until then, please share stations A and C, and book thirty-minute slots in advance so queues do not build up before Friday's lab quiz.",
+          "pauseMs": 550
+        }
+      ],
+      "keyVocabulary": [
+        "extended",
+        "provided",
+        "quota",
+        "ventilation"
+      ],
+      "questions": [
+        {
+          "id": "lis-02-q1",
+          "type": "detail",
+          "prompt": "What must students do to borrow a microcontroller kit for fourteen days?",
+          "options": [
+            "Pay a refundable deposit at the department office",
+            "Record their team's kit serial number online",
+            "Get written permission from their capstone advisor",
+            "Pass Friday's lab quiz with at least 80 percent"
+          ],
+          "answerIndex": 1,
+          "explanation": "The extended 14-day loan applies 'provided you log your team's serial number on the online portal'.",
+          "evidenceQuote": "provided you log your team's serial number on the online portal."
+        },
+        {
+          "id": "lis-02-q2",
+          "type": "detail",
+          "prompt": "What happens if a team returns a kit late?",
+          "options": [
+            "They lose access to the lab for the entire semester.",
+            "Their lab printing quota is temporarily suspended.",
+            "They must attend a second safety orientation.",
+            "Their grade on the lab quiz is reduced by ten percent."
+          ],
+          "answerIndex": 1,
+          "explanation": "Late returns freeze the team's printing quota until the kit is returned.",
+          "evidenceQuote": "Late returns will still freeze your lab printing quota until the kit is checked back in."
+        },
+        {
+          "id": "lis-02-q3",
+          "type": "inference",
+          "prompt": "Why does Dr. Patel ask students to reserve thirty-minute soldering slots?",
+          "options": [
+            "Because soldering irons overheat after thirty minutes",
+            "Because fewer stations are open right before a graded assessment",
+            "Because station B is reserved for graduate teaching assistants",
+            "Because the lab closes earlier on Fridays"
+          ],
+          "answerIndex": 1,
+          "explanation": "Station B is closed until Monday, leaving only A and C right before Friday's lab quiz.",
+          "evidenceQuote": "share stations A and C, and book thirty-minute slots in advance so queues do not build up before Friday's lab quiz."
+        }
+      ],
+      "fullTranscript": "Dr. Patel: Welcome, everyone, to the Embedded Systems Lab orientation. Before you check out any microcontroller kits, please note two updates for this semester. Dr. Patel: First, the checkout period has been extended from seven days to fourteen days, provided you log your team's serial number on the online portal. Late returns will still freeze your lab printing quota until the kit is checked back in. Dr. Patel: Second, soldering station B is currently undergoing ventilation upgrades and will reopen next Monday. Until then, please share stations A and C, and book thirty-minute slots in advance so queues do not build up before Friday's lab quiz."
+    },
+    {
+      "id": "lis-03",
+      "title": "Software Sprint Rescheduling Call",
+      "cefr": "B1",
+      "context": "workplace",
+      "targetSpeed": 0.96,
+      "recommendedAccent": "en-US",
+      "replayLimitExam": 2,
+      "speakers": [
+        {
+          "name": "Clara",
+          "role": "Product Manager",
+          "voiceHint": "female-professional"
+        },
+        {
+          "name": "Ken",
+          "role": "Backend Engineer",
+          "voiceHint": "male-professional"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Clara",
+          "text": "Hey Ken, thanks for hopping on quickly. Are we still on track to demo the payment webhook to the client tomorrow at ten?",
+          "pauseMs": 450
+        },
+        {
+          "speaker": "Ken",
+          "text": "Mostly, yes—the core checkout flow passes every automated test. However, our third-party sandbox API went down for three hours this morning, so I haven't finished stress-testing refund retries.",
+          "pauseMs": 550
+        },
+        {
+          "speaker": "Clara",
+          "text": "Good catch telling me now instead of tomorrow morning. What if we keep tomorrow's ten o'clock meeting for the core checkout walkthrough, and push the refund stress-test demo to Thursday afternoon?",
+          "pauseMs": 550
+        },
+        {
+          "speaker": "Ken",
+          "text": "That works well. I'll send you a two-slide summary of the retry safeguards tonight so the client sees our plan up front.",
+          "pauseMs": 450
+        }
+      ],
+      "keyVocabulary": [
+        "on track",
+        "stress-testing",
+        "walkthrough",
+        "safeguards"
+      ],
+      "questions": [
+        {
+          "id": "lis-03-q1",
+          "type": "detail",
+          "prompt": "What caused the delay in testing refund retries?",
+          "options": [
+            "A bug in the core checkout code",
+            "An outage in an external sandbox API",
+            "A last-minute change requested by the client",
+            "Missing credentials for the production server"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ken states that their third-party sandbox API was down for three hours.",
+          "evidenceQuote": "our third-party sandbox API went down for three hours this morning."
+        },
+        {
+          "id": "lis-03-q2",
+          "type": "main-idea",
+          "prompt": "What do Clara and Ken decide to do about tomorrow's meeting?",
+          "options": [
+            "Cancel it completely until Thursday afternoon",
+            "Proceed with the core checkout demo and defer the refund stress test",
+            "Ask the client to run the tests on their own server",
+            "Move the entire meeting to ten o'clock next Monday"
+          ],
+          "answerIndex": 1,
+          "explanation": "They keep the 10:00 demo for core checkout and move the refund stress test to Thursday afternoon.",
+          "evidenceQuote": "keep tomorrow's ten o'clock meeting for the core checkout walkthrough, and push the refund stress-test demo to Thursday afternoon."
+        },
+        {
+          "id": "lis-03-q3",
+          "type": "detail",
+          "prompt": "What will Ken deliver tonight?",
+          "options": [
+            "A finished stress-test report",
+            "A brief two-slide overview of retry safeguards",
+            "A revised contract timeline for the client",
+            "A recorded video of the checkout flow"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ken promises to send a two-slide summary of the retry safeguards tonight.",
+          "evidenceQuote": "I'll send you a two-slide summary of the retry safeguards tonight."
+        }
+      ],
+      "fullTranscript": "Clara: Hey Ken, thanks for hopping on quickly. Are we still on track to demo the payment webhook to the client tomorrow at ten? Ken: Mostly, yes—the core checkout flow passes every automated test. However, our third-party sandbox API went down for three hours this morning, so I haven't finished stress-testing refund retries. Clara: Good catch telling me now instead of tomorrow morning. What if we keep tomorrow's ten o'clock meeting for the core checkout walkthrough, and push the refund stress-test demo to Thursday afternoon? Ken: That works well. I'll send you a two-slide summary of the retry safeguards tonight so the client sees our plan up front."
+    },
+    {
+      "id": "lis-04",
+      "title": "Cloud Cost Optimization Review",
+      "cefr": "B2",
+      "context": "workplace",
+      "targetSpeed": 1.0,
+      "recommendedAccent": "en-US",
+      "replayLimitExam": 2,
+      "speakers": [
+        {
+          "name": "Maya",
+          "role": "Infrastructure Lead",
+          "voiceHint": "female-professional"
+        },
+        {
+          "name": "Owen",
+          "role": "FinOps Analyst",
+          "voiceHint": "male-professional"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Owen",
+          "text": "Maya, our monthly cloud invoice jumped twenty-eight percent in October, even though active user traffic only grew by nine percent.",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "Maya",
+          "text": "Twenty-eight percent? That can't be coming from our main web servers—we switched those to auto-scaling last quarter.",
+          "pauseMs": 500
+        },
+        {
+          "speaker": "Owen",
+          "text": "You're right—web compute stayed almost flat. The real spike came from two places: unattached storage volumes left behind after staging cleanups, and GPU training instances running overnight at on-demand rates.",
+          "pauseMs": 600
+        },
+        {
+          "speaker": "Maya",
+          "text": "Ah, the analytics team launched new recommendation experiments in October. If we move non-urgent training jobs to spot instances with automatic checkpointing, we could slash GPU costs by sixty percent without slowing research.",
+          "pauseMs": 600
+        },
+        {
+          "speaker": "Owen",
+          "text": "Sounds pragmatic. Let's also schedule a weekly script to flag any storage volume idle for more than fourteen days before deleting it.",
+          "pauseMs": 450
+        }
+      ],
+      "keyVocabulary": [
+        "invoice",
+        "unattached",
+        "on-demand rates",
+        "checkpointing",
+        "pragmatic"
+      ],
+      "questions": [
+        {
+          "id": "lis-04-q1",
+          "type": "detail",
+          "prompt": "Why was Owen concerned about the October cloud invoice?",
+          "options": [
+            "Active user traffic dropped sharply during October.",
+            "Cloud spending rose much faster than actual user growth.",
+            "The auto-scaling servers crashed during peak load.",
+            "The cloud provider unexpectedly raised its base pricing."
+          ],
+          "answerIndex": 1,
+          "explanation": "Costs jumped 28% while user traffic grew only 9%.",
+          "evidenceQuote": "invoice jumped twenty-eight percent in October, even though active user traffic only grew by nine percent."
+        },
+        {
+          "id": "lis-04-q2",
+          "type": "detail",
+          "prompt": "Which resource did NOT contribute significantly to the cost spike?",
+          "options": [
+            "Orphaned staging storage volumes",
+            "Overnight on-demand GPU instances",
+            "Main web compute servers",
+            "Analytics recommendation experiments"
+          ],
+          "answerIndex": 2,
+          "explanation": "Owen confirms that web compute stayed almost flat thanks to auto-scaling.",
+          "evidenceQuote": "web compute stayed almost flat."
+        },
+        {
+          "id": "lis-04-q3",
+          "type": "detail",
+          "prompt": "How does Maya propose reducing GPU costs without hurting research velocity?",
+          "options": [
+            "Banning overnight training runs completely",
+            "Using spot instances paired with automatic checkpointing",
+            "Moving all training jobs onto developer laptops",
+            "Cutting the analytics team's experiment quota in half"
+          ],
+          "answerIndex": 1,
+          "explanation": "Maya suggests spot instances with automatic checkpointing to save ~60% on GPU spend.",
+          "evidenceQuote": "move non-urgent training jobs to spot instances with automatic checkpointing."
+        },
+        {
+          "id": "lis-04-q4",
+          "type": "inference",
+          "prompt": "Why does Owen suggest flagging idle volumes before deleting them?",
+          "options": [
+            "To avoid accidentally erasing data someone still needs",
+            "Because automated deletion is not supported by the cloud provider",
+            "To wait until the end of the fiscal year for billing credits",
+            "Because staging volumes cost nothing for the first thirty days"
+          ],
+          "answerIndex": 0,
+          "explanation": "Flagging volumes idle for 14+ days before deletion acts as a safety review step.",
+          "evidenceQuote": "flag any storage volume idle for more than fourteen days before deleting it."
+        }
+      ],
+      "fullTranscript": "Owen: Maya, our monthly cloud invoice jumped twenty-eight percent in October, even though active user traffic only grew by nine percent. Maya: Twenty-eight percent? That can't be coming from our main web servers—we switched those to auto-scaling last quarter. Owen: You're right—web compute stayed almost flat. The real spike came from two places: unattached storage volumes left behind after staging cleanups, and GPU training instances running overnight at on-demand rates. Maya: Ah, the analytics team launched new recommendation experiments in October. If we move non-urgent training jobs to spot instances with automatic checkpointing, we could slash GPU costs by sixty percent without slowing research. Owen: Sounds pragmatic. Let's also schedule a weekly script to flag any storage volume idle for more than fourteen days before deleting it."
+    },
+    {
+      "id": "lis-05",
+      "title": "UX Research Debrief: Onboarding Drop-Off",
+      "cefr": "B2",
+      "context": "workplace",
+      "targetSpeed": 1.0,
+      "recommendedAccent": "en-AU",
+      "replayLimitExam": 2,
+      "speakers": [
+        {
+          "name": "Hannah",
+          "role": "UX Researcher",
+          "voiceHint": "female-clear"
+        },
+        {
+          "name": "Tariq",
+          "role": "Mobile Lead",
+          "voiceHint": "male-clear"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Hannah",
+          "text": "Tariq, I finished analyzing the fifteen usability interviews for our new language app. Everyone assumed users were quitting during onboarding because the placement quiz was too hard.",
+          "pauseMs": 550
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Right—I was already drafting a simpler five-question version. Did the interviews confirm that?",
+          "pauseMs": 450
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Surprisingly, no. Most participants actually enjoyed the diagnostic questions. The real friction point was forcing account creation and email verification before they could even preview a single lesson.",
+          "pauseMs": 600
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Oh, so we were asking for trust before demonstrating value. If we let newcomers try one interactive quest locally and only prompt for sign-up when they want to sync progress, we keep the full diagnostic intact.",
+          "pauseMs": 600
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Exactly. Let's run an A/B test on that delayed sign-up flow next week.",
+          "pauseMs": 400
+        }
+      ],
+      "keyVocabulary": [
+        "friction point",
+        "diagnostic",
+        "demonstrating value",
+        "delayed sign-up"
+      ],
+      "questions": [
+        {
+          "id": "lis-05-q1",
+          "type": "main-idea",
+          "prompt": "What misconception did the usability interviews overturn?",
+          "options": [
+            "That mobile users prefer shorter audio clips",
+            "That the placement quiz difficulty caused onboarding drop-offs",
+            "That users dislike gamified progress bars",
+            "That email notifications increase daily retention"
+          ],
+          "answerIndex": 1,
+          "explanation": "The team assumed the quiz was too hard, but interviews showed users enjoyed it.",
+          "evidenceQuote": "Everyone assumed users were quitting during onboarding because the placement quiz was too hard... Surprisingly, no."
+        },
+        {
+          "id": "lis-05-q2",
+          "type": "detail",
+          "prompt": "What was the actual cause of user drop-off during onboarding?",
+          "options": [
+            "Slow loading times on older phones",
+            "Mandatory account registration before trying any lesson",
+            "Confusing microphone permission dialogs",
+            "Too many vocabulary flashcards on the home screen"
+          ],
+          "answerIndex": 1,
+          "explanation": "Forcing account creation and email verification before previewing a lesson created the friction.",
+          "evidenceQuote": "forcing account creation and email verification before they could even preview a single lesson."
+        },
+        {
+          "id": "lis-05-q3",
+          "type": "speaker-attitude",
+          "prompt": "How does Tariq react to Hannah's findings?",
+          "options": [
+            "Skeptical that fifteen interviews are enough data",
+            "Defensive about his work on the shorter quiz",
+            "Receptive and immediately proposes a local-first trial flow",
+            "Worried that removing sign-up will break analytics"
+          ],
+          "answerIndex": 2,
+          "explanation": "Tariq acknowledges the insight ('asking for trust before demonstrating value') and immediately suggests letting users try a quest locally first.",
+          "evidenceQuote": "let newcomers try one interactive quest locally and only prompt for sign-up when they want to sync progress."
+        }
+      ],
+      "fullTranscript": "Hannah: Tariq, I finished analyzing the fifteen usability interviews for our new language app. Everyone assumed users were quitting during onboarding because the placement quiz was too hard. Tariq: Right—I was already drafting a simpler five-question version. Did the interviews confirm that? Hannah: Surprisingly, no. Most participants actually enjoyed the diagnostic questions. The real friction point was forcing account creation and email verification before they could even preview a single lesson. Tariq: Oh, so we were asking for trust before demonstrating value. If we let newcomers try one interactive quest locally and only prompt for sign-up when they want to sync progress, we keep the full diagnostic intact. Hannah: Exactly. Let's run an A/B test on that delayed sign-up flow next week."
+    },
+    {
+      "id": "lis-06",
+      "title": "Mini-Lecture: The Testing Effect & Active Recall",
+      "cefr": "B2",
+      "context": "academic",
+      "targetSpeed": 1.0,
+      "recommendedAccent": "en-GB",
+      "replayLimitExam": 1,
+      "speakers": [
+        {
+          "name": "Prof. Bennett",
+          "role": "Cognitive Psychology Lecturer",
+          "voiceHint": "female-academic"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Prof. Bennett",
+          "text": "When university students prepare for high-stakes exams, their most common strategy is rereading highlighted notes. It feels productive because the text looks familiar—a trap psychologists call the illusion of competence.",
+          "pauseMs": 600
+        },
+        {
+          "speaker": "Prof. Bennett",
+          "text": "Decades of memory research point to a far stronger alternative: retrieval practice, often known as the testing effect. When you close your notes and force your brain to pull an answer out of memory, the effort itself strengthens the neural trace.",
+          "pauseMs": 650
+        },
+        {
+          "speaker": "Prof. Bennett",
+          "text": "Crucially, even unsuccessful retrieval attempts help, provided you receive corrective feedback shortly afterward. In a classic experiment, students who spent twenty minutes taking practice quizzes outperformed rereaders by nearly fifty percent one week later—even though the rereaders predicted they would score higher.",
+          "pauseMs": 650
+        },
+        {
+          "speaker": "Prof. Bennett",
+          "text": "So discomfort during self-testing isn't a sign of failure; it is the exact mechanism driving durable long-term retention.",
+          "pauseMs": 450
+        }
+      ],
+      "keyVocabulary": [
+        "illusion of competence",
+        "retrieval practice",
+        "neural trace",
+        "corrective feedback",
+        "durable"
+      ],
+      "questions": [
+        {
+          "id": "lis-06-q1",
+          "type": "main-idea",
+          "prompt": "What is the main point of Professor Bennett's mini-lecture?",
+          "options": [
+            "Highlighting textbooks helps visual learners memorize dates faster.",
+            "Active self-testing produces far stronger long-term retention than passive rereading.",
+            "Students should avoid taking practice quizzes until they master every chapter.",
+            "Short study sessions always outperform long study sessions."
+          ],
+          "answerIndex": 1,
+          "explanation": "The lecture contrasts passive rereading against retrieval practice (the testing effect).",
+          "evidenceQuote": "retrieval practice, often known as the testing effect... strengthens the neural trace."
+        },
+        {
+          "id": "lis-06-q2",
+          "type": "detail",
+          "prompt": "What is the 'illusion of competence' mentioned by the speaker?",
+          "options": [
+            "Overestimating your mastery simply because reread material feels familiar",
+            "Scoring well on multiple-choice exams through lucky guessing",
+            "Memorizing definitions without understanding their pronunciation",
+            "Feeling overly anxious before a timed university exit exam"
+          ],
+          "answerIndex": 0,
+          "explanation": "Rereading feels productive because familiar text tricks learners into thinking they know it.",
+          "evidenceQuote": "It feels productive because the text looks familiar—a trap psychologists call the illusion of competence."
+        },
+        {
+          "id": "lis-06-q3",
+          "type": "detail",
+          "prompt": "Under what condition do failed retrieval attempts still benefit learning?",
+          "options": [
+            "When the learner immediately rereads the entire chapter",
+            "When corrective feedback is provided soon afterward",
+            "When the questions are strictly true-or-false format",
+            "When the quiz is taken in a quiet library environment"
+          ],
+          "answerIndex": 1,
+          "explanation": "Failed recall helps 'provided you receive corrective feedback shortly afterward'.",
+          "evidenceQuote": "even unsuccessful retrieval attempts help, provided you receive corrective feedback shortly afterward."
+        },
+        {
+          "id": "lis-06-q4",
+          "type": "inference",
+          "prompt": "What irony did the classic experiment reveal?",
+          "options": [
+            "Quizzed students forgot the material after forty-eight hours.",
+            "Rereaders felt more confident about their performance despite scoring much lower.",
+            "Both groups scored identically when given a surprise oral exam.",
+            "Students who took quizzes spent twice as long studying."
+          ],
+          "answerIndex": 1,
+          "explanation": "Rereaders predicted higher scores even though quizzed students beat them by ~50% a week later.",
+          "evidenceQuote": "even though the rereaders predicted they would score higher."
+        }
+      ],
+      "fullTranscript": "Prof. Bennett: When university students prepare for high-stakes exams, their most common strategy is rereading highlighted notes. It feels productive because the text looks familiar—a trap psychologists call the illusion of competence. Prof. Bennett: Decades of memory research point to a far stronger alternative: retrieval practice, often known as the testing effect. When you close your notes and force your brain to pull an answer out of memory, the effort itself strengthens the neural trace. Prof. Bennett: Crucially, even unsuccessful retrieval attempts help, provided you receive corrective feedback shortly afterward. In a classic experiment, students who spent twenty minutes taking practice quizzes outperformed rereaders by nearly fifty percent one week later—even though the rereaders predicted they would score higher. Prof. Bennett: So discomfort during self-testing isn't a sign of failure; it is the exact mechanism driving durable long-term retention."
+    },
+    {
+      "id": "lis-07",
+      "title": "Seminar: Why Benchmarks Saturate in Machine Learning",
+      "cefr": "C1",
+      "context": "academic",
+      "targetSpeed": 1.06,
+      "recommendedAccent": "en-US",
+      "replayLimitExam": 1,
+      "speakers": [
+        {
+          "name": "Dr. Sato",
+          "role": "AI Systems Professor",
+          "voiceHint": "male-academic"
+        },
+        {
+          "name": "Elena",
+          "role": "Graduate Researcher",
+          "voiceHint": "female-academic"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Dr. Sato",
+          "text": "Elena, in your literature review you argue that headline accuracy on static public benchmarks has become a misleading proxy for real-world capability. Could you unpack why?",
+          "pauseMs": 550
+        },
+        {
+          "speaker": "Elena",
+          "text": "Certainly. Two distinct issues converge here. First, benchmark contamination: once a test set circulates widely on the web, fragments of it inevitably seep into massive pretraining corpora, inflating scores through memorization rather than genuine generalization.",
+          "pauseMs": 650
+        },
+        {
+          "speaker": "Dr. Sato",
+          "text": "And even when data hygiene is pristine, there's Goodhart's Law—once a metric becomes a target, it ceases to be a good measure.",
+          "pauseMs": 550
+        },
+        {
+          "speaker": "Elena",
+          "text": "Precisely. Teams inadvertently overfit architectures and prompt heuristics to quirks of the grading harness. That's why newer evaluations favor dynamic, contamination-resistant test suites refreshed quarterly, alongside domain-specific adversarial checks.",
+          "pauseMs": 650
+        },
+        {
+          "speaker": "Dr. Sato",
+          "text": "Yet dynamic benchmarks carry a trade-off: if the test set keeps shifting, historical comparisons across papers become harder to reproduce.",
+          "pauseMs": 550
+        },
+        {
+          "speaker": "Elena",
+          "text": "True—which is why a hybrid protocol works best: keep a frozen legacy baseline for longitudinal tracking, but gate deployment decisions on rolling private evaluations.",
+          "pauseMs": 500
+        }
+      ],
+      "keyVocabulary": [
+        "misleading proxy",
+        "contamination",
+        "generalization",
+        "overfit",
+        "longitudinal"
+      ],
+      "questions": [
+        {
+          "id": "lis-07-q1",
+          "type": "detail",
+          "prompt": "According to Elena, how does benchmark contamination distort model evaluation?",
+          "options": [
+            "It introduces human labeling errors into the training data.",
+            "It allows models to score well by memorizing leaked test fragments.",
+            "It slows down inference speed on consumer GPUs.",
+            "It prevents researchers from publishing open-source weights."
+          ],
+          "answerIndex": 1,
+          "explanation": "Test items leaking into pretraining corpora inflate scores via memorization instead of generalization.",
+          "evidenceQuote": "inflating scores through memorization rather than genuine generalization."
+        },
+        {
+          "id": "lis-07-q2",
+          "type": "detail",
+          "prompt": "What drawback of dynamic, regularly refreshed benchmarks does Dr. Sato raise?",
+          "options": [
+            "They are too expensive for private technology companies.",
+            "They make cross-paper historical reproducibility harder.",
+            "They cannot measure coding or mathematical reasoning.",
+            "They violate open-access academic journal rules."
+          ],
+          "answerIndex": 1,
+          "explanation": "Dr. Sato notes that shifting test sets make historical comparisons across papers harder to reproduce.",
+          "evidenceQuote": "if the test set keeps shifting, historical comparisons across papers become harder to reproduce."
+        },
+        {
+          "id": "lis-07-q3",
+          "type": "detail",
+          "prompt": "What solution does Elena advocate at the end of the discussion?",
+          "options": [
+            "Abandoning quantitative benchmarks in favor of human interviews",
+            "Combining a fixed baseline for tracking with rolling private tests for deployment",
+            "Encrypting all public papers for five years after release",
+            "Using only synthetic datasets generated by smaller models"
+          ],
+          "answerIndex": 1,
+          "explanation": "Elena proposes a hybrid protocol pairing a frozen legacy baseline with rolling private evaluations.",
+          "evidenceQuote": "keep a frozen legacy baseline for longitudinal tracking, but gate deployment decisions on rolling private evaluations."
+        },
+        {
+          "id": "lis-07-q4",
+          "type": "speaker-attitude",
+          "prompt": "How can the tone between Dr. Sato and Elena best be described?",
+          "options": [
+            "Confrontational and dismissive",
+            "Constructive and analytically balanced",
+            "Uncertain and poorly prepared",
+            "Overly casual and off-topic"
+          ],
+          "answerIndex": 1,
+          "explanation": "Both speakers build on each other's points, acknowledge trade-offs, and converge on a nuanced hybrid solution.",
+          "evidenceQuote": "True—which is why a hybrid protocol works best."
+        }
+      ],
+      "fullTranscript": "Dr. Sato: Elena, in your literature review you argue that headline accuracy on static public benchmarks has become a misleading proxy for real-world capability. Could you unpack why? Elena: Certainly. Two distinct issues converge here. First, benchmark contamination: once a test set circulates widely on the web, fragments of it inevitably seep into massive pretraining corpora, inflating scores through memorization rather than genuine generalization. Dr. Sato: And even when data hygiene is pristine, there's Goodhart's Law—once a metric becomes a target, it ceases to be a good measure. Elena: Precisely. Teams inadvertently overfit architectures and prompt heuristics to quirks of the grading harness. That's why newer evaluations favor dynamic, contamination-resistant test suites refreshed quarterly, alongside domain-specific adversarial checks. Dr. Sato: Yet dynamic benchmarks carry a trade-off: if the test set keeps shifting, historical comparisons across papers become harder to reproduce. Elena: True—which is why a hybrid protocol works best: keep a frozen legacy baseline for longitudinal tracking, but gate deployment decisions on rolling private evaluations."
+    },
+    {
+      "id": "lis-08",
+      "title": "Academic Talk: The Jevons Paradox in Computing Efficiency",
+      "cefr": "C1",
+      "context": "academic",
+      "targetSpeed": 1.08,
+      "recommendedAccent": "en-GB",
+      "replayLimitExam": 1,
+      "speakers": [
+        {
+          "name": "Prof. Lindqvist",
+          "role": "Sustainable Computing Chair",
+          "voiceHint": "female-academic"
+        }
+      ],
+      "segments": [
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Intuitively, making processors twice as energy-efficient should cut global computing electricity consumption in half. History, however, tells a markedly different story—one economists describe as the Jevons Paradox.",
+          "pauseMs": 600
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Named after nineteenth-century economist William Stanley Jevons, who observed that more efficient steam engines actually increased Britain's total coal consumption, the paradox occurs whenever efficiency gains lower the effective cost of a resource enough to unlock entirely new demand.",
+          "pauseMs": 650
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "We see this vividly in modern silicon. As performance per watt soared over the past decade, organizations did not simply run the same workloads using less power; instead, they deployed continuous video analytics, real-time speech models, and vast generative workloads that had previously been economically unviable.",
+          "pauseMs": 650
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "This does not mean hardware efficiency is futile—far from it. Rather, it implies that engineering breakthroughs alone rarely curb aggregate emissions unless paired with clean grid capacity and transparent carbon-aware scheduling.",
+          "pauseMs": 550
+        }
+      ],
+      "keyVocabulary": [
+        "markedly",
+        "effective cost",
+        "economically unviable",
+        "futile",
+        "aggregate"
+      ],
+      "questions": [
+        {
+          "id": "lis-08-q1",
+          "type": "main-idea",
+          "prompt": "What central phenomenon does Professor Lindqvist illustrate?",
+          "options": [
+            "Why nineteenth-century steam engines wasted more coal than modern turbines",
+            "How gains in computing efficiency can paradoxically raise total energy demand",
+            "Why software engineers ignore hardware power budgets",
+            "How renewable energy eliminates the need for efficient processors"
+          ],
+          "answerIndex": 1,
+          "explanation": "The talk explains the Jevons Paradox in computing: cheaper/more efficient compute unlocks far more workloads, raising total consumption.",
+          "evidenceQuote": "whenever efficiency gains lower the effective cost of a resource enough to unlock entirely new demand."
+        },
+        {
+          "id": "lis-08-q2",
+          "type": "detail",
+          "prompt": "Why did rising performance per watt NOT reduce total computing power use?",
+          "options": [
+            "Manufacturers stopped improving chip cooling designs.",
+            "Lower cost enabled massive new workloads that were previously impractical.",
+            "Legacy software could not run on newer processors.",
+            "Data centers were forced to keep old hardware online indefinitely."
+          ],
+          "answerIndex": 1,
+          "explanation": "Organizations launched continuous video analytics, real-time speech, and generative workloads previously unviable.",
+          "evidenceQuote": "they deployed continuous video analytics, real-time speech models, and vast generative workloads that had previously been economically unviable."
+        },
+        {
+          "id": "lis-08-q3",
+          "type": "speaker-attitude",
+          "prompt": "What is Professor Lindqvist's stance toward hardware efficiency research?",
+          "options": [
+            "She argues it is pointless and should be defunded.",
+            "She considers it valuable, yet insufficient on its own to lower total emissions.",
+            "She believes it alone will solve data-center carbon footprints within five years.",
+            "She feels economists exaggerate its relevance to silicon design."
+          ],
+          "answerIndex": 1,
+          "explanation": "She stresses it is 'far from futile', but must be paired with clean grids and carbon-aware scheduling.",
+          "evidenceQuote": "This does not mean hardware efficiency is futile—far from it. Rather, it implies that engineering breakthroughs alone rarely curb aggregate emissions."
+        },
+        {
+          "id": "lis-08-q4",
+          "type": "inference",
+          "prompt": "Which policy best aligns with Professor Lindqvist's concluding recommendation?",
+          "options": [
+            "Halting processor miniaturization until 2035",
+            "Shifting batch AI training jobs to hours when solar and wind grid supply peaks",
+            "Banning video streaming platforms during business hours",
+            "Replacing all cloud servers with local desktop computers"
+          ],
+          "answerIndex": 1,
+          "explanation": "Shifting compute to peak renewable hours directly implements 'clean grid capacity and transparent carbon-aware scheduling'.",
+          "evidenceQuote": "paired with clean grid capacity and transparent carbon-aware scheduling."
+        }
+      ],
+      "fullTranscript": "Prof. Lindqvist: Intuitively, making processors twice as energy-efficient should cut global computing electricity consumption in half. History, however, tells a markedly different story—one economists describe as the Jevons Paradox. Prof. Lindqvist: Named after nineteenth-century economist William Stanley Jevons, who observed that more efficient steam engines actually increased Britain's total coal consumption, the paradox occurs whenever efficiency gains lower the effective cost of a resource enough to unlock entirely new demand. Prof. Lindqvist: We see this vividly in modern silicon. As performance per watt soared over the past decade, organizations did not simply run the same workloads using less power; instead, they deployed continuous video analytics, real-time speech models, and vast generative workloads that had previously been economically unviable. Prof. Lindqvist: This does not mean hardware efficiency is futile—far from it. Rather, it implies that engineering breakthroughs alone rarely curb aggregate emissions unless paired with clean grid capacity and transparent carbon-aware scheduling."
+    }
+  ]
+}

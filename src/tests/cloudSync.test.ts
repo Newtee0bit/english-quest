@@ -1,0 +1,70 @@
+import { describe, expect, it } from 'vitest';
+import { mergeAppStates } from '../lib/cloudSync';
+import { isSupabaseConfigured, supabase } from '../lib/supabase';
+import { createInitialState } from '../lib/storage';
+import { createSM2Card, reviewSM2Card } from '../lib/sm2';
+
+describe('Cloud sync merge and offline fallback', () => {
+  it('gracefully runs in local-only mode when Supabase env vars are absent', () => {
+    expect(isSupabaseConfigured).toBe(false);
+    expect(supabase).toBeNull();
+  });
+
+  it('merges local and remote state without losing XP, badges, cards, or writings', () => {
+    const local = createInitialState();
+    local.character.totalXp = 200;
+    local.character.stats.listening = 55;
+    local.character.unlockedBadges = ['first-steps'];
+    local.cards = [
+      createSM2Card({
+        id: 'card-shared',
+        kind: 'vocab',
+        skill: 'vocab',
+        front: 'pragmatic',
+        back: 'practical',
+        now: new Date('2026-12-20T10:00:00Z'),
+      }),
+      createSM2Card({
+        id: 'card-local',
+        kind: 'mistake',
+        skill: 'grammar',
+        front: 'local card',
+        back: 'answer',
+      }),
+    ];
+
+    const remote = createInitialState();
+    remote.character.totalXp = 340;
+    remote.character.stats.reading = 72;
+    remote.character.unlockedBadges = ['boss-slayer'];
+    remote.cards = [
+      reviewSM2Card(
+        createSM2Card({
+          id: 'card-shared',
+          kind: 'vocab',
+          skill: 'vocab',
+          front: 'pragmatic',
+          back: 'practical',
+          now: new Date('2026-12-20T10:00:00Z'),
+        }),
+        4,
+        new Date('2026-12-25T10:00:00Z'),
+      ),
+      createSM2Card({
+        id: 'card-remote',
+        kind: 'vocab',
+        skill: 'vocab',
+        front: 'remote card',
+        back: 'meaning',
+      }),
+    ];
+
+    const merged = mergeAppStates(local, remote);
+    expect(merged.character.totalXp).toBe(340);
+    expect(merged.character.stats.listening).toBe(55);
+    expect(merged.character.stats.reading).toBe(72);
+    expect(merged.character.unlockedBadges).toEqual(expect.arrayContaining(['first-steps', 'boss-slayer']));
+    expect(merged.cards.map((c) => c.id)).toEqual(expect.arrayContaining(['card-shared', 'card-local', 'card-remote']));
+    expect(merged.cards.find((c) => c.id === 'card-shared')?.repetitions).toBe(1);
+  });
+});

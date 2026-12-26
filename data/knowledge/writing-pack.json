@@ -1,0 +1,749 @@
+{
+  "packId": "writing-pack",
+  "version": "1.0.0",
+  "title": "Exam Writing Studio Pack (CEFR B1-C1)",
+  "description": "6 structured exam writing tasks spanning workplace emails/executive summaries, opinion essays, and data descriptions with templates, connectors, full model responses, and rubric checklists.",
+  "cefrRange": [
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "taskCount": 6,
+  "tasks": [
+    {
+      "id": "wrt-01",
+      "taskType": "email-summary",
+      "cefr": "B1",
+      "title": "Formal Campus Email: Requesting Extended Lab Access",
+      "prompt": "You are the team leader for a Computer Engineering capstone project. Write a polite, concise email to your lab coordinator (Dr. Somchai) requesting after-hours access to the Embedded Systems Lab for your three-member team next week so you can finish hardware stress-testing before Friday's demonstration.",
+      "scenarioData": {
+        "recipient": "Dr. Somchai (Embedded Systems Lab Coordinator)",
+        "constraints": [
+          "State your team name and project purpose clearly in the opening.",
+          "Specify exact dates and hours requested (Monday–Thursday, 18:00–20:30).",
+          "Reassure the coordinator about lab safety and equipment sign-out procedures.",
+          "Close politely and invite confirmation or alternative times."
+        ]
+      },
+      "recommendedTimeMin": 15,
+      "wordCountTarget": {
+        "min": 110,
+        "max": 160
+      },
+      "structureTemplate": [
+        {
+          "section": "Subject Line & Salutation",
+          "goal": "Make the request scannable immediately.",
+          "sentenceStarters": [
+            "Subject: Request for Extended Lab Access (Capstone Team ...)",
+            "Dear Dr. Somchai,"
+          ]
+        },
+        {
+          "section": "Purpose & Context",
+          "goal": "Identify your team and explain why extra hours are needed.",
+          "sentenceStarters": [
+            "I am writing on behalf of...",
+            "Ahead of Friday's final demonstration, our team needs to..."
+          ]
+        },
+        {
+          "section": "Specific Schedule & Safety Assurance",
+          "goal": "Give exact dates/hours and confirm responsibility.",
+          "sentenceStarters": [
+            "Specifically, we would like to request access from...",
+            "We will strictly follow all safety guidelines and ensure that..."
+          ]
+        },
+        {
+          "section": "Polite Closing",
+          "goal": "Thank the reader and make replying easy.",
+          "sentenceStarters": [
+            "Please let us know if this schedule is feasible...",
+            "Thank you for your time and support. Best regards,"
+          ]
+        }
+      ],
+      "usefulConnectors": {
+        "purpose": [
+          "in order to",
+          "so that",
+          "ahead of"
+        ],
+        "clarification": [
+          "specifically",
+          "in particular"
+        ],
+        "assurance": [
+          "provided that",
+          "furthermore",
+          "in addition"
+        ]
+      },
+      "modelResponse": {
+        "cefrBand": "B2",
+        "wordCount": 146,
+        "text": "Subject: Request for Extended Lab Access – Capstone Team 04 (May 11–14)\n\nDear Dr. Somchai,\n\nI am writing on behalf of Capstone Team 04 (Nattapol, Ploy, and Tee) to request extended evening access to the Embedded Systems Lab next week. Ahead of Friday's final prototype demonstration, we need uninterrupted bench time in order to run continuous thermal and wireless stress tests on our sensor node.\n\nSpecifically, we would like permission to use Bench 3 from Monday to Thursday between 18:00 and 20:30. All three members have completed the semester safety orientation, and we will ensure that all soldering stations, power supplies, and testing kits are powered down and logged out properly before leaving each evening.\n\nPlease let us know if this schedule is feasible, or if an alternative slot would be preferable. Thank you very much for your support.\n\nBest regards,\nTee (Capstone Team 04 Lead)"
+      },
+      "rubricChecklist": [
+        {
+          "criterion": "Clear, specific subject line and formal salutation/sign-off",
+          "weight": 20
+        },
+        {
+          "criterion": "Explicitly includes dates, hours, and reason for the request",
+          "weight": 25
+        },
+        {
+          "criterion": "Proactively addresses lab safety and equipment responsibility",
+          "weight": 20
+        },
+        {
+          "criterion": "Polite, professional tone (no slang or abrupt commands)",
+          "weight": 20
+        },
+        {
+          "criterion": "Within 110–160 words with accurate grammar and punctuation",
+          "weight": 15
+        }
+      ],
+      "autoCheckHints": {
+        "minParagraphs": 3,
+        "expectedKeywords": [
+          "dear",
+          "request",
+          "safety",
+          "thank"
+        ],
+        "avoidInformal": [
+          "hey",
+          "gonna",
+          "wanna",
+          "asap",
+          "thx"
+        ]
+      }
+    },
+    {
+      "id": "wrt-02",
+      "taskType": "email-summary",
+      "cefr": "B2",
+      "title": "Workplace Executive Summary: Post-Incident Outage Brief",
+      "prompt": "Following a 45-minute checkout API outage caused by an unindexed database migration, write a clear executive summary email to your engineering director. Summarize what happened, customer impact, the immediate fix, and two concrete preventive measures.",
+      "scenarioData": {
+        "recipient": "Director of Engineering",
+        "facts": {
+          "duration": "45 minutes (Tuesday 14:10–14:55)",
+          "rootCause": "Schema migration deployed without an index on orders.user_id, causing CPU saturation at 99%",
+          "impact": "~12% of checkout requests timed out; zero data loss or duplicate charges",
+          "immediateFix": "Rolled back migration and added concurrent index in staging before redeploying",
+          "preventiveActions": [
+            "Automated query-plan check in CI",
+            "Mandatory staging load test before schema changes"
+          ]
+        }
+      },
+      "recommendedTimeMin": 20,
+      "wordCountTarget": {
+        "min": 150,
+        "max": 210
+      },
+      "structureTemplate": [
+        {
+          "section": "Incident Overview",
+          "goal": "State duration, service affected, and confirmation of data integrity up front.",
+          "sentenceStarters": [
+            "This brief summarizes the 45-minute service degradation...",
+            "Importantly, no customer data was lost and..."
+          ]
+        },
+        {
+          "section": "Root Cause & Immediate Resolution",
+          "goal": "Explain the technical trigger concisely in plain business-engineering terms.",
+          "sentenceStarters": [
+            "Investigation revealed that the outage was precipitated by...",
+            "Service was fully restored at 14:55 after the team..."
+          ]
+        },
+        {
+          "section": "Preventive Action Plan",
+          "goal": "Commit to two measurable safeguards with clear ownership.",
+          "sentenceStarters": [
+            "To mitigate the risk of recurrence, we are implementing two safeguards:",
+            "First,... Second,..."
+          ]
+        }
+      ],
+      "usefulConnectors": {
+        "causeEffect": [
+          "as a result",
+          "consequently",
+          "precipitated by"
+        ],
+        "reassurance": [
+          "importantly",
+          "however",
+          "despite this"
+        ],
+        "sequence": [
+          "immediately following",
+          "subsequently",
+          "going forward"
+        ]
+      },
+      "modelResponse": {
+        "cefrBand": "B2-C1",
+        "wordCount": 178,
+        "text": "Subject: Post-Incident Summary – Checkout API Latency Event (Tuesday, 14:10–14:55)\n\nDear Director,\n\nThis brief summarizes Tuesday's 45-minute checkout API disruption between 14:10 and 14:55. During the window, approximately 12% of customer checkout requests timed out. Importantly, an audit confirmed zero data loss and no duplicate payment charges.\n\nRoot cause analysis traced the incident to a database schema migration deployed without an index on the orders.user_id column. Consequently, high-frequency queries triggered full table scans that saturated database CPU at 99%. Once on-call engineers identified the bottleneck, they rolled back the migration and restored normal latency by 14:55. The index was subsequently built concurrently and verified in staging before safe redeployment.\n\nTo mitigate the risk of recurrence, we are implementing two concrete safeguards this week:\n1. Adding an automated query-plan check to our CI pipeline that blocks unindexed migrations on high-traffic tables.\n2. Requiring a 15-minute staging load test prior to approving any production schema change.\n\nA full technical timeline is archived in the engineering wiki. Please let me know if you require additional metrics.\n\nBest regards,\nBackend Platform Team"
+      },
+      "rubricChecklist": [
+        {
+          "criterion": "Leads with clear bottom-line impact and zero-data-loss assurance",
+          "weight": 20
+        },
+        {
+          "criterion": "Explains technical root cause accurately and concisely",
+          "weight": 25
+        },
+        {
+          "criterion": "Details both immediate recovery and 2 concrete preventive actions",
+          "weight": 25
+        },
+        {
+          "criterion": "Uses objective, blameless professional register",
+          "weight": 15
+        },
+        {
+          "criterion": "Stays within 150–210 words with cohesive transitions",
+          "weight": 15
+        }
+      ],
+      "autoCheckHints": {
+        "minParagraphs": 4,
+        "expectedKeywords": [
+          "root cause",
+          "impact",
+          "mitigate",
+          "migration"
+        ],
+        "avoidInformal": [
+          "oops",
+          "messed up",
+          "super bad",
+          "btw"
+        ]
+      }
+    },
+    {
+      "id": "wrt-03",
+      "taskType": "opinion-essay",
+      "cefr": "B2",
+      "title": "Academic Opinion Essay: AI Coding Assistants in University Courses",
+      "prompt": "Some educators argue that undergraduate computer science students should be banned from using AI coding assistants during their first two years so they master core fundamentals. Others believe students should learn to work with AI tools from day one. Discuss both views and give your own opinion.",
+      "scenarioData": {
+        "examStyle": "IELTS Writing Task 2 / University Exit Exam Essay",
+        "requiredElements": [
+          "Clear thesis statement answering the prompt",
+          "Body Paragraph 1: Arguments for restricting AI early",
+          "Body Paragraph 2: Arguments for early AI integration + your balanced stance",
+          "Concise conclusion synthesizing your position without introducing brand-new arguments"
+        ]
+      },
+      "recommendedTimeMin": 30,
+      "wordCountTarget": {
+        "min": 240,
+        "max": 300
+      },
+      "structureTemplate": [
+        {
+          "section": "Introduction (45–55 words)",
+          "goal": "Paraphrase the debate and present a clear thesis.",
+          "sentenceStarters": [
+            "As AI coding assistants become ubiquitous in software development, universities face a pressing debate over...",
+            "While early exposure to modern tooling has clear merits, I believe..."
+          ]
+        },
+        {
+          "section": "Body Paragraph 1 – Case for Early Restrictions (80–95 words)",
+          "goal": "Explain cognitive mastery, debugging intuition, and academic integrity.",
+          "sentenceStarters": [
+            "Proponents of restricting AI in introductory courses rightly point out that...",
+            "Without wrestling through syntax errors and algorithm tracing independently,..."
+          ]
+        },
+        {
+          "section": "Body Paragraph 2 – Case for Early Integration & Synthesis (80–95 words)",
+          "goal": "Explain workplace readiness, code auditing, and guided scaffolding.",
+          "sentenceStarters": [
+            "Conversely, advocates of early integration contend that...",
+            "However, a pragmatic middle ground is far more effective than an outright ban: ..."
+          ]
+        },
+        {
+          "section": "Conclusion (35–45 words)",
+          "goal": "Restate thesis in fresh words and offer a forward-looking closing thought.",
+          "sentenceStarters": [
+            "In conclusion, although AI assistants can accelerate productivity,...",
+            "By pairing unassisted foundational checkpoints with guided AI auditing,..."
+          ]
+        }
+      ],
+      "usefulConnectors": {
+        "contrast": [
+          "conversely",
+          "on the other hand",
+          "nevertheless",
+          "whereas"
+        ],
+        "causeEffect": [
+          "consequently",
+          "as a result",
+          "thereby"
+        ],
+        "concession": [
+          "admittedly",
+          "while it is true that",
+          "although"
+        ],
+        "conclusion": [
+          "in conclusion",
+          "ultimately",
+          "taken together"
+        ]
+      },
+      "modelResponse": {
+        "cefrBand": "B2-C1",
+        "wordCount": 244,
+        "text": "As AI coding assistants become ubiquitous in professional software engineering, universities face a difficult pedagogical question: should undergraduates be barred from using these tools during their first two years, or trained with them from the outset? While both perspectives address legitimate priorities, I believe a phased approach—preserving unassisted practice for core fundamentals while gradually introducing AI verification—is far more effective than an absolute ban.\n\nProponents of restricting AI in early coursework highlight a compelling cognitive risk. Mastering data structures, memory management, and systematic debugging requires active struggle. When novices outsource introductory assignments to automated generators, they often produce working code without understanding why it functions—or how to repair it when edge cases fail. Consequently, removing that productive friction too early can leave students with fragile mental models that hinder them in advanced systems courses.\n\nConversely, advocates of day-one integration argue that banning industry-standard tools is both unrealistic and short-sighted. Modern engineers spend substantial time reading, reviewing, and testing code written by others—including AI systems. Teaching students early how to write precise specifications, spot subtle algorithmic flaws, and verify outputs with unit tests equips them for authentic workplace workflows rather than an outdated environment.\n\nIn conclusion, universities do not need to choose between ignoring modern technology and sacrificing foundational rigor. By enforcing closed-environment labs and oral code walkthroughs to certify core mastery—while explicitly teaching responsible AI auditing in project courses—educators can cultivate graduates who are both deeply competent and fully prepared for an AI-assisted profession."
+      },
+      "rubricChecklist": [
+        {
+          "criterion": "Fully addresses both sides of the debate AND states a clear personal position",
+          "weight": 25
+        },
+        {
+          "criterion": "Clear 4-paragraph essay architecture with strong topic sentences",
+          "weight": 20
+        },
+        {
+          "criterion": "Cohesive linking devices used naturally (not mechanically stuffed)",
+          "weight": 20
+        },
+        {
+          "criterion": "Accurate B2/C1 academic vocabulary and collocations",
+          "weight": 20
+        },
+        {
+          "criterion": "Varied sentence structures (complex clauses, conditionals, passive) within 240–300 words",
+          "weight": 15
+        }
+      ],
+      "autoCheckHints": {
+        "minParagraphs": 4,
+        "expectedKeywords": [
+          "while",
+          "however",
+          "conversely",
+          "conclusion"
+        ],
+        "avoidInformal": [
+          "kids",
+          "stuff",
+          "a lot of",
+          "totally",
+          "gonna"
+        ]
+      }
+    },
+    {
+      "id": "wrt-04",
+      "taskType": "opinion-essay",
+      "cefr": "C1",
+      "title": "Argumentative Essay: Public Transit Investment vs. Highway Expansion",
+      "prompt": "Many rapidly growing cities still allocate the majority of their transport budgets to widening highways rather than expanding public rail and bus networks. To what extent do you agree that cities should shift priority funding toward public transit?",
+      "scenarioData": {
+        "examStyle": "IELTS Task 2 Band 7.5+ / C1 Academic Argument",
+        "requiredElements": [
+          "Nuanced position ('strongly agree, with targeted exceptions for freight/rural links')",
+          "Concrete mechanism explaining induced demand on highways",
+          "Concession acknowledging legitimate highway maintenance needs before rebutting expansion",
+          "High-level C1 cohesion, hedging, and lexical precision"
+        ]
+      },
+      "recommendedTimeMin": 35,
+      "wordCountTarget": {
+        "min": 260,
+        "max": 320
+      },
+      "structureTemplate": [
+        {
+          "section": "Introduction (50 words)",
+          "goal": "Frame urban congestion and state a decisive yet nuanced thesis.",
+          "sentenceStarters": [
+            "Despite decades of costly road-widening projects, gridlock continues to intensify across rapidly expanding cities.",
+            "I strongly agree that municipal budgets should prioritize public transit over highway expansion, even though targeted road upkeep remains essential."
+          ]
+        },
+        {
+          "section": "Body Paragraph 1 – Why Highway Expansion Fails (90 words)",
+          "goal": "Explain induced demand, land footprint, and emissions.",
+          "sentenceStarters": [
+            "The primary flaw in highway-centric planning lies in a well-documented phenomenon known as induced demand.",
+            "Not only does widening arterial roads consume scarce urban land, but it also..."
+          ]
+        },
+        {
+          "section": "Body Paragraph 2 – Concession & Rebuttal / Transit Payoff (95 words)",
+          "goal": "Acknowledge logistics/freight needs, then show high-capacity transit advantages.",
+          "sentenceStarters": [
+            "Admittedly, skeptics contend that maintaining robust road corridors is vital for commercial freight and peripheral suburbs.",
+            "Yet this concern argues for targeted maintenance rather than endless lane additions—whereas modern rail and bus-rapid-transit networks..."
+          ]
+        },
+        {
+          "section": "Conclusion (40 words)",
+          "goal": "Synthesize cleanly with an authoritative closing insight.",
+          "sentenceStarters": [
+            "Ultimately, cities cannot pave their way out of structural congestion.",
+            "Redirecting capital toward reliable, accessible public transit represents..."
+          ]
+        }
+      ],
+      "usefulConnectors": {
+        "concession": [
+          "admittedly",
+          "granted",
+          "while it is undeniable that"
+        ],
+        "emphasis": [
+          "not only ... but also",
+          "far from",
+          "precisely because"
+        ],
+        "causeEffect": [
+          "thereby",
+          "in turn",
+          "consequently"
+        ],
+        "contrast": [
+          "whereas",
+          "by contrast",
+          "rather than"
+        ]
+      },
+      "modelResponse": {
+        "cefrBand": "C1",
+        "wordCount": 241,
+        "text": "Despite decades of multibillion-dollar road-widening projects, peak-hour gridlock continues to worsen across fast-growing metropolitan areas. I strongly agree that municipal governments should redirect the bulk of their transport capital toward public rail and bus networks, reserving highway funds primarily for safety upkeep rather than continuous lane expansion.\n\nThe fundamental flaw in highway-centric spending is a well-documented economic effect known as induced demand. When new lanes temporarily ease travel times, they encourage additional commuters to drive and incentivize low-density suburban sprawl; within a few years, congestion routinely rebounds to—or exceeds—its previous baseline. Not only do wider expressways fail to deliver lasting relief, but they also consume valuable urban land, intensify heat islands, and lock cities into rising tailpipe emissions.\n\nAdmittedly, proponents of road investment rightly note that reliable highways remain indispensable for commercial freight logistics and sparsely populated outer districts where heavy rail is economically unviable. Yet this observation justifies maintaining existing freight arteries and feeder roads, not pouring scarce budgets into wider urban commuter highways. By contrast, high-frequency rail lines and dedicated bus corridors move an order of magnitude more passengers per square meter, lower household transport burdens for lower-income residents, and foster denser, more walkable neighborhoods around transit hubs.\n\nUltimately, rapidly urbanizing regions cannot pave their way out of structural congestion. While balanced infrastructure planning must preserve essential road maintenance for regional trade, prioritizing fast, dependable public transit is the only fiscally and environmentally viable path to resilient urban mobility."
+      },
+      "rubricChecklist": [
+        {
+          "criterion": "Clear, nuanced C1 thesis with balanced scope",
+          "weight": 20
+        },
+        {
+          "criterion": "Explains causal mechanism (induced demand) with depth rather than vague claims",
+          "weight": 25
+        },
+        {
+          "criterion": "Includes authentic concession + sharp rebuttal ('Admittedly... Yet...')",
+          "weight": 20
+        },
+        {
+          "criterion": "Demonstrates C1 grammar (negative inversion, nominalization, complex clauses)",
+          "weight": 20
+        },
+        {
+          "criterion": "Precise C1 lexis ('induced demand', 'economically unviable', 'fiscally') within 260–320 words",
+          "weight": 15
+        }
+      ],
+      "autoCheckHints": {
+        "minParagraphs": 4,
+        "expectedKeywords": [
+          "admittedly",
+          "contrast",
+          "ultimately",
+          "congestion"
+        ],
+        "avoidInformal": [
+          "huge",
+          "bad",
+          "things",
+          "everyone knows",
+          "super"
+        ]
+      }
+    },
+    {
+      "id": "wrt-05",
+      "taskType": "data-description",
+      "cefr": "B2",
+      "title": "Data Report: University Computing Lab Usage Trends (2021–2025)",
+      "prompt": "The table below shows the weekly average hours (in thousands) that engineering students spent across four computing resources at a university between 2021 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "scenarioData": {
+        "unit": "Thousands of student-hours per week",
+        "columns": [
+          "Resource",
+          "2021",
+          "2023",
+          "2025"
+        ],
+        "rows": [
+          [
+            "Desktop Lab PCs",
+            14.5,
+            11.2,
+            6.8
+          ],
+          [
+            "Campus GPU Cluster (Remote)",
+            3.2,
+            8.4,
+            16.5
+          ],
+          [
+            "Embedded Hardware Benches",
+            5.8,
+            6.1,
+            7.2
+          ],
+          [
+            "Virtual Cloud Sandboxes",
+            2.5,
+            6.9,
+            11.4
+          ]
+        ]
+      },
+      "recommendedTimeMin": 20,
+      "wordCountTarget": {
+        "min": 155,
+        "max": 210
+      },
+      "structureTemplate": [
+        {
+          "section": "Introduction (1–2 sentences)",
+          "goal": "Paraphrase what the table measures without copying the prompt verbatim.",
+          "sentenceStarters": [
+            "The table compares weekly student usage across four university computing resources between 2021 and 2025."
+          ]
+        },
+        {
+          "section": "Overview (2 sentences — CRITICAL for IELTS Task 1!)",
+          "goal": "Highlight the biggest overarching trends without listing every number.",
+          "sentenceStarters": [
+            "Overall, demand shifted decisively away from physical desktop labs toward remote GPU clusters and cloud sandboxes.",
+            "Meanwhile, hands-on embedded hardware benches recorded steady, moderate growth throughout the period."
+          ]
+        },
+        {
+          "section": "Body 1 – Sharpest Climbers (Remote GPU & Cloud)",
+          "goal": "Group upward trends and cite exact figures/multiples.",
+          "sentenceStarters": [
+            "The most dramatic expansion occurred in...",
+            "Similarly, usage of virtual cloud sandboxes climbed..."
+          ]
+        },
+        {
+          "section": "Body 2 – Decline & Stability (Desktop PCs & Hardware Benches)",
+          "goal": "Contrast the declining lab PCs with steady hardware benches.",
+          "sentenceStarters": [
+            "In stark contrast, reliance on traditional desktop lab PCs fell by more than half...",
+            "By comparison, embedded hardware benches rose modestly from..."
+          ]
+        }
+      ],
+      "usefulConnectors": {
+        "overview": [
+          "overall",
+          "most notably",
+          "across the five-year period"
+        ],
+        "comparison": [
+          "in stark contrast",
+          "similarly",
+          "by comparison",
+          "whereas"
+        ],
+        "trendVerbs": [
+          "surged fivefold",
+          "declined sharply",
+          "more than halved",
+          "edged upward"
+        ]
+      },
+      "modelResponse": {
+        "cefrBand": "B2-C1",
+        "wordCount": 172,
+        "text": "The table compares weekly average hours spent by engineering students across four university computing facilities in 2021, 2023, and 2025, measured in thousands of hours.\n\nOverall, student reliance shifted decisively away from traditional on-site desktop PCs toward remote GPU computing and virtual cloud environments. Total combined computing hours also climbed substantially over the four-year span, while physical embedded hardware usage remained comparatively steady.\n\nThe sharpest expansion occurred in remote campus GPU cluster usage, which surged more than fivefold from 3.2 thousand hours per week in 2021 to 8.4 thousand in 2023, before reaching a dominant 16.5 thousand hours in 2025. Virtual cloud sandboxes followed a similar upward trajectory, rising over fourfold from 2.5 thousand to 11.4 thousand hours by the end of the period.\n\nIn stark contrast, desktop lab PCs—easily the most utilized resource in 2021 at 14.5 thousand hours—more than halved to 6.8 thousand hours in 2025, finishing as the least used category. Meanwhile, embedded hardware benches experienced modest, consistent growth, edging upward from 5.8 thousand to 7.2 thousand weekly hours."
+      },
+      "rubricChecklist": [
+        {
+          "criterion": "Includes a dedicated Overview summarizing key trends with NO granular data overload",
+          "weight": 25
+        },
+        {
+          "criterion": "Accurately reports exact figures and proportions ('more than fivefold', 'more than halved')",
+          "weight": 25
+        },
+        {
+          "criterion": "Groups data logically by trend (risers vs. decliner/steady) instead of listing row by row",
+          "weight": 20
+        },
+        {
+          "criterion": "Uses strictly objective analytical tone (no invented external causes or personal opinions)",
+          "weight": 15
+        },
+        {
+          "criterion": "Accurate past tenses and varied trend vocabulary within 155–210 words",
+          "weight": 15
+        }
+      ],
+      "autoCheckHints": {
+        "minParagraphs": 4,
+        "expectedKeywords": [
+          "overall",
+          "contrast",
+          "2021",
+          "2025"
+        ],
+        "avoidInformal": [
+          "i think",
+          "in my opinion",
+          "skyrocketed crazy",
+          "obviously because"
+        ]
+      }
+    },
+    {
+      "id": "wrt-06",
+      "taskType": "data-description",
+      "cefr": "C1",
+      "title": "Analytical Data Synthesis: Clean Grid Share vs. Battery Storage Cost",
+      "prompt": "The dataset below tracks renewable electricity share (%) and grid-scale battery pack costs (USD per kWh) across three regions between 2018 and 2024. Summarize the main trends, highlight cross-regional disparities, and note the inverse relationship between storage cost and renewable adoption.",
+      "scenarioData": {
+        "metrics": [
+          {
+            "region": "Northern Europe",
+            "renewable2018": "46%",
+            "renewable2024": "68%",
+            "batteryCost2018": "$240/kWh",
+            "batteryCost2024": "$118/kWh"
+          },
+          {
+            "region": "East Asia",
+            "renewable2018": "24%",
+            "renewable2024": "41%",
+            "batteryCost2018": "$210/kWh",
+            "batteryCost2024": "$96/kWh"
+          },
+          {
+            "region": "Southeast Asia",
+            "renewable2018": "15%",
+            "renewable2024": "27%",
+            "batteryCost2018": "$265/kWh",
+            "batteryCost2024": "$132/kWh"
+          }
+        ]
+      },
+      "recommendedTimeMin": 25,
+      "wordCountTarget": {
+        "min": 175,
+        "max": 230
+      },
+      "structureTemplate": [
+        {
+          "section": "Introduction",
+          "goal": "Paraphrase both indicators and the three regions cleanly.",
+          "sentenceStarters": [
+            "The dataset illustrates changes in renewable electricity share alongside grid-scale battery pack costs across Northern Europe, East Asia, and Southeast Asia from 2018 to 2024."
+          ]
+        },
+        {
+          "section": "Overview",
+          "goal": "Capture the clear inverse correlation and regional ranking.",
+          "sentenceStarters": [
+            "Overall, all three regions exhibited a pronounced inverse pattern: battery storage costs fell by roughly half while renewable grid penetration rose substantially."
+          ]
+        },
+        {
+          "section": "Body 1 – Renewable Share Expansion",
+          "goal": "Compare starting baselines, 2024 figures, and percentage-point gains.",
+          "sentenceStarters": [
+            "Northern Europe maintained a commanding lead throughout...",
+            "Both Asian regions narrowed the gap modestly, with East Asia climbing..."
+          ]
+        },
+        {
+          "section": "Body 2 – Storage Cost Decline & Regional Spread",
+          "goal": "Highlight East Asia's lowest cost vs. Southeast Asia's highest cost and uniform ~50% drop.",
+          "sentenceStarters": [
+            "Simultaneously, battery pack prices contracted sharply across every market...",
+            "Notably, East Asia consistently enjoyed the lowest storage costs..."
+          ]
+        }
+      ],
+      "usefulConnectors": {
+        "correlation": [
+          "simultaneously",
+          "in parallel",
+          "mirroring this decline"
+        ],
+        "comparison": [
+          "by contrast",
+          "commanding lead",
+          "whereas",
+          "narrowed the gap"
+        ],
+        "precision": [
+          "roughly half",
+          "percentage points",
+          "respectively"
+        ]
+      },
+      "modelResponse": {
+        "cefrBand": "C1",
+        "wordCount": 198,
+        "text": "The dataset compares changes in renewable electricity share and grid-scale battery storage costs across Northern Europe, East Asia, and Southeast Asia between 2018 and 2024.\n\nOverall, all three regions displayed a consistent inverse relationship: as battery pack prices dropped by roughly half across every market, renewable grid share expanded markedly. Throughout the six-year span, Northern Europe led in clean-energy penetration, whereas East Asia consistently achieved the lowest storage costs.\n\nIn terms of electricity mix, Northern Europe extended its commanding lead, advancing 22 percentage points from 46% in 2018 to 68% in 2024. East Asia recorded the next largest gain, climbing from 24% to 41% (+17 percentage points). Although Southeast Asia started from the lowest baseline at 15%, it still achieved meaningful progress, nearly doubling its share to 27% by 2024.\n\nMirroring this adoption curve, battery costs contracted sharply everywhere. East Asia maintained the most competitive pricing, falling 54% from $210 to $96 per kWh—the only region to dip below the $100 threshold. Northern Europe and Southeast Asia saw comparable relative declines of roughly 50%, dropping from $240 to $118/kWh and from $265 to $132/kWh, respectively, leaving Southeast Asia with the highest remaining storage cost despite its substantial reduction."
+      },
+      "rubricChecklist": [
+        {
+          "criterion": "Captures the cross-metric inverse relationship clearly in the Overview",
+          "weight": 25
+        },
+        {
+          "criterion": "Distinguishes percentage points vs. relative percentage changes accurately",
+          "weight": 25
+        },
+        {
+          "criterion": "Uses 'respectively' and concise comparative clauses without mechanical repetition",
+          "weight": 20
+        },
+        {
+          "criterion": "Remains strictly faithful to the provided dataset with zero speculation",
+          "weight": 15
+        },
+        {
+          "criterion": "Polished C1 academic reporting register within 175–230 words",
+          "weight": 15
+        }
+      ],
+      "autoCheckHints": {
+        "minParagraphs": 4,
+        "expectedKeywords": [
+          "overall",
+          "inverse",
+          "respectively",
+          "whereas"
+        ],
+        "avoidInformal": [
+          "probably because",
+          "super cheap",
+          "i believe",
+          "huge jump"
+        ]
+      }
+    }
+  ]
+}
