@@ -10,7 +10,7 @@ export function CloudSyncPanel() {
   const [user, setUser] = useState<User | null>(null);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
-  const [authMode, setAuthMode] = useState<'signin' | 'signup' | 'magic'>('signin');
+  const [authMode, setAuthMode] = useState<'signin' | 'magic'>('signin');
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -67,21 +67,13 @@ export function CloudSyncPanel() {
       if (authMode === 'magic') {
         const { error: otpErr } = await supabase.auth.signInWithOtp({
           email: email.trim(),
-          options: { emailRedirectTo: window.location.origin },
+          options: {
+            emailRedirectTo: window.location.origin,
+            shouldCreateUser: false,
+          },
         });
         if (otpErr) throw otpErr;
         setStatus('Magic link sent! Open the link in your email to sign in.');
-      } else if (authMode === 'signup') {
-        const { data, error: signUpErr } = await supabase.auth.signUp({
-          email: email.trim(),
-          password,
-        });
-        if (signUpErr) throw signUpErr;
-        if (data.user && data.session) {
-          await handleSync(data.user.id);
-        } else {
-          setStatus('Account created! Check your email to confirm before signing in.');
-        }
       } else {
         const { data, error: signInErr } = await supabase.auth.signInWithPassword({
           email: email.trim(),
@@ -137,11 +129,13 @@ export function CloudSyncPanel() {
         </div>
       ) : (
         <form onSubmit={handleAuthSubmit} className="mt-3 space-y-3">
+          <p className="text-xs" style={{ color: 'var(--text-secondary)' }}>
+            Personal solo-owner sync. Public sign-up is disabled; sign in with your existing owner account to sync across devices (works 100% offline when signed out).
+          </p>
           <div className="flex flex-wrap gap-1.5 text-xs">
             {(
               [
-                ['signin', 'Sign In'],
-                ['signup', 'Create Account'],
+                ['signin', 'Owner Sign In'],
                 ['magic', 'Magic Link'],
               ] as const
             ).map(([m, label]) => (
@@ -171,19 +165,19 @@ export function CloudSyncPanel() {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="Email address"
+              placeholder="Owner email address"
               className="rounded-xl border px-3 py-2 text-sm"
               style={{ background: 'var(--bg-elevated)', borderColor: 'var(--border-subtle)', color: 'var(--text-primary)' }}
             />
-            {authMode !== 'magic' && (
+            {authMode === 'signin' && (
               <input
                 type="password"
                 required
                 minLength={6}
-                autoComplete={authMode === 'signup' ? 'new-password' : 'current-password'}
+                autoComplete="current-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="Password (min 6 chars)"
+                placeholder="Password"
                 className="rounded-xl border px-3 py-2 text-sm"
                 style={{ background: 'var(--bg-elevated)', borderColor: 'var(--border-subtle)', color: 'var(--text-primary)' }}
               />
@@ -191,7 +185,7 @@ export function CloudSyncPanel() {
           </div>
 
           <button disabled={busy} className="guild-btn-primary px-4 py-2 text-xs">
-            {busy ? 'Working...' : authMode === 'magic' ? 'Send Magic Link' : authMode === 'signup' ? 'Sign Up & Sync' : 'Sign In & Sync'}
+            {busy ? 'Working...' : authMode === 'magic' ? 'Send Magic Link' : 'Sign In & Sync'}
           </button>
         </form>
       )}

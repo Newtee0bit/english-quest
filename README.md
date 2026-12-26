@@ -59,20 +59,23 @@ npm run preview     # Preview the production build locally
 - **Mobile PWA**
   - Includes `public/manifest.webmanifest` and vector app icons for **Add to Home Screen** on iOS Safari and Android Chrome.
 
-## Optional: Supabase Cross-Device Sync
+## Optional: Supabase Cross-Device Sync (Solo-Owner Mode)
 
 1. Create a free project at [supabase.com](https://supabase.com).
 2. Open the **SQL Editor** and run `supabase/migrations/001_english_quest_schema.sql`.
    - Creates `profiles`, `srs_cards`, `writings`, and `library_items` with **strict Row Level Security (`ENABLE` + `FORCE ROW LEVEL SECURITY`)** scoped to `(select auth.uid()) = user_id`.
-3. Under **Authentication → URL Configuration**, add your local (`http://localhost:5173`) and deployed Vercel URLs to **Redirect URLs**.
-4. Copy `.env.example` to `.env.local` and fill in your **Project URL** and **anon public key** (never use the `service_role` key in the browser!):
+3. **Lock down sign-ups for solo personal use:**
+   - Under **Authentication → Users → Add User**, create your single owner account manually (enable **Auto Confirm User**).
+   - Under **Authentication → Sign In / Providers** (or **Auth Settings**), turn **OFF** **Allow new users to sign up** so strangers cannot register against your public Vercel URL.
+4. Under **Authentication → URL Configuration**, add your local (`http://localhost:5173`) and deployed Vercel URLs to **Redirect URLs**.
+5. Copy `.env.example` to `.env.local` and fill in your **Project URL** and **anon public key** (never use the `service_role` key in the browser!):
 
 ```env
 VITE_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
 VITE_SUPABASE_ANON_KEY=YOUR_PUBLIC_ANON_KEY
 ```
 
-5. Restart `npm run dev` and open **Character → Cross-Device Cloud Sync** to sign in (Email/Password or Magic Link) and sync bidirectionally. Conflict resolution merges XP, stats, badges, SM-2 cards (by latest review), writings, and saved web items without dropping offline progress.
+6. Restart `npm run dev` and open **Character → Cross-Device Cloud Sync** to sign in as the owner (**Email + Password** or **Magic Link** with `shouldCreateUser: false`) and sync bidirectionally. Conflict resolution merges XP, stats, badges, SM-2 cards (by latest review), writings, and saved web items without dropping offline progress.
 
 ## Deploy to Vercel
 
