@@ -1,5 +1,13 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
+export interface SupabaseEnvLike {
+  VITE_SUPABASE_URL?: string;
+  VITE_SUPABASE_ANON_KEY?: string;
+  NEXT_PUBLIC_SUPABASE_URL?: string;
+  NEXT_PUBLIC_SUPABASE_ANON_KEY?: string;
+  NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY?: string;
+}
+
 function isValidSupabaseUrl(raw: string | undefined): raw is string {
   if (!raw) return false;
   try {
@@ -10,19 +18,37 @@ function isValidSupabaseUrl(raw: string | undefined): raw is string {
   }
 }
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL?.trim();
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim();
+export function resolveSupabaseConfig(env: SupabaseEnvLike): {
+  url: string | null;
+  anonKey: string | null;
+  configured: boolean;
+} {
+  const url = (env.VITE_SUPABASE_URL || env.NEXT_PUBLIC_SUPABASE_URL || '').trim();
+  const anonKey = (
+    env.VITE_SUPABASE_ANON_KEY ||
+    env.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
+    env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ||
+    ''
+  ).trim();
+  const configured = Boolean(isValidSupabaseUrl(url) && anonKey.length > 10);
+  return {
+    url: configured ? url : null,
+    anonKey: configured ? anonKey : null,
+    configured,
+  };
+}
 
-export const isSupabaseConfigured = Boolean(
-  isValidSupabaseUrl(supabaseUrl) && supabaseAnonKey && supabaseAnonKey.length > 10,
-);
+const resolved = resolveSupabaseConfig(import.meta.env);
 
-export const supabase: SupabaseClient | null = isSupabaseConfigured
-  ? createClient(supabaseUrl!, supabaseAnonKey!, {
-      auth: {
-        persistSession: true,
-        autoRefreshToken: true,
-        detectSessionInUrl: true,
-      },
-    })
-  : null;
+export const isSupabaseConfigured = resolved.configured;
+
+export const supabase: SupabaseClient | null =
+  resolved.configured && resolved.url && resolved.anonKey
+    ? createClient(resolved.url, resolved.anonKey, {
+        auth: {
+          persistSession: true,
+          autoRefreshToken: true,
+          detectSessionInUrl: true,
+        },
+      })
+    : null;

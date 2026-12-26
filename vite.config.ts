@@ -88,6 +88,7 @@ function localKnowledgePacksPlugin(): Plugin {
 }
 
 export default defineConfig({
+  envPrefix: ['VITE_', 'NEXT_PUBLIC_'],
   plugins: [react(), tailwindcss(), localKnowledgePacksPlugin()],
   server: {
     port: 5173,
